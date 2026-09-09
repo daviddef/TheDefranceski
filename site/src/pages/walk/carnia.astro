@@ -9,7 +9,7 @@ const md = (s) => s
   .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
   .replace(/\*(.+?)\*/g, "<em>$1</em>")
   .replace(/«(.+?)»/g, "<em>«$1»</em>");
-const A = { open:["Publicly visible","ac-open"], book:["Book ahead","ac-book"], seasonal:["Seasonal — check","ac-seas"] };
+const A = { open:["Publicly visible","ac-open"], book:["Book ahead","ac-book"], seasonal:["Seasonal — check","ac-seas"], permission:["Ask permission","ac-perm"] };
 const shots = c.days.flatMap(d => (d.shots || []).map(s => ({ d: d.n, s })));
 ---
 <Base
