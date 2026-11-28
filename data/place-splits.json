@@ -1,0 +1,33 @@
+{
+ "note": "One FamilySearch folder name that covers two places. Read by scripts/build-research-map.py: the books listed (by waypoint id) leave the place «from» for the place named here, with the pin and the sentence written here. data/fs-catalogue.json stays as FamilySearch files it, and its volume titles stay its own. Every book of a split folder must be assigned, or the build stops. An attribution rests on the pages named in «seen»: sample pages, not a walk of any book. No person goes in here.",
+ "splits": [
+  {
+   "source": "fs-hr",
+   "from": "lesce",
+   "places": [
+    {
+     "key": "lickolesce",
+     "name": "Ličko Lešće",
+     "alt": ["Lešće"],
+     "lat": 44.80472,
+     "lon": 15.32472,
+     "by": "GeoNames point of Ličko Lešće, by Otočac",
+     "books": ["9R2F-82S", "9R2F-HZ7"],
+     "note": "FamilySearch lists these books under «Lešće (na Dobri)». They are placed here, at Ličko Lešće by Otočac, from sample pages read on 28 November 2026: the filming cards of both read «Župa Lešće», and the title page of the deaths from 1882 reads «u Lešću kod Otočca». Neither book has been walked.",
+     "seen": {"date": "2026-11-28", "9R2F-82S": [1, 429], "9R2F-HZ7": [5, 376, 379]}
+    },
+    {
+     "key": "lesce",
+     "name": "Lešće (na Dobri)",
+     "alt": [],
+     "lat": 45.3576,
+     "lon": 15.345,
+     "by": "Gorinci, by Generalski Stol, where the Record Atlas puts the parish church (28 November 2026)",
+     "books": ["9R2D-6Y9"],
+     "note": "The filming cards of this book read «Župa Lešće na Dobri» (sample pages read on 28 November 2026; the book has not been walked). FamilySearch’s own title is «Births (Rođeni) 1891-1900 Marriages (Vjenčani) 1858-1920»: by it the births run 1891–1900 only. The pin is at Gorinci, by Generalski Stol. FamilySearch's folder of this name also lists two books that sample pages place at Ličko Lešće by Otočac, and they are shown there.",
+     "seen": {"date": "2026-11-28", "9R2D-6Y9": [5, 113]}
+    }
+   ]
+  }
+ ]
+}

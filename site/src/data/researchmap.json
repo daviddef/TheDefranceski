@@ -49,16 +49,16 @@
  ],
  "kml": "data/genealogy-resources-croatia.kml",
  "stats": {
-  "places": 1286,
-  "placed": 1245,
+  "places": 1287,
+  "placed": 1246,
   "volumes": 7771,
   "read": 6,
   "worked": 23,
-  "listed": 1252,
-  "untouched": 1252,
+  "listed": 1253,
+  "untouched": 1253,
   "byProgress": {
    "none": 5,
-   "untouched": 1252,
+   "untouched": 1253,
    "worked": 23,
    "started": 6,
    "done": 0
@@ -67,9 +67,9 @@
   "researchers": 372,
   "bySource": {
    "fs-hr": {
-    "places": 1204,
+    "places": 1205,
     "volumes": 5299,
-    "walked": 1204
+    "walked": 1205
    },
    "fs-it": {
     "places": 26,
@@ -113,7 +113,7 @@
    }
   },
   "byLayer": {
-   "rc": 997,
+   "rc": 998,
    "orth": 240,
    "gc": 15,
    "civil": 53,
@@ -248,7 +248,7 @@
   "timelineGaps": {
    "rows": 308,
    "places": 176,
-   "clean": 559
+   "clean": 558
   },
   "gaps": 787,
   "gapsBy": {
@@ -47067,12 +47067,10 @@
    "key": "lesce",
    "name": "Lešće (na Dobri)",
    "alt": [],
-   "older": [
-    "Licko Lesce"
-   ],
-   "lat": 45.68333,
-   "lon": 15.31667,
-   "geo": "geonames-disambiguated",
+   "older": [],
+   "lat": 45.3576,
+   "lon": 15.345,
+   "geo": "hand-checked",
    "cat": "untouched",
    "layers": [
     "rc"
@@ -47084,15 +47082,6 @@
        "wp": "9R2D-6YM:391644801,392417101",
        "books": [
         {
-         "t": "Births (Rođeni) 1835-1900",
-         "wp": "9R2F-82S:391644801,392417101,392417201",
-         "from": 1835,
-         "to": 1900,
-         "ark": "3:1:3QS7-899F-V7J2",
-         "cc": "2040054",
-         "wc": "9R2F-82S:391644801,392417101,392417201"
-        },
-        {
          "t": "Births (Rođeni) 1891-1900 Marriages (Vjenčani) 1858-1920",
          "wp": "9R2D-6Y9:391644801,392417101,392417102",
          "from": 1858,
@@ -47100,15 +47089,6 @@
          "ark": "3:1:3QS7-899F-MX8",
          "cc": "2040054",
          "wc": "9R2D-6Y9:391644801,392417101,392417102"
-        },
-        {
-         "t": "Deaths (Umrli) 1835-1906",
-         "wp": "9R2F-HZ7:391644801,392417101,392417401",
-         "from": 1835,
-         "to": 1906,
-         "ark": "3:1:3QS7-899F-N49L",
-         "cc": "2040054",
-         "wc": "9R2F-HZ7:391644801,392417101,392417401"
         }
        ]
       }
@@ -47117,11 +47097,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 3,
+     "n": 1,
      "walked": true
     }
    },
-   "volumes": 3,
+   "volumes": 1,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -47129,7 +47109,8 @@
    "vknown": false,
    "gaps": [],
    "ngaps": 0,
-   "gapSpans": []
+   "gapSpans": [],
+   "note": "The filming cards of this book read «Župa Lešće na Dobri» (sample pages read on 28 November 2026; the book has not been walked). FamilySearch’s own title is «Births (Rođeni) 1891-1900 Marriages (Vjenčani) 1858-1920»: by it the births run 1891–1900 only. The pin is at Gorinci, by Generalski Stol. FamilySearch's folder of this name also lists two books that sample pages place at Ličko Lešće by Otočac, and they are shown there."
   },
   {
    "key": "linardici",
@@ -48059,6 +48040,66 @@
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
+  },
+  {
+   "key": "lickolesce",
+   "name": "Ličko Lešće",
+   "alt": [
+    "Lešće"
+   ],
+   "older": [],
+   "lat": 44.80472,
+   "lon": 15.32472,
+   "geo": "hand-checked",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2D-6YM:391644801,392417101",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1835-1900",
+         "wp": "9R2F-82S:391644801,392417101,392417201",
+         "from": 1835,
+         "to": 1900,
+         "ark": "3:1:3QS7-899F-V7J2",
+         "cc": "2040054",
+         "wc": "9R2F-82S:391644801,392417101,392417201"
+        },
+        {
+         "t": "Deaths (Umrli) 1835-1906",
+         "wp": "9R2F-HZ7:391644801,392417101,392417401",
+         "from": 1835,
+         "to": 1906,
+         "ark": "3:1:3QS7-899F-N49L",
+         "cc": "2040054",
+         "wc": "9R2F-HZ7:391644801,392417101,392417401"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": [],
+   "note": "FamilySearch lists these books under «Lešće (na Dobri)». They are placed here, at Ličko Lešće by Otočac, from sample pages read on 28 November 2026: the filming cards of both read «Župa Lešće», and the title page of the deaths from 1882 reads «u Lešću kod Otočca». Neither book has been walked."
   },
   {
    "key": "lickopetrovoselo",
