@@ -53,6 +53,7 @@ ANT  = os.path.join(DATA, "antenati-catalogue.json")
 ELS  = os.path.join(DATA, "fs-elsewhere.json")
 CAT  = os.path.join(DATA, "sweep.json")
 RDS  = os.path.join(DATA, "reads.json")
+SPL  = os.path.join(ROOT, "data", "place-splits.json")
 
 STOP = {"zupa", "jaksic", "velika", "sveti", "grad", "novi", "stari"}
 LAYERS = {"Roman Catholic": "rc", "Orthodox": "orth", "Greek Catholic": "gc",
@@ -271,6 +272,44 @@ def older_names(name, alts):
         seen.add(k)
         out.append(a)
     return out[:6]
+
+def split_places(places, P, path=None):
+    """data/place-splits.json — one folder name in a provider's catalogue that
+    covers two places. FamilySearch files all three «Lešće (na Dobri)» books in
+    one folder; their own filming cards name two parishes, sixty kilometres
+    apart, and the single dot the name earned was neither of them.
+
+    Books are moved by waypoint id, titles untouched. A book of the folder that
+    no entry claims, or an id that matches no book, stops the build: either way
+    the file and the catalogue have stopped describing the same shelf.
+    """
+    path = path or SPL
+    if not os.path.exists(path):
+        return
+    for s in json.load(open(path, encoding="utf-8")).get("splits", []):
+        src, old = s["source"], places.get(s["from"])
+        if old is None or src not in old["src"]:
+            raise SystemExit("place-splits: no %s shelf at «%s»" % (src, s["from"]))
+        shelves = old["src"].pop(src)["shelves"]
+        left = {b["wp"].split(":")[0]: (lay, b) for lay, sh in shelves.items()
+                for b in (sh["books"] or [])}
+        for to in s["places"]:
+            p = P(to["name"], key=to["key"])
+            p["alt"].update(to.get("alt", []))
+            p["pin"] = [to["lat"], to["lon"]]
+            p["note"] = to["note"]
+            for wp in to["books"]:
+                if wp not in left:
+                    raise SystemExit("place-splits: %s is not an unclaimed book of «%s»"
+                                     % (wp, s["from"]))
+                lay, b = left.pop(wp)
+                p["layers"].add(lay)
+                sh = p["src"].setdefault(src, {"shelves": {}})["shelves"].setdefault(
+                    lay, {"wp": shelves[lay]["wp"], "books": []})
+                sh["books"].append(b)
+        if left:
+            raise SystemExit("place-splits: no place claims %s of «%s»"
+                             % (sorted(left), s["from"]))
 
 def progress(n, reads, vread, vknown, vpart=0):
     """How far this archive has got, which is the only question worth a colour.
@@ -578,6 +617,8 @@ def main():
                 vols.append(v)
         sh["shelves"][lay] = {"wp": wp, "books": vols}   # None = not walked yet
 
+    split_places(places, P)
+
     # ---- 3. FamilySearch Udine — the Carnia comuni
     for r in load("carnia-books.json")["comuni"]:
         p = P(r["name"])
@@ -780,6 +821,8 @@ def main():
 
     def resolve(p):
         k = p["key"]
+        # A split place carries its own point and the reason for it.
+        if p.get("pin"): return p["pin"], "hand-checked"
         if p["c"]:   return p["c"], "kml"
         # data/gazetteer.json is where a coordinate checked BY HAND lives, with
         # the reason written beside it, and it beats every automatic method
@@ -851,7 +894,10 @@ def main():
         c, how = resolve(p)
         gr = gaz_row(p)
         # gaz rows are (lat, lon, cc, canonical name, alternates)
-        older = older_names(p["name"], gr[4]) if gr and len(gr) > 4 else []
+        # Not for a split place: the name lookup is what confused the two, and
+        # it handed Lešće na Dobri the other village's name as an older one.
+        older = (older_names(p["name"], gr[4])
+                 if gr and len(gr) > 4 and not p.get("pin") else [])
         vols = {}
         for s, blk in p["src"].items():
             n = sum(len(sh["books"]) for sh in blk["shelves"].values() if sh["books"] is not None)
@@ -957,7 +1003,8 @@ def main():
                     "sources": p["src"], "counts": vols, "volumes": total,
                     "reads": reads.get(k, 0), "readrows": readrows.get(k, [])[:12],
                     "vread": vread, "vpart": vpart, "vknown": vknown,
-                    "gaps": gaps, "ngaps": len(gaps), "gapSpans": spans})
+                    "gaps": gaps, "ngaps": len(gaps), "gapSpans": spans,
+                    **({"note": p["note"]} if p.get("note") else {})})
 
     # ---- inherited pins -------------------------------------------------
     # A place whose dot sits on a containing place's dot is showing the parent,
@@ -1084,6 +1131,8 @@ def main():
                     tail = ("Nobody has opened any of it. The number of volumes is the size of "
                             "the shelf, not a measure of what has been done.")
                 what = shelf + tail
+            if o.get("note") and got:
+                what += " " + o["note"]
             nd = sum(b.get("notDigitised", 0) for b in got.values())
             if nd:
                 what += (f" {nd} of them is not digitised anywhere." if nd == 1

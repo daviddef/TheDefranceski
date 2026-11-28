@@ -204,6 +204,11 @@ RULES = [
     ("Bonetta De Franceschi's 1823 groom told as Marich, house 684 (16 Nov 2026: Biasiol, house 654)",
      r"Nicol\u00f2 Giacomo Marich|19 November 1823, house 684|Giacomo Marich on 19 November",
      {"corrections.json", "searched.json", "worklist.json", "changes.json", "dossiers.json", "searchindex.json"}),
+    # --- 29 November 2026. The research map drew two parishes called Le\u0161\u0107e as one dot, at the point of a third village, with all three
+    # FamilySearch books on it. The split is data/place-splits.json, applied by scripts/build-research-map.py; this catches the old dot coming back.
+    ("the research map's one \u00abLe\u0161\u0107e\u00bb dot at 45.68333, 15.31667 (29 Nov 2026: two parishes, Li\u010dko Le\u0161\u0107e and Le\u0161\u0107e na Dobri)",
+     r"\"lat\": 45\.68333, \"lon\": 15\.31667",
+     {"corrections.json", "dossiers.json", "searchindex.json"}),
 ]
 
 def main():
