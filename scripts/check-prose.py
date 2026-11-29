@@ -108,6 +108,10 @@ GENERATED = {
     # era, its pills and paragraphs), atlas-events.json by scripts/build-atlas-events.py from the Atlas's events; never typed, and neither
     # holds a person (an era or an event, by place and year). Neither script has a --check yet: a hand edit is undone by the next run.
     "flag-eras.json", "atlas-events.json",
+    # 29 November 2026, /snapshots/: snapshots.json is written by the kit's tools/snapshots.py from sources/snapshot-rows.json
+    # (scripts/build-snapshot-rows.py, from the plates) and sources/snapshots.psv (typed by hand, and read by this gate); never
+    # typed, and both scripts' --check fail on a hand edit.
+    "snapshots.json",
     # 27 October 2026, the family ribbons and the direct-line tint (kit/docs/family-ribbon.md): direct-line.json is written by
     # scripts/build-direct-line.py from the story's ribbon, family-lines.json and family-links.json by scripts/build-family-lines.py
     # from spines.json, carnia.json, households.json, rivers.json and the roster; never typed, and each script's --check fails on a
@@ -123,7 +127,7 @@ GENERATED = {
 # Prose that is typed outside src/pages and notes/*.md: components and layouts (a sentence can be typed there),
 # the letters and requests the archive writes to record offices, and the plain-text outbox.
 EXTRA_INCLUDE = ["site/src/components/**/*.astro", "site/src/layouts/**/*.astro", "requests/**/*.md",
-                 "out/**/*.md", "notes/**/*.txt", "docs/**/*.html"]
+                 "out/**/*.md", "notes/**/*.txt", "docs/**/*.html", "sources/**/*.psv"]
 
 
 def load_module(path, name):

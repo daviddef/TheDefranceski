@@ -1,0 +1,6 @@
+{
+  "extra": ["sources/snapshot-rows.json"],
+  "people": [
+    {"file": "site/src/data/roster.json", "slug": "pid", "name": "name", "route": "/person/{slug}/", "living": ["living"]}
+  ]
+}
