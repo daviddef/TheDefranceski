@@ -1,0 +1,6 @@
+# Snapshots added by hand: one find a line, 11 fields separated by "|" (a field cannot hold that character).
+# id|entry|page|title|film|where|view|says|slugs|captured|note
+# Add the picture under site/public/, name it in "page" (or "entry" for a close crop) with its path from there, add
+# the line, then from the repository root: python3 site/node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .
+# A picture that is already a plate is not added here: scripts/build-snapshot-rows.py chooses those.
+# Nothing that names a living person.
