@@ -53,7 +53,7 @@ const recLink = (text, id, root) => {
  * handled the common case and left the other one as visible punctuation.
  * An external href is never passed through u(): it is already absolute. */
 const link = (s) => s.replace(
-  /\[([^\]\n]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]*|rec:[\w.:-]+)\)/g,
+  /\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((\/[^)\s]*|https?:\/\/[^)\s]*|rec:[\w.:-]+)\)/g,
   (_, t, href) => href.startsWith("rec:") ? recLink(t, href.slice(4), u)
     : href.startsWith("/")
     ? `<a href="${u(href)}">${t}</a>`
@@ -123,6 +123,8 @@ const tables = (src) => {
  * kind of thing a code span is FOR — a glob, a flag, a file pattern.
  * So they are lifted out, the markup runs on what is left, and they go back
  * in untouched. The sentinel is NUL, which no data file contains. */
+/* 30 November 2026: **bold** may now cross one line break (quoted entries are set line by line and printed their
+   asterisks), and a link's words may hold [editorial brackets]. */
 const inline = (s) => {
   const spans = [];
   const held = String(s).replace(/`([^`\n]+)`/g, (_, c) => {
@@ -131,7 +133,7 @@ const inline = (s) => {
   });
   return held
     .replace(/\*\*\*(.+?)\*\*\*/g, "<strong><em>$1</em></strong>")
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*\*((?:(?!\n\n)[\s\S])+?)\*\*/g, "<strong>$1</strong>")
     .replace(/«(.+?)»/g, "<em>«$1»</em>")
     .replace(/(^|[^*])\*([^*\n]+?)\*/g, "$1<em>$2</em>")
     .replace(/\u0000C(\d+)\u0000/g, (_, i) => `<code>${spans[+i]}</code>`);
@@ -158,7 +160,7 @@ export const mdps = (x, style = "margin-top:12px") =>
    renderer started basing its own links. Use this ONLY where a component
    downstream is going to do the basing. */
 const linkRaw = (s) => s.replace(
-  /\[([^\]\n]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]*|rec:[\w.:-]+)\)/g,
+  /\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((\/[^)\s]*|https?:\/\/[^)\s]*|rec:[\w.:-]+)\)/g,
   (_, t, href) => href.startsWith("rec:") ? recLink(t, href.slice(4), (x) => x)
     : href.startsWith("/")
     ? `<a href="${href}">${t}</a>`
@@ -211,13 +213,13 @@ const untable = (s) => s
   .join("\n");
 
 export const mdFlat = (x) => based(inline(untable(String(x ?? ""))
-  .replace(/\[([^\]\n]+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1")));
+  .replace(/\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1")));
 
 /* Plain text from the archive's light markup, for places that cannot hold HTML
    (a tag label, a link's text, an <option>, a meta description): the markers go,
    the words stay. Added 16 October 2026. */
 export const plain = (x) => String(x ?? "")
-  .replace(/\[([^\]\n]+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1")
+  .replace(/\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1")
   .replace(/\*\*\*(.+?)\*\*\*/g, "$1")
   .replace(/\*\*(.+?)\*\*/g, "$1")
   .replace(/(^|[^*])\*([^*\n]+?)\*/g, "$1$2")
@@ -226,4 +228,4 @@ export const plain = (x) => String(x ?? "")
 /* Links reduced to their text but everything else left as written, for a kit
    component that renders **bold** and *italic* itself and has no link syntax. */
 export const unlink = (x) => String(x ?? "")
-  .replace(/\[([^\]\n]+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1");
+  .replace(/\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((?:\/|https?:\/\/|rec:)[^)\s]*\)/g, "$1");
