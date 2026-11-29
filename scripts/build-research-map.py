@@ -397,6 +397,28 @@ def split_places(places, P, path=None):
             raise SystemExit("place-splits: no place claims %s of «%s»"
                              % (sorted(left), s["from"]))
 
+def one_shelf(folders):
+    """One shelf from the catalogue folders [(name, waypoint, books)] that share
+    a place and a layer: «Zagreb, Sv. Marija» files beside «Zagreb, Sv. Ivan»,
+    and giving each in turn the whole shelf dropped all but the last one's books.
+
+    Every folder's books go on it. A merged shelf's `wp` is the first folder's,
+    in the catalogue's order, and `folders` lists them all with their own
+    waypoints; each book keeps its waypoint and says which folder it came from.
+    A shelf of one folder is as it always was. books None = not walked yet.
+    """
+    walked = [books for _, _, books in folders if books is not None]
+    shelf = {"wp": folders[0][1],
+             "books": [b for books in walked for b in books] if walked else None}
+    if len(folders) > 1:
+        for name, _, books in folders:
+            for b in books or []:
+                b["folder"] = name
+        shelf["folders"] = [{"name": name, "wp": wp,
+                             "books": None if books is None else len(books)}
+                            for name, wp, books in folders]
+    return shelf
+
 def progress(n, reads, vread, vknown, vpart=0):
     """How far this archive has got, which is the only question worth a colour.
 
@@ -503,6 +525,9 @@ def timeline_label(b):
     # cutting years out of it mangles the name of the book.
     t = (b["t"] if b.get("catalogue")
          else re.sub(r"\s*\b1[5-9]\d\d\b[,\s\-–]*", " ", b["t"]).strip(" ,-–") or b["t"])
+    # Where one marker holds several parishes' folders, say whose book this is.
+    if b.get("folder"):
+        t += " · " + b["folder"]
     if b.get("how") == "read":
         t += " — READ"
     elif b.get("how") == "part":
@@ -523,6 +548,12 @@ def merge(spans):
         else:
             out.append([lo, hi])
     return out
+
+def row_order(b):
+    """The order timeline() lists books in. The panel gives each link to the
+    first unused row of the same wording, and the wording carries no years, so
+    the links have to arrive in the rows' order."""
+    return (b.get("from") or (9999 if kinds(b["t"]) else 0), b["t"])
 
 def timeline(books):
     """[[when, what]] rows: covered stretches and the gaps between them.
@@ -688,6 +719,7 @@ def main():
             p["c"] = p["c"] or c
 
     # ---- 2. FamilySearch Croatia, from the walk
+    folders = collections.defaultdict(list)  # (place, layer) -> its catalogue folders
     for lay, name, wp in fsc["p"]:
         p = P(name); p["alt"].add(name); p["layers"].add(lay)
         sh = p["src"].setdefault("fs-hr", {"shelves": {}})
@@ -707,7 +739,9 @@ def main():
                     # familysearch.org/ark:/61903/<ark>?cc=<cc>&wc=<waypoint>
                     v.update({"ark": ark, "cc": "2040054", "wc": wpf})
                 vols.append(v)
-        sh["shelves"][lay] = {"wp": wp, "books": vols}   # None = not walked yet
+        folders[p["key"], lay].append((name.replace(", Croatia", "").strip(), wp, vols))
+    for (k, lay), got in folders.items():
+        places[k]["src"]["fs-hr"]["shelves"][lay] = one_shelf(got)
 
     split_places(places, P)
 
@@ -1165,6 +1199,9 @@ def main():
              "linked": sum(1 for o in out for b in o.get("sources", {}).get("fs-hr", {}).get("shelves", {}).values()
                            for b in (b["books"] or []) if b.get("ark"))}
 
+    # Before the first write: the guard reads the file it is about to replace.
+    gazcheck.guard(out_path, "stats.placed", stats["placed"], "placed record-book places")
+
     researchmap_note = "Every record book this archive can name, by place and by provider."
     json.dump({"note": researchmap_note,
                "sources": [{"key": k, "label": l, "what": w} for k, l, w in SOURCES],
@@ -1247,15 +1284,17 @@ def main():
             allb, films, nolink = [], [], None
             for s, blk in sorted(got.items()):
                 for sh in blk["shelves"].values():
-                    for b in (sh["books"] or []):
-                        allb.append(b)
-                        if b.get("ark") and not b.get("antenati"):
-                            # The title here is built to match the volume row in
-                            # the timeline exactly, so the page can move this
-                            # link into that row and drop the duplicate list.
-                            vr = timeline_label(b)
-                            films.append({"t": vr, "ark": b["ark"],
-                                          "cc": b.get("cc"), "wc": b.get("wc")})
+                    allb += sh["books"] or []
+            if any(b.get("folder") for b in allb):
+                allb.sort(key=row_order)
+            for b in allb:
+                if b.get("ark") and not b.get("antenati"):
+                    # The title here is built to match the volume row in
+                    # the timeline exactly, so the page can move this
+                    # link into that row and drop the duplicate list.
+                    vr = timeline_label(b)
+                    films.append({"t": vr, "ark": b["ark"],
+                                  "cc": b.get("cc"), "wc": b.get("wc")})
             # Why the «open at page one» list is missing, when it is missing.
             # Silence there reads as an oversight; for Gračišće it is a fact
             # about the record, and the reader should be told which.
@@ -1369,7 +1408,6 @@ def main():
     _all["stats"] = stats
     json.dump(_all, open(os.path.join(PUB, "research-map-data.json"), "w",
                          encoding="utf-8"), ensure_ascii=False)
-    gazcheck.guard(out_path, "stats.placed", stats["placed"], "placed record-book places")
     json.dump({"note": researchmap_note, "sources": [{"key": k, "label": l, "what": w}
                                                      for k, l, w in SOURCES],
                "kml": "data/genealogy-resources-croatia.kml",
