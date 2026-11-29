@@ -105,6 +105,83 @@ def norm(s):
     s = re.sub(r"\(.*?\)", " ", s).split(",")[0]
     return re.sub(r"[^a-z0-9]+", "", s)
 
+# «X (Y)» IS THE X IN Y'S DISTRICT, AND THE BRACKET IS PART OF THE NAME.
+# norm() throws the bracket away, so «Otok (Sinj)» and «Otok (Vinkovci)» were
+# one place with both parishes' books, and «Opatovac (Vukovar)» took whichever
+# Opatovac the lookup met first. The Record Atlas found sixteen of its places
+# drawn on such a namesake, up to 380 km out, all imported from this map
+# (November 2026).
+BRACKET = re.compile(r"^(.*?)\s*\(([^()]+)\)\s*$")
+# A quarter or a hospital of the town itself, not a district to look in.
+SAME_TOWN = {"donji grad", "gornji grad", "tvrđa", "bolnica", "pokrajinska bolnica"}
+# The real parishes furthest from their district seen so far are 65 and 66 km
+# (Beli on Cres, Trstenik on Pelješac).
+DISTRICT_KM = 70
+# norm(name) -> points of the Croatian places so called, in three tiers, and the
+# first tier that has the name decides. A district is a municipality or its
+# seat; failing that, any settlement or island of the name; failing that, an
+# alternate name («Slavonska Požega»). Taken all together, a hamlet called
+# Poreč in Slavonia let a Gradina 180 km from the town of Poreč pass.
+DISTRICT = ({}, {}, {})
+SEATS = set()        # points that are a municipality's seat
+
+def district_points(d):
+    return next((t[norm(d)] for t in DISTRICT if norm(d) in t), None)
+
+def district_of(name):
+    """("Otok", "Sinj") for «Otok (Sinj)»; None where no district is named."""
+    m = BRACKET.match(name or "")
+    if not m or m.group(2).strip().lower() in SAME_TOWN:
+        return None
+    return m.group(1), m.group(2)
+
+def own_keys(names):
+    """{name: key} for the bracketed names that would otherwise share a key with
+    a different name. Every other name keeps the key it has always had."""
+    sharing = collections.defaultdict(set)
+    for n in names:
+        sharing[norm(n)].add(n)
+    keys = {n: norm(n) + "-" + norm(district_of(n)[1])
+            for same in sharing.values() if len(same) > 1
+            for n in same if district_of(n)}
+    # The collection file writes «Gradac, Drniš» where the walk writes «Gradac (Drniš)».
+    keys.update({"%s, %s" % district_of(n): k for n, k in list(keys.items())})
+    return keys
+
+def km(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = (math.sin((la2 - la1) / 2) ** 2
+         + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2)
+    return 12742 * math.asin(math.sqrt(h))
+
+def from_district(name, c):
+    """km from a point to the district the name carries; None when untestable."""
+    d = district_of(name)
+    pts = district_points(d[1]) if d else None
+    return min(km(c, q) for q in pts) if pts else None
+
+def keep_in_district(name, c, how):
+    """Hold an automatic coordinate to the district in the name. A bearer of the
+    name inside the district wins over one outside it; with none inside, there
+    is no dot, because a namesake's dot reads as a finding. Among several
+    inside, a municipal seat of that very name comes first (Blato on Korčula
+    has a nearer namesake across the water), then the nearest."""
+    d = district_of(name)
+    if not d or how == "hand-checked" or not district_points(d[1]):
+        return c, how
+    near = c is not None and from_district(name, c) <= DISTRICT_KM
+    # A gazetteer name match is only the first namesake that passed an earlier
+    # test, so it is chosen again here; any other source is kept if it is near.
+    if near and not how.startswith("geonames"):
+        return c, how
+    found = [x for x in ALL.get(norm(d[0]), [])
+             if x[2] == "HR" and from_district(name, x[:2]) <= DISTRICT_KM]
+    if found:
+        best = min(found, key=lambda x: (not (x[:2] in SEATS and norm(x[3]) == norm(d[0])),
+                                         from_district(name, x[:2]), x[:2]))
+        return [best[0], best[1]], "geonames-disambiguated"
+    return (c, how) if near else (None, None)
+
 def volkey(t):
     """Years and letters only, order-insensitive — the same key the map panel
     uses to recognise that «Births (Rođeni) 1716-1884» and «1716–1884 · Births
@@ -143,6 +220,15 @@ def gazetteer(d):
             continue
         for line in open(p, encoding="utf-8"):
             f = line.rstrip("\n").split("\t")
+            if cc == "HR" and len(f) >= 15 and f[7].startswith("PPLA"):
+                SEATS.add((round(float(f[4]), 5), round(float(f[5]), 5)))
+            if cc == "HR" and len(f) >= 15 and (f[6] in ("P", "A") or f[7] == "ISL"):
+                own = DISTRICT[0] if f[6] == "A" or f[7].startswith(("PPLA", "PPLC")) else DISTRICT[1]
+                for into, names in ((own, {f[1], f[2]}),
+                                    (DISTRICT[2], {x.strip() for x in f[3].split(",")})):
+                    for n in names:
+                        if len(norm(n)) > 2:
+                            into.setdefault(norm(n), []).append((float(f[4]), float(f[5])))
             # A village too small for GeoNames to call it a populated place is
             # often in the file anyway, as its CHURCH or its railway stop —
             # and a parish church is exactly the thing this map wants to put a
@@ -560,9 +646,12 @@ def main():
             if p.get("lat"):
                 prev[p["key"]] = (p["lat"], p["lon"], GEO_RENAME.get(p.get("geo"), p.get("geo")))
 
+    fsc = json.load(open(FSC, encoding="utf-8")) if os.path.exists(FSC) else {"p": [], "b": {}, "f": []}
+    keys = own_keys({name for _, name, _ in fsc["p"]})
+
     places = {}
     def P(name, key=None):
-        k = key or norm(name)
+        k = key or keys.get(name.replace(", Croatia", "").strip()) or norm(name)
         return places.setdefault(k, {"key": k, "name": name.replace(", Croatia", "").strip(),
                                      "alt": set(), "layers": set(), "c": None, "geo_alt": None,
                                      "src": {}})
@@ -595,7 +684,6 @@ def main():
             p["c"] = p["c"] or c
 
     # ---- 2. FamilySearch Croatia, from the walk
-    fsc = json.load(open(FSC, encoding="utf-8")) if os.path.exists(FSC) else {"p": [], "b": {}, "f": []}
     for lay, name, wp in fsc["p"]:
         p = P(name); p["alt"].add(name); p["layers"].add(lay)
         sh = p["src"].setdefault("fs-hr", {"shelves": {}})
@@ -851,9 +939,10 @@ def main():
                     if in_box(cand[0], cand[1], box):
                         return [cand[0], cand[1]], "geonames-disambiguated"
         if k in prev: return list(prev[k][:2]), prev[k][2]
-        if k in atlas and atlas[k].get("lat"):
-            return [atlas[k]["lat"], atlas[k]["lon"]], "atlas"
-        if k in gaz: return list(gaz[k][:2]), "geonames"
+        n = norm(p["name"])          # not the key: a split name's key carries its district
+        if n in atlas and atlas[n].get("lat"):
+            return [atlas[n]["lat"], atlas[n]["lon"]], "atlas"
+        if n in gaz: return list(gaz[n][:2]), "geonames"
         raw, cand = p["name"], []
         m = re.search(r"\(([^)]+)\)", raw)
         if m: cand.append(m.group(1))
@@ -891,8 +980,12 @@ def main():
 
     out, src_count = [], collections.Counter()
     for k, p in sorted(places.items(), key=lambda kv: kv[1]["name"]):
-        c, how = resolve(p)
+        c, how = keep_in_district(p["name"], *resolve(p))
         gr = gaz_row(p)
+        # Older names come from one gazetteer row; a namesake's are not this place's.
+        d = district_of(p["name"])
+        if gr and d and district_points(d[1]) and (not c or km(c, gr[:2]) > 5):
+            gr = None
         # gaz rows are (lat, lon, cc, canonical name, alternates)
         # Not for a split place: the name lookup is what confused the two, and
         # it handed Lešće na Dobri the other village's name as an older one.
