@@ -1,0 +1,16 @@
+---
+/* The record pages behind the readings, drawn by the kit. The rows are the plates that are pictures of a record, chosen by
+   scripts/build-snapshot-rows.py, and any find added by hand in sources/snapshots.psv. */
+import Base from "../layouts/Base.astro";
+import Snapshots from "@daviddef/archive-kit/components/Snapshots.astro";
+import { u } from "../lib/url.js";
+import S from "../data/snapshots.json";
+---
+<Base title="The Pages Themselves" noautolink={true}
+  eyebrow={`${S.count} finds · ${S.images} images`}
+  dek="Register pages, certificates, camp papers, printed lists and headstones from this archive, gathered by the book or holding they come from.">
+  <Snapshots rows={S.rows} u={u}
+    credit="The originals belong to whoever keeps them, among them the Državni arhiv u Pazinu, the Hrvatski državni arhiv in Zagreb (filmed by the Genealogical Society of Utah and read through FamilySearch), the Archivio di Stato di Udine, the Arolsen Archives and the family itself; each group is headed by its holder. The links to an original on FamilySearch need a free account."
+    note="Every picture here was already published in this archive. Portraits, places and newspaper pages are not shown, nor is a paper that may name a living person, and a sheet or stone photographed twice appears once."
+    links={[["/gallery/", "The Plate Room"], ["/sources/", "Sources"], ["/searched/", "What has been read"], ["/method/", "Method"]]} />
+</Base>
