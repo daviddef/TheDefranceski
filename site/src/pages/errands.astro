@@ -38,7 +38,7 @@ const sentCount = e.rows.filter((r) => r.sent && !/^\*\*Done/.test(String(r.sent
 const groups = [{
   rows: e.rows.map((r) => { const seen = new Set(); const pl = (h) => inPlaces(h, { unbased: true, seen }); return ({
     n: r.n, who: pl(mdpsUnbased(r.who)), what: `<span id="errand-${r.n}"></span>` + pl(mdpsUnbased(r.what)), ref: mdpsUnbased(r.ref), why: pl(mdpsUnbased(r.why)),
-    ask: mdpsUnbased(r.ask), draft: mdpsUnbased(r.draft), sent: _plainq(r.sent),
+    ask: mdpsUnbased(r.ask), draft: mdpsUnbased(r.draft), sent: r.sent === true ? "​" : r.sent ? _plainq(r.sent) : "",
     stateLabel: (PRI[r.pri] || [r.pri])[0],
     colour: (PRI[r.pri] || [])[1],
   }); }),
