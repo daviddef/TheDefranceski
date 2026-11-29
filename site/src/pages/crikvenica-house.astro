@@ -134,7 +134,7 @@ const g = c.nextGen;
     ))}
   </div>
   <p class="prose note" style="margin-top:22px">{c.kovacina.close}</p>
-  <p class="prose cap" style="margin-top:12px">{c.kovacina.next}</p>
+  <p class="prose cap" style="margin-top:12px" set:html={mdHtml(c.kovacina.next)}></p>
 
 <section class="blk">
   <h2>{c.builtit.heading}</h2>
