@@ -101,7 +101,7 @@ PLATES = [
  # ---- Gračišće: the parish record of the direct line -----------------
  ("dapa-letter-1", "Unsorted Scan - [Unread] Epson_27072021203248.jpg", 0,
   "gracisce", "Državni arhiv u Pazinu to David Defranceski, 26 April 2021",
-  "The Pazin State Archive answers a request made eight days earlier: the copy from the Gračišće birth register for Josip Defranceschi is enclosed. Itemised at 117 kuna — research 50, certified A3 copy 7, overseas postage 60.",
+  "The Pazin State Archive answers a request made eight days earlier: the copy from the Gračišće birth register for Josip Defranceschi is enclosed. Itemised at 117 kuna — research 50, certified A3 copy 7, overseas postage 60. The archive has blacked out the home address and the signature.",
   "Državni arhiv u Pazinu (DAPA)"),
  ("gracisce-1863", "Unsorted Scan - [Unread] Epson_27072021203422.jpg", 0,
   "gracisce", "Liber Baptizatorum, Gračišće 1841–1899",
@@ -681,6 +681,11 @@ def run(cmd):
         return False
     return True
 
+# Parts of a scan the archive blacks out before publishing it, as rectangles in pixels of the full web plate.
+BLACKOUT = {
+ "dapa-letter-1": [(745, 569, 981, 627), (791, 1250, 896, 1291)],   # a home address; a signature
+}
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     man, missing = [], []
@@ -691,9 +696,11 @@ def main():
         full = os.path.join(OUT, pid + ".webp")
         thumb = os.path.join(OUT, pid + "-t.webp")
         rotate = ["-rotate", str(rot)] if rot else []
-        ok  = run(["magick", src, "-auto-orient"] + rotate +
-                  ["-resize", "1800x1800>", "-quality", "82", full])
-        ok &= run(["magick", src, "-auto-orient"] + rotate +
+        black = [a for b in BLACKOUT.get(pid, []) for a in ("-draw", "rectangle %d,%d %d,%d" % b)]
+        ok  = run(["magick", src, "-auto-orient"] + rotate + ["-resize", "1800x1800>"] +
+                  (["-fill", "#141414"] + black if black else []) + ["-quality", "82", full])
+        # a plate with parts blacked out makes its thumbnail from the blacked-out copy, never from the scan
+        ok &= run(["magick"] + ([full] if black else [src, "-auto-orient"] + rotate) +
                   ["-resize", "700x700>", "-quality", "78", thumb])
         if not ok: continue
         w = h = 0
