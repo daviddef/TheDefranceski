@@ -643,6 +643,7 @@ def ptree(name, row=None):
         if myY is None and isinstance(row.get("bEst"), int):
             estY = row["bEst"]
             t["est"] = [estY, row.get("bEstRange") or [estY - 11, estY + 9], row.get("yfrom") or ""]
+            if row.get("d"): t["died"] = row["d"]    # the page must not say «no recorded year» over a recorded death
     t["gate"] = []
     if row and row.get("rel"): t["self"]["rel"] = row["rel"]
     if row and row.get("me"): t["self"]["me"] = True
@@ -934,7 +935,11 @@ for slug, rows in by_slug.items():
     yrs = "–".join([str(r0["b"]) if r0.get("b") else "", str(r0["d"]) if r0.get("d") else ""]).strip("–")
     if r0.get("place"):
         facts.append(["Place", r0["place"]] + ([f"/places/{r0['placeSlug']}/"] if r0.get("placeSlug") else []))
-    if yrs: facts.append(["Years", yrs + (f" \u00b7 from {r0['yfrom']}" if r0.get("yfrom") else "")])
+    if not r0.get("b") and r0.get("bEst") and r0.get("d") and r0.get("yfrom"):
+        # a death year alone read as «1757 \u00b7 from estimated from \u2026», as though 1757 were the estimate
+        _rg = r0.get("bEstRange") or []
+        facts.append(["Years", f"died {r0['d']} \u00b7 born about {r0['bEst']}" + (f" (somewhere {_rg[0]}\u2013{_rg[1]})" if len(_rg) == 2 else "") + f", {r0['yfrom']}"])
+    elif yrs: facts.append(["Years", yrs + (f" \u00b7 from {r0['yfrom']}" if r0.get("yfrom") else "")])
     elif YEAR_FROM.get(slug) and not _all_living:
         # the roster has no year, but a register this archive read does. The
         # page said «estimated, not recorded» over the top of a date that was

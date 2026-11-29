@@ -209,6 +209,10 @@ RULES = [
     ("the research map's one \u00abLe\u0161\u0107e\u00bb dot at 45.68333, 15.31667 (29 Nov 2026: two parishes, Li\u010dko Le\u0161\u0107e and Le\u0161\u0107e na Dobri)",
      r"\"lat\": 45\.68333, \"lon\": 15\.31667",
      {"corrections.json", "dossiers.json", "searchindex.json"}),
+    ("the six children of Joannes Defranceschi and Joanna Cleva given to a second couple, Zuanne and Elena",
+     # corrected 30 November 2026; the corrections row tells it without these words
+     r"household h137|name a father Zuanne and a mother Elena at Omi|different couple of the same forenames",
+     {"corrections.json", "worklist.json", "searched.json"}),
 ]
 
 def main():
