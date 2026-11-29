@@ -49,27 +49,28 @@
  ],
  "kml": "data/genealogy-resources-croatia.kml",
  "stats": {
-  "places": 1287,
-  "placed": 1246,
-  "volumes": 7771,
-  "read": 6,
-  "worked": 23,
-  "listed": 1253,
-  "untouched": 1253,
+  "places": 1313,
+  "placed": 1267,
+  "inheritedPins": 4,
+  "volumes": 7815,
+  "read": 12,
+  "worked": 56,
+  "listed": 1239,
+  "untouched": 1239,
   "byProgress": {
-   "none": 5,
-   "untouched": 1253,
-   "worked": 23,
-   "started": 6,
+   "none": 6,
+   "untouched": 1239,
+   "worked": 56,
+   "started": 12,
    "done": 0
   },
   "volumesRead": 18,
   "researchers": 372,
   "bySource": {
    "fs-hr": {
-    "places": 1205,
-    "volumes": 5299,
-    "walked": 1205
+    "places": 1229,
+    "volumes": 5343,
+    "walked": 1229
    },
    "fs-it": {
     "places": 26,
@@ -113,7 +114,7 @@
    }
   },
   "byLayer": {
-   "rc": 998,
+   "rc": 1016,
    "orth": 240,
    "gc": 15,
    "civil": 53,
@@ -246,9 +247,9 @@
   "fsPending": 0,
   "crossChecked": 30,
   "timelineGaps": {
-   "rows": 308,
-   "places": 176,
-   "clean": 558
+   "rows": 309,
+   "places": 177,
+   "clean": 562
   },
   "gaps": 787,
   "gapsBy": {
@@ -259,8 +260,7 @@
    "fs-it-pola>fs-hr": 4,
    "fs-hr>fs-it-pola": 11
   },
-  "linked": 5299,
-  "inheritedPins": 4
+  "linked": 5343
  },
  "places": [
   {
@@ -1580,17 +1580,27 @@
     }
    },
    "volumes": 8,
-   "reads": 4,
+   "reads": 22,
    "readrows": [
+    {
+     "t": "⭐⭐⭐ FamilySearch — BAKAR MARRIAGES 1739–1808, film 005494714: the Gologorica groom's wedding, found and READ, with «ex Gollogorizza» in the entry",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ NIL — Catharina née Jablich's marriage is NOT in the Gologorica register 1779–1788; and the entry that is probably hers has been on the Bakar page for a week",
+     "w": "9 Oct 2026",
+     "o": "nil"
+    },
     {
      "t": "«Galeb» and «Kvarner», the two Bakar newspapers",
      "w": "Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "FamilySearch — Croatian church books, Bakar country and Crikvenica",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "«Stemmi della nobiltà di Buccari», Bakarski zbornik 2 (1996)",
@@ -1601,6 +1611,36 @@
      "t": "Bakar parish registers",
      "w": "—",
      "o": "pending"
+    },
+    {
+     "t": "Seven register pages David had cited and nobody had opened",
+     "w": "22 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "DRAGA BIRTHS (parish of St Anthony, Bakar valley; waypoint title 1785–1817, 1815–1855), images 7–108 7–311 read (both baptism books to their ends, and the priest's papers 85–165): the first baptism book 1796–1817, Xanich's copied papers, and the second book (printed form) December 1815 to 20 February 1855, and the day the priest of the name stops, the priest who writes the surname, and a Defranceschi godfather",
+     "w": "4 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "BAKAR (BUCCARI) DEATHS 1773–1823, «Liber Mortuorum» vol. I (waypoint 9R28-DPV), images 103–105 only (August to December 1808: «Adulti Mortui» and «Parvuli Mortui» columns): no Defranceschi and no priest's burial; the book is NOT walked",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BAKAR (BUCCARI) DEATHS 1773–1815, «Liber Mortuorum» vol. I (waypoint 9R28-DPV), images 5–47 (1773 to December 1790): two Defranceschi entries, a child of 1775 and an adult of 1785; no Kovačina and no Kalanj; the book is NOT walked",
+     "w": "4 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "BAKAR (BUCCARI) DEATHS 1773–1815, «Liber Mortuorum» vol. I (waypoint 9R28-DPV), images 48–142 (December 1790 to 30 November 1815): no Defranceschi, no Kovačina and no Kalanj in any role; the book is NOT walked",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BAKAR (BUCCARI) DEATHS 1815–1823, «Liber Defunctorum» Tomus II (JU 36 Bakar 15, waypoint 9R28-DPV), images 148–207 (4 November 1815 to 28 May 1823): two entries already known from the index, now read on the page (Petrus Defranceski, 2 November 1818; the widow Catharina Defranceschi, 7 April 1819); nothing else of the three names; the book is NOT walked and its 1823–1857 part is not on this film",
+     "w": "4 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -2250,7 +2290,7 @@
    "lat": 44.97,
    "lon": 14.06,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -3438,8 +3478,14 @@
     }
    },
    "volumes": 138,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "DAPA ZM34K-214 — Gologorica DEATHS, pages 65–66 (M01069261), 1826 — a Defranceschi buried at Barban, and the index decoded",
+     "w": "6 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -5341,8 +5387,8 @@
    "older": [
     "Caisole"
    ],
-   "lat": 45.77,
-   "lon": 18.60361,
+   "lat": 45.11056,
+   "lon": 14.35472,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -7635,8 +7681,8 @@
    "older": [
     "Blatta"
    ],
-   "lat": 43.48197,
-   "lon": 16.84351,
+   "lat": 42.94083,
+   "lon": 16.79167,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -9950,7 +9996,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -10394,7 +10440,7 @@
    "lat": 45.1747,
    "lon": 14.7592,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -10402,16 +10448,61 @@
     "fs-hr": {
      "shelves": {
       "rc": {
-       "wp": "9R2S-7MS:391644801,392051001",
+       "wp": "9RKB-JWL:391644801,391644802",
        "books": [
         {
-         "t": "Births (Rođeni) 1831-1847 Marriages (Vjenčani) 1831-1858",
-         "wp": "9R2S-7M3:391644801,392051001,392051002",
-         "from": 1831,
-         "to": 1858,
-         "ark": "3:1:3QS7-899C-T9Q6-W",
+         "t": "Births (Rođeni) 1678-1736 Marriages (Vjenčani) 1678-1738 Deaths (Umrli) 1678-1744",
+         "wp": "9RKB-J49:391644801,391644802,391645701",
+         "from": 1678,
+         "to": 1744,
+         "ark": "3:1:3QSQ-G99C-2P5Z",
          "cc": "2040054",
-         "wc": "9R2S-7M3:391644801,392051001,392051002"
+         "wc": "9RKB-J49:391644801,391644802,391645701"
+        },
+        {
+         "t": "Births (Rođeni) 1815-1858 Marriages (Vjenčani) 1815-1821, 1853-1858 Deaths (Umrli) 1787-1843",
+         "wp": "9RKB-JWG:391644801,391644802,391648001",
+         "from": 1787,
+         "to": 1858,
+         "ark": "3:1:3QS7-L99C-2KF2",
+         "cc": "2040054",
+         "wc": "9RKB-JWG:391644801,391644802,391648001"
+        },
+        {
+         "t": "Births (Rođeni) 1858-1886",
+         "wp": "9R2Z-ZNG:391644801,391644802,391659901",
+         "from": 1858,
+         "to": 1886,
+         "ark": "3:1:3QSQ-G99X-PX82",
+         "cc": "2040054",
+         "wc": "9R2Z-ZNG:391644801,391644802,391659901"
+        },
+        {
+         "t": "Deaths (Umrli) 1843-1858",
+         "wp": "9RKB-HZ7:391644801,391644802,391644803",
+         "from": 1843,
+         "to": 1858,
+         "ark": "3:1:939V-5YKN-6",
+         "cc": "2040054",
+         "wc": "9RKB-HZ7:391644801,391644802,391644803"
+        },
+        {
+         "t": "Deaths (Umrli) 1858-1898",
+         "wp": "9R28-L23:391644801,391644802,391651401",
+         "from": 1858,
+         "to": 1898,
+         "ark": "3:1:3QS7-899X-RBR7",
+         "cc": "2040054",
+         "wc": "9R28-L23:391644801,391644802,391651401"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1858-1900",
+         "wp": "9R28-L2Q:391644801,391644802,391654901",
+         "from": 1858,
+         "to": 1900,
+         "ark": "3:1:3QS7-899X-RBR7",
+         "cc": "2040054",
+         "wc": "9R28-L2Q:391644801,391644802,391654901"
         }
        ]
       }
@@ -10441,7 +10532,7 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 1,
+     "n": 6,
      "walked": true
     },
     "fs-cat": {
@@ -10449,7 +10540,116 @@
      "walked": true
     }
    },
-   "volumes": 3,
+   "volumes": 8,
+   "reads": 14,
+   "readrows": [
+    {
+     "t": "A catalogue correction: two Vinodol parishes DO have marriage films covering 1883–1889",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    },
+    {
+     "t": "Bribir marriages 1882–1890 — the last filmed Vinodol marriage register, read end to end",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR DEATHS 29 January 1843 – 2 March 1858 (waypoint 9RKB-HZ7, roll 31, 100 images): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the book is NOT walked",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (DALMATIA, ORTHODOX) BIRTHS 1831–1847 and MARRIAGES to 1858 (waypoint 9R2S-7M3, roll 14, 145 images): images 5-41 read; the book is the Scardona Bribir, not the Vinodol one; nothing of Defranceschi, Kovačina or Kalanj in what was read",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) BIRTHS 1815–1853 (waypoint 9RKB-JWG, roll 30, images 6–304): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) BIRTHS 1854–1858 (waypoint 9RKB-JWG, roll 30, images 309–323): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) MARRIAGES 1816–1821 and 1853–1858 (waypoint 9RKB-JWG, roll 30, images 328–349): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) DEATHS 1787–1836 (waypoint 9RKB-JWG, roll 30, images 355–543): every register page looked at once; three Defranceschi entries (1798, 1801, 1817) and a Kallay[n] lead (1827); the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "BRIBIR (VINODOL) DEATHS 1837 – 16 May 1843 (waypoint 9RKB-JWG, roll 30, images 547–576): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) MARRIAGES 1858–1900 (Croatian State Archives microfilm, roll 10, item 1, images 6–186): every image looked at once by readers; no Defranceschi, no Kovačina and no Kalanj in any role; cells named open; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) DEATHS 1858–1898 (waypoint 9R28-L23, Croatian State Archives microfilm roll 10, item 2, images 197–587): every image looked at once by readers; no Defranceschi, no Kovačina and no Kalanj in any role; the Kićeri Kaliman cells zoomed and settled as not Kalanj; other cells named open; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "BRIBIR (VINODOL) BAPTISMS 1858–1886 (Croatian State Archives microfilm, roll 9, 412 images; entries images 4–405): every image looked at once by readers; no Defranceschi, no Kovačina and no Kalanj that the readers or I could settle, in any role; one later note on image 398 left open; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    }
+   ],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "bribir-sibenik",
+   "name": "Bribir (Šibenik)",
+   "alt": [],
+   "older": [],
+   "lat": 43.92157,
+   "lon": 15.84405,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2S-7MS:391644801,392051001",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1831-1847 Marriages (Vjenčani) 1831-1858",
+         "wp": "9R2S-7M3:391644801,392051001,392051002",
+         "from": 1831,
+         "to": 1858,
+         "ark": "3:1:3QS7-899C-T9Q6-W",
+         "cc": "2040054",
+         "wc": "9R2S-7M3:391644801,392051001,392051002"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -10469,7 +10669,7 @@
    "lat": 45.0025,
    "lon": 15.13389,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -10509,8 +10709,24 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 3,
+   "readrows": [
+    {
+     "t": "HDA — Zbirka dopunskih mikrofilmova matičnih knjiga (HR-HDA-1448), Brinje",
+     "w": "29 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Where the PRE-1882 Brinje registers are — and why every series starts where it does",
+     "w": "30 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Milić, «Zbirka matičnih knjiga u HDA» (2017) — the 1860 rule, and why Anna's baptism is nowhere",
+     "w": "30 Sept 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -12222,8 +12438,8 @@
    "name": "Cerje (Samobor)",
    "alt": [],
    "older": [],
-   "lat": 45.9,
-   "lon": 16.41667,
+   "lat": 45.77677,
+   "lon": 15.69355,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -12342,7 +12558,7 @@
   },
   {
    "key": "cernik",
-   "name": "Cernik (Nova Gradiška)",
+   "name": "Cernik",
    "alt": [],
    "older": [],
    "lat": 45.3513,
@@ -12350,7 +12566,54 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "jew",
+    "jew"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "jew": {
+       "wp": "9R2D-82H:391643901,391661101",
+       "books": [
+        {
+         "t": "Births (Rođeni), Marriages (Vjenčani), Deaths (Umrli) 1861-1900",
+         "wp": "9R2D-82C:391643901,391661101,391661102",
+         "from": 1861,
+         "to": 1900,
+         "ark": "3:1:3QS7-899X-1SQQ",
+         "cc": "2040054",
+         "wc": "9R2D-82C:391643901,391661101,391661102"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "cernik-novagradiska",
+   "name": "Cernik (Nova Gradiška)",
+   "alt": [],
+   "older": [],
+   "lat": 45.28861,
+   "lon": 17.38194,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
     "rc"
    ],
    "sources": {
@@ -12468,31 +12731,17 @@
          "wc": "9R2X-HZS:391644801,391782601,391787801"
         }
        ]
-      },
-      "jew": {
-       "wp": "9R2D-82H:391643901,391661101",
-       "books": [
-        {
-         "t": "Births (Rođeni), Marriages (Vjenčani), Deaths (Umrli) 1861-1900",
-         "wp": "9R2D-82C:391643901,391661101,391661102",
-         "from": 1861,
-         "to": 1900,
-         "ark": "3:1:3QS7-899X-1SQQ",
-         "cc": "2040054",
-         "wc": "9R2D-82C:391643901,391661101,391661102"
-        }
-       ]
       }
      }
     }
    },
    "counts": {
     "fs-hr": {
-     "n": 13,
+     "n": 12,
      "walked": true
     }
    },
-   "volumes": 13,
+   "volumes": 12,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -12650,7 +12899,7 @@
    "lat": 45.27806,
    "lon": 14.01222,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [],
    "sources": {
     "dapa": {
@@ -12878,8 +13127,44 @@
     }
    },
    "volumes": 24,
-   "reads": 0,
-   "readrows": [],
+   "reads": 7,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the Grah wife's BURIAL entry found, and the reels hold NO Gologorica marriage register after February 1788",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⚠ DAPA ZM34K-214 — two Grah follow-ups: «Grah-Jopan» WITHDRAWN to a question, and Cerovlje house 12 is an Opašić house",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "✔✔✔ DAPA ZM34K-214 — CEROVLJE's «Status animarum» READ END TO END: nine Grah households, a Grah priest, and a controlled NIL for Defranceschi",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — CEROVLJE's «Status animarum» opened for the first time: three GRAH households, three forms of the name, and a clergy list 1871–1979",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-214 — a LOOSE SLIP inside «Liber Baptizatorum II»: a Cerovlje extract of 1793, and the same opening shot twice",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — «Liber Baptizatorum II» 1767–1768: a census row gets its BAPTISM to the day, and the archpriest of Cerovlje came over to give it",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "DAPA ZM34K-214 — Gologorica STATUS ANIMARUM 1826, «Locus ex quo vel ad quem» harvested across M01069319–M01069336",
+     "w": "7 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -13917,22 +14202,22 @@
     }
    },
    "volumes": 6,
-   "reads": 6,
+   "reads": 56,
    "readrows": [
     {
      "t": "MyHeritage live tree — the three households of Anton Rudolf's other children",
      "w": "16 Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "FamilySearch — Fužine and Crikvenica film coverage, read off the catalogue",
      "w": "15 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "FamilySearch — Croatian church books, Bakar country and Crikvenica",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "Matični ured Crikvenica — death register 1943",
@@ -13942,12 +14227,42 @@
     {
      "t": "Crikvenica baptisms, 1901–1903",
      "w": "Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Hotel Kvarner Palace, Crikvenica — the former Hotel Therapia",
      "w": "12 Sept 2026, answered",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "Crikvenica marriages 1895 — Petar Kovačina, joiner, and the resort being built",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Crikvenica marriages 1899 — a Kalanj in the book, and he is not Anna's brother",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Crikvenica marriages 1899 — Anna Kalanj's brother, found by reading the film that does not contain her husband",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "The surname put straight to the index — and two children's entries read back",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "The Kovačina marriage of 1895 — and the question the archive refused to guess at",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Crikvenica births 1896, read entry by entry — and the reason 1897 cannot be read at all",
+     "w": "20 Sept 2026",
+     "o": "nil"
     }
    ],
    "vread": 0,
@@ -14058,8 +14373,8 @@
    "name": "Crnagora (Putniković)",
    "alt": [],
    "older": [],
-   "lat": 43.44667,
-   "lon": 17.26639,
+   "lat": 42.87278,
+   "lon": 17.52583,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -14426,6 +14741,60 @@
   },
   {
    "key": "dabar",
+   "name": "Dabar",
+   "alt": [],
+   "older": [],
+   "lat": 44.955,
+   "lon": 15.31,
+   "geo": "geonames-disambiguated",
+   "cat": "worked",
+   "layers": [
+    "orth"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "orth": {
+       "wp": "9R26-C6G:391644701,391815201",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1897-1903",
+         "wp": "9R26-C6P:391644701,391815201,391644403",
+         "from": 1897,
+         "to": 1903,
+         "ark": "3:1:3QS7-899F-9KBK",
+         "cc": "2040054",
+         "wc": "9R26-C6P:391644701,391815201,391644403"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "hrcak.srce.hr, and the Croatian «Dabar» repositories",
+     "w": "Sept 2026",
+     "o": "blocked"
+    }
+   ],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "dabar-otocac",
    "name": "Dabar (Otočac)",
    "alt": [],
    "older": [],
@@ -14434,7 +14803,6 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "orth",
     "rc"
    ],
    "sources": {
@@ -14480,31 +14848,17 @@
          "wc": "9R2D-6T1:391644801,391801801,391802301"
         }
        ]
-      },
-      "orth": {
-       "wp": "9R26-C6G:391644701,391815201",
-       "books": [
-        {
-         "t": "Births (Rođeni) 1897-1903",
-         "wp": "9R26-C6P:391644701,391815201,391644403",
-         "from": 1897,
-         "to": 1903,
-         "ark": "3:1:3QS7-899F-9KBK",
-         "cc": "2040054",
-         "wc": "9R26-C6P:391644701,391815201,391644403"
-        }
-       ]
       }
      }
     }
    },
    "counts": {
     "fs-hr": {
-     "n": 5,
+     "n": 4,
      "walked": true
     }
    },
-   "volumes": 5,
+   "volumes": 4,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -15670,7 +16024,7 @@
    "lat": 45.40083,
    "lon": 14.79972,
    "geo": "geonames",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -15774,8 +16128,14 @@
     }
    },
    "volumes": 9,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch — «Croatia, Delnice Deanery Catholic Church Books, 1571-1926» (collection 1875189)",
+     "w": "15 Sept 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -16359,12 +16719,60 @@
    "gapSpans": []
   },
   {
-   "key": "dobranje",
+   "key": "dobranje-cistaprovo",
    "name": "Dobranje (Cista Provo)",
    "alt": [],
    "older": [],
    "lat": 43.55861,
    "lon": 16.91389,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2C-92H:391644801,392320701",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1769-1834 Deaths (Umrli) 1771-1820 Marriages (Vjenčani) 1769-1834",
+         "wp": "9R2C-92C:391644801,392320701,392320702",
+         "from": 1769,
+         "to": 1834,
+         "ark": "3:1:3QSQ-G99X-KZ1Y",
+         "cc": "2040054",
+         "wc": "9R2C-92C:391644801,392320701,392320702"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "dobranje-zazablje",
+   "name": "Dobranje (Zažablje)",
+   "alt": [],
+   "older": [],
+   "lat": 42.98417,
+   "lon": 17.69778,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -16694,8 +17102,8 @@
    "name": "Dol (Hvar)",
    "alt": [],
    "older": [],
-   "lat": 45.25444,
-   "lon": 14.62222,
+   "lat": 43.16806,
+   "lon": 16.61667,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -18429,7 +18837,7 @@
    ],
    "lat": 46.36734,
    "lon": 16.64936,
-   "geo": "geonames",
+   "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
     "civil",
@@ -19009,12 +19417,17 @@
     }
    },
    "volumes": 3,
-   "reads": 1,
+   "reads": 2,
    "readrows": [
     {
      "t": "Donji Proložac, deaths 1837–1859 — swept page by page",
      "w": "Sept 2026",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "The family's own photographs of the Imotski and Donji Proložac cemeteries (29 May and 2 June 2019), read 18 Nov 2026",
+     "w": "18 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 1,
@@ -19507,11 +19920,9 @@
    "key": "draga",
    "name": "Draga (Rijeka)",
    "alt": [],
-   "older": [
-    "Pozeska Draga"
-   ],
-   "lat": 45.43833,
-   "lon": 17.62472,
+   "older": [],
+   "lat": 45.31694,
+   "lon": 14.5,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -21282,8 +21693,8 @@
    "name": "Drvenik (Makarska)",
    "alt": [],
    "older": [],
-   "lat": 43.45,
-   "lon": 16.15,
+   "lat": 43.15573,
+   "lon": 17.24854,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -21853,11 +22264,9 @@
    "key": "dubrava",
    "name": "Dubrava (Vrbovec)",
    "alt": [],
-   "older": [
-    "Zagrebacka Dubrava"
-   ],
-   "lat": 45.83361,
-   "lon": 16.06361,
+   "older": [],
+   "lat": 45.83777,
+   "lon": 16.53751,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -23438,7 +23847,7 @@
    "lat": 44.9297,
    "lon": 13.8039,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -23497,8 +23906,34 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 5,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "Every place string in the archive tested against the province it claims",
+     "w": "22 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "FAŽANA (FASANA) BAPTISMS 1810–1852 (waypoint 9R2H-BZF, roll 9, 122 images; Libro III 1810–1851 and Libro IV 1816–1852): every image looked at once by readers; the Vittorio de Franceschi × Stella Tamborin and Giuseppe × Giovanna Beluzzi households, Natale Mattio's family, the Dignano Moscarda line; no Kalanj, no Kovačina",
+     "w": "16 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FAŽANA (FASANA) DEATHS 1816–1859 (waypoint 9R2H-Y47, roll 9, item 6, 46 images, Liber Defunctorum IV): every image looked at once by a reader, name cells zoomed to level 13, four crops re-read by me; Vittorio d. 20 Mar 1825, the cholera of 1855, Maria Abbà and the children; no Kalanj, no Kovačina",
+     "w": "16 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Search of the parishes round Pola for the baptisms of the «de Francaschi» group (Jacobus, Bartholomeus, Michael, Andrea/Anthea, Elena, Lucia, Maria, Nicolina) of the Pola confirmations of June 1792 (9R2X-SPV); Pola cathedral baptisms 9R2X-BZ9; the Fažana and Premantura rows already on file",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -24325,12 +24760,22 @@
     }
    },
    "volumes": 5,
-   "reads": 1,
+   "reads": 3,
    "readrows": [
     {
      "t": "FamilySearch — Fužine and Crikvenica film coverage, read off the catalogue",
      "w": "15 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "The Hreljac index, searched for Ruža's father at Fužine",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "Ruža's parents are not reachable through FamilySearch — Fužine is not in the index for this surname",
+     "w": "21 Sept 2026",
+     "o": "nil"
     }
    ],
    "vread": 0,
@@ -24657,8 +25102,8 @@
    "name": "Galovac (Zadar)",
    "alt": [],
    "older": [],
-   "lat": 45.84167,
-   "lon": 16.85583,
+   "lat": 44.07139,
+   "lon": 15.39333,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -25533,7 +25978,7 @@
    "lat": 45.25778,
    "lon": 14.03417,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [],
    "sources": {
     "dapa": {
@@ -25748,8 +26193,69 @@
     }
    },
    "volumes": 22,
-   "reads": 0,
-   "readrows": [],
+   "reads": 185,
+   "readrows": [
+    {
+     "t": "⚠⚠ DAPA ZM34K-214 — the 1826 «Nrus. Domus» column: two pages a house-number pair cannot explain, and three Defranceschi house numbers",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the baptism book's MARGINS are a substitute for both registers these reels do not hold: deaths to 1954, and «Extr. za ženidbu» marriage certificates",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — «GRAH-ŽIPAN» confirmed in a clear hand: the second element is an OFFICE, and Marianna is «Grah-Missan»",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the Grah wife's BURIAL entry found, and the reels hold NO Gologorica marriage register after February 1788",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⚠ DAPA ZM34K-214 — two Grah follow-ups: «Grah-Jopan» WITHDRAWN to a question, and Cerovlje house 12 is an Opašić house",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the 1894 Gologorica register SWEPT END TO END: three marriages the archive did not have, and a register of LAST RITES where the death book is missing",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the 1862 Gologorica register SWEPT END TO END: two Grah wives the index cannot see, two household BYNAMES, and a marriage this archive carried as a death",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the Gologorica baptism book's PATRINI and MATER columns SWEPT: one Grah in 99 frames, and the register puts her EX GALLIGNANA",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⚠ DAPA ZM34K-214 — the Gologorica DEATHS index STOPS AT PAGE 71 (about 1830) while the register runs to page 135 (1880)",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the 1921 Gologorica Status Animarum swept END TO END: a clean nil for the Grah, and the register CITES THE DECREES that renamed the parish",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the 1862, 1894 and 1921 censuses: TWO carry their own indexes, one Grah in all three, and a surname changed by DECREE OF THE PREFECT OF POLA",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "✔✔ DAPA ZM34K-214 — the 1826 STATUS ANIMARUM swept end to end for GRAH: one in 121 frames, and she is a «Grah-Mišan»",
+     "w": "11 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -25883,14 +26389,69 @@
    "gapSpans": []
   },
   {
-   "key": "gorica",
+   "key": "gorica-pag",
    "name": "Gorica (Pag)",
    "alt": [],
-   "older": [
-    "Gorizza"
+   "older": [],
+   "lat": 44.39917,
+   "lon": 15.11861,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
    ],
-   "lat": 45.7125,
-   "lon": 16.07556,
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2C-T3B:391644801,392307401",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1825-1892",
+         "wp": "9R2C-TQ9:391644801,392307401,392307402",
+         "from": 1825,
+         "to": 1892,
+         "ark": "3:1:3QS7-L99X-L9W2",
+         "cc": "2040054",
+         "wc": "9R2C-TQ9:391644801,392307401,392307402"
+        },
+        {
+         "t": "Deaths (Umrli) 1826-1892",
+         "wp": "9R2C-T31:391644801,392307401,392307501",
+         "from": 1826,
+         "to": 1892,
+         "ark": "3:1:3QS7-L99X-LQKM",
+         "cc": "2040054",
+         "wc": "9R2C-T31:391644801,392307401,392307501"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "gorica-zadar",
+   "name": "Gorica (Zadar)",
+   "alt": [],
+   "older": [],
+   "lat": 44.04139,
+   "lon": 15.4127,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -26106,7 +26667,7 @@
    "lat": 45.94088,
    "lon": 13.62167,
    "geo": "geonames",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [],
    "sources": {
     "matricula": {
@@ -26133,8 +26694,14 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch — «Italy, Gorizia, Census, 1742-1895» (collection 5000449)",
+     "w": "15 Sept 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -28609,6 +29176,63 @@
     "fs-hr": {
      "shelves": {
       "rc": {
+       "wp": "9R2W-Y4S:391644801,392177101",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1812-1861 Marriages (Vjenčani) 1812-1861 Deaths (Umrli) 1812-1861 Births (Rođeni) 1825-1870 Marriages (Vjenčani) 1825-1857 Deaths (Umrli) 1825-1870",
+         "wp": "9R2W-Y43:391644801,392177101,954404301",
+         "from": 1812,
+         "to": 1870,
+         "ark": "3:1:3QSQ-G99X-XT4F",
+         "cc": "2040054",
+         "wc": "9R2W-Y43:391644801,392177101,954404301"
+        },
+        {
+         "t": "Deaths (Umrli) 1870-1895",
+         "wp": "9R24-SPD:391644801,392177101,392177201",
+         "from": 1870,
+         "to": 1895,
+         "ark": "3:1:3QSQ-G99X-X4HB",
+         "cc": "2040054",
+         "wc": "9R24-SPD:391644801,392177101,392177201"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "grabovac-sestanovac",
+   "name": "Grabovac (Šestanovac)",
+   "alt": [],
+   "older": [],
+   "lat": 43.43083,
+   "lon": 16.98667,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
        "wp": "9R2H-H89:391644801,392321001",
        "books": [
         {
@@ -28783,13 +29407,13 @@
    "gapSpans": []
   },
   {
-   "key": "gradac",
-   "name": "Gradac, Drniš",
+   "key": "gradac-makarska",
+   "name": "Gradac (Makarska)",
    "alt": [],
    "older": [],
-   "lat": 43.86146,
-   "lon": 16.15088,
-   "geo": "kml",
+   "lat": 43.10583,
+   "lon": 17.34167,
+   "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
     "rc"
@@ -28821,6 +29445,72 @@
     }
    },
    "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "gradac-drnis",
+   "name": "Gradac, Drniš",
+   "alt": [],
+   "older": [],
+   "lat": 43.86146,
+   "lon": 16.15088,
+   "geo": "kml",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2Z-HZC:391644801,392326501",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1710-1713 Marriages (Vjenčani) 1710-1712",
+         "wp": "9R2Z-HZZ:391644801,392326501,392187101",
+         "from": 1710,
+         "to": 1713,
+         "ark": "3:1:3QSQ-G99X-G86G",
+         "cc": "2040054",
+         "wc": "9R2Z-HZZ:391644801,392326501,392187101"
+        },
+        {
+         "t": "Deaths (Umrli) 1710-1712, 1730-1740",
+         "wp": "9R2Z-HZ6:391644801,392326501,392187201",
+         "from": 1710,
+         "to": 1740,
+         "ark": "3:1:3QSQ-G99X-G8H3",
+         "cc": "2040054",
+         "wc": "9R2Z-HZ6:391644801,392326501,392187201"
+        },
+        {
+         "t": "Deaths (Umrli) 1886-1914",
+         "wp": "9R26-J49:391644801,392326501,392326701",
+         "from": 1886,
+         "to": 1914,
+         "ark": "3:1:3QSQ-G99F-9LLX",
+         "cc": "2040054",
+         "wc": "9R26-J49:391644801,392326501,392326701"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 3,
+     "walked": true
+    }
+   },
+   "volumes": 3,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -28970,8 +29660,56 @@
    "gapSpans": []
   },
   {
-   "key": "gradina",
-   "name": "Gradina, Vrsar",
+   "key": "gradina-porec",
+   "name": "Gradina (Poreč)",
+   "alt": [],
+   "older": [],
+   "lat": 45.15972,
+   "lon": 13.68806,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R28-82X:391644801,392378101",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1845-1889",
+         "wp": "9R28-82F:391644801,392378101,392378102",
+         "from": 1845,
+         "to": 1889,
+         "ark": "3:1:3QS7-899X-R9N7",
+         "cc": "2040054",
+         "wc": "9R28-82F:391644801,392378101,392378102"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "gradina-virovitica",
+   "name": "Gradina (Virovitica)",
    "alt": [],
    "older": [
     "Stara Gradina"
@@ -29073,6 +29811,32 @@
     }
    },
    "volumes": 8,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "gradina",
+   "name": "Gradina, Vrsar",
+   "alt": [],
+   "older": [
+    "Stara Gradina"
+   ],
+   "lat": 45.855,
+   "lon": 17.50722,
+   "geo": "geonames-disambiguated",
+   "cat": "none",
+   "layers": [
+    "rc"
+   ],
+   "sources": {},
+   "counts": {},
+   "volumes": 0,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -29697,12 +30461,67 @@
     }
    },
    "volumes": 32,
-   "reads": 1,
+   "reads": 26,
    "readrows": [
     {
-     "t": "The Eleven of Gračišće, against the American record",
-     "w": "Sept 2026",
-     "o": "hit"
+     "t": "⭐⭐⭐ DAPA ZM34K-215 — GRAČIŠĆE baptisms 1784–1808 swept for GRAH: a household at house 174, «Cives» ten times over, and a Defranceschi godmother to one of its children",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS 1784–May 1808, the PARENTES block (Pater AND Mater) swept row by row: a clean nil",
+     "w": "9 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — the twenty-one Gračišće godparent entries DATED, 1791–1808, and the maiden-name test run",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS 1783–May 1808, the PATRINI column swept row by row (M01070190–M01070226): ~20 Defranceschi, all «cives»",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS 1667–1745 (sig. 3.1), swept frame by frame — COMPLETE, 188 frames",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS 1746 – May 1808 SWEPT IN FULL (M01070132–M01070226): six Defranceschi, all godparents, five «of Gologorica»",
+     "w": "7 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS, the PROSE half swept frame by frame (M01070132–, in progress): the first Defranceschi, and he is «Gollagoriciensis»",
+     "w": "7 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "Is Gračišće 1808–1840 free anywhere? — asked again, and the archive had answered it four ways already",
+     "w": "7 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — Gračišće BAPTISMS «1746–1840» swept for the surname: the book stops at May 1808 and the film says so",
+     "w": "7 Oct 2026",
+     "o": "partial"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-215 — Gračišće (Gallignana) BAPTISMS 1746–1840, frames M01070190–M01070201: 1783–1792 read for the surname",
+     "w": "7 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "DAPA ZM34K-217, M01072071 — Gračišće (Gallignana) STATUS ANIMARUM, house 5, read off the 2021 supply",
+     "w": "7 Oct 2026",
+     "o": "partial"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-214 — Gologorica STATUS ANIMARUM 1826: the «Locus ex quo vel ad quem» column READ IN FULL (M01069319–M01069434)",
+     "w": "7 Oct 2026",
+     "o": "found"
     }
    ],
    "vread": 1,
@@ -29829,7 +30648,7 @@
    "lat": 45.20083,
    "lon": 14.72167,
    "geo": "geonames",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -29915,8 +30734,14 @@
     }
    },
    "volumes": 6,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "The Hreljac index, searched for Ruža's father at Fužine",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -30911,7 +31736,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -31387,8 +32212,8 @@
    "name": "Hum (Buzet)",
    "alt": [],
    "older": [],
-   "lat": 45.67197,
-   "lon": 17.52919,
+   "lat": 45.34806,
+   "lon": 14.05,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -31843,22 +32668,42 @@
     }
    },
    "volumes": 2,
-   "reads": 3,
+   "reads": 7,
    "readrows": [
     {
      "t": "Seget and Imotski, taken back to the sources",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "The Imotski death register, read off the page",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "Donji Proložac, deaths 1837–1859 — swept page by page",
      "w": "Sept 2026",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "stari-imotski.com (local-history blog of Imotski) and the Jagul Wine Cellar Facebook page, searched for Franceschi",
+     "w": "18 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "The family's own photographs of the Imotski and Donji Proložac cemeteries (29 May and 2 June 2019), read 18 Nov 2026",
+     "w": "18 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Jagul Wine Cellar (facebook.com/jagulovipodrumi) and stari-imotski.com: every post found by their own searches for «Franceschi» (100 and 243 posts), read by text search for dates, deaths and burials",
+     "w": "18 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "«U kamenu čvor: Kravata Imota» (Academia Cravatica, Zagreb, 2019; PDF at arsillyrica.hr, 317 pages, read by text search of every page for Franceschi, Frančeski, De Franceschi and Defranceschi, and the six hit pages looked at) and Radio Imotski, «Kultura bez granica» of 11 May 2026",
+     "w": "18 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -32065,12 +32910,9 @@
    "key": "ivan",
    "name": "Ivan (Poreč)",
    "alt": [],
-   "older": [
-    "Sveti Ivan",
-    "Sveti Ivan - San Giovanni"
-   ],
-   "lat": 45.95985,
-   "lon": 16.24327,
+   "older": [],
+   "lat": 45.23222,
+   "lon": 13.76583,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -32790,7 +33632,7 @@
    "lat": 45.21667,
    "lon": 17.05,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -32839,8 +33681,19 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 2,
+   "readrows": [
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1804–1852 (waypoint 9R2M-82L), image 52 right, foot of p. 253: «levantibus D. Defran-/cesc?i Joanne D.º 3?tore et Hellena Turina», 10 May 1810, at Jablanac",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1784–1852, MARRIAGES 1787–1859 AND DEATHS 1784–1823 (waypoint 9R2M-82L, roll 218, 573 images): every image looked at once by readers; one Defranceschi-type cell (Jablanac 1810), one Kalanj-type cell (1841), no Kovačina; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -32919,7 +33772,7 @@
    "lat": 43.96472,
    "lon": 15.43,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -32950,8 +33803,19 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 2,
+   "readrows": [
+    {
+     "t": "Sv. Jakov-Šiljevica marriages 1882–1891 — read end to end",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "A catalogue correction: two Vinodol parishes DO have marriage films covering 1883–1889",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -33478,7 +34342,7 @@
    "lat": 45.27128,
    "lon": 16.91268,
    "geo": "kml",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "orth",
     "rc"
@@ -33542,8 +34406,14 @@
     }
    },
    "volumes": 4,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "JUSP Jasenovac — the named victims list, on the surname and on both her married names",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -34971,11 +35841,9 @@
    "key": "kamenica",
    "name": "Kamenica (Ivanec)",
    "alt": [],
-   "older": [
-    "Skradnicka Kamenica"
-   ],
-   "lat": 45.23012,
-   "lon": 15.34759,
+   "older": [],
+   "lat": 46.24528,
+   "lon": 16.03306,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -35081,7 +35949,7 @@
    "gapSpans": []
   },
   {
-   "key": "kamensko",
+   "key": "kamensko-karlovac",
    "name": "Kamensko (Karlovac)",
    "alt": [],
    "older": [],
@@ -35090,7 +35958,6 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "orth",
     "rc"
    ],
    "sources": {
@@ -35172,7 +36039,41 @@
          "wc": "9R27-MNR:391644801,391843801,391845201"
         }
        ]
-      },
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 8,
+     "walked": true
+    }
+   },
+   "volumes": 8,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "kamensko-slavonskapozega",
+   "name": "Kamensko (Slavonska Požega)",
+   "alt": [],
+   "older": [],
+   "lat": 45.44365,
+   "lon": 17.48021,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "orth"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
       "orth": {
        "wp": "9R27-Y4L:391644701,391771401",
        "books": [
@@ -35201,11 +36102,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 10,
+     "n": 2,
      "walked": true
     }
    },
-   "volumes": 10,
+   "volumes": 2,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -36154,7 +37055,7 @@
    "lat": 44.5275,
    "lon": 15.07389,
    "geo": "geonames-disambiguated",
-   "cat": "worked",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -36171,7 +37072,9 @@
          "to": 1804,
          "ark": "3:1:3QSQ-G99C-L938-6",
          "cc": "2040054",
-         "wc": "9RK1-3Y9:391644801,391849401,391849402"
+         "wc": "9RK1-3Y9:391644801,391849401,391849402",
+         "how": "part",
+         "readWhat": "Entries of 1797 and 1799 read on the page, found through the index of a saved copy; not walked."
         },
         {
          "t": "Births (Rođeni) 1804-1861 Birth Index (Kazalo rođeni), Deaths (Umrli) 1804-1861 Death Index (Kazalo umrli), Marriages (Vjenčani) 1804-1861 Marriage Index (Kazalo vjenčani), Marriages (Vjenčani) 1736-1804 Deaths (Umrli) 1774-1804 Death Index (Kazalo umrli)",
@@ -36180,7 +37083,9 @@
          "to": 1861,
          "ark": "3:1:3QSQ-G99C-G9P2",
          "cc": "2040054",
-         "wc": "9RK1-HZK:391644801,391849401,954388001"
+         "wc": "9RK1-HZK:391644801,391849401,954388001",
+         "how": "part",
+         "readWhat": "Indexes (D pages) and the entries they point to, with the baptisms around them, read from a saved copy on 29 November 2026: a customs controller's family, 1816–1820; not walked."
         },
         {
          "t": "Church Census (Stanje duša)",
@@ -36203,17 +37108,27 @@
     }
    },
    "volumes": 3,
-   "reads": 1,
+   "reads": 3,
    "readrows": [
     {
      "t": "Matricula Online — the Senj and Karlobag side",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "Karlobag parish book, 1804–1861 (waypoint 9RK1-HZK): the birth, death, confirmation and marriage indexes and the entries they point to, from a saved copy",
+     "w": "29 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Karlobag births 1691–1804 (waypoint 9RK1-3Y9), images 278 and 283, found through the saved index and read on the page",
+     "w": "29 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 2,
+   "vknown": true,
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
@@ -36460,7 +37375,7 @@
    "lat": 45.37528,
    "lon": 14.34861,
    "geo": "geonames",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -36609,8 +37524,69 @@
     }
    },
    "volumes": 13,
-   "reads": 0,
-   "readrows": [],
+   "reads": 14,
+   "readrows": [
+    {
+     "t": "Valentino's household stood at the font with the Captain of Kastav's wife — but still no Defranceschi godparent",
+     "w": "21 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "KASTAV DEATHS 1774–1882 (waypoint 9R2X-YW5, roll 52, items 1 and 2, 565 images; entries images 8–557): every image looked at once by readers; no Defranceschi, no Kovačina, no catalogued Kalanj form, no priest Josephus who is a Defranceschi; near-names Calan (image 519, my zoom), Callay (image 346, my zoom) and the Kalac/Kalaž family of Punže not counted; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV DEATHS 1729–1774 (waypoint 9R2Z-C6F, roll 51 item 4, 129 images; entries images 4–123): every image looked at once by readers; no Defranceschi, no Kovačina, no Kalanj form; the priests called Josephus are Tomicich, Raicich and Varglien; near-names Kalich/Calich, Kolenda (my zoom) and the Franić/Franković -ich family not counted; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV DEATHS 1883–1905 (waypoint 9R2Z-BZ3, roll 53 item 1, 312 images; entries images 7–309): every image looked at once by readers; a Kalanj child of Zamet 117 (image 253 right, entry 199, died 29 Jul 1902, my level-13 zoom); «Emmae n. De-/franceschi», the mother of Fridericus Kleinmayer (image 286 right, entry 61, 5 Apr 1904, my level-13 zoom), an entry the FamilySearch index already carried as a lead (verification, not discovery); no Kovačina; no priest called Josephus is a Defranceschi; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "KASTAV BIRTHS 1837–1882 (waypoint 9R28-L24, 705 images; register on images 8–699; Item 1 1837–52 to image 300, Item 2 1853–82 from image 306): every register image looked at once by readers; no Defranceschi, Kovačina or Kalanj form in any role, no priest Josephus who is a Defranceschi (Dukić); my level-13 zooms of two cells and page views of eight covered pages; page 614 (image 684 left) and page 360 (images 520-521 right) unread; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV BIRTHS 1776–1836 (waypoint 9R2F-C66, roll 48, 676 images; Item 1 images 6–87 1776–84, Item 2 images 93–368 1785–1819, Item 3 from image 374 1819–1836, last entry 31 December 1836 on image 669): every register image looked at once by readers; a Defranceschi on three pages, Vincentius Blasius Defranceschi of Castua 60 (12 March 1789 father of Constantinus Antonius Josephus, godfather 6 October 1788 and 19 December 1787), which gives a page to the index lead 6YBK-Y5R8; no Kovačina, no Kalanj, no priest Josephus Defranceschi; my level-13 zooms of seven cells; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "KASTAV BIRTHS 1729–1776 (waypoint 9R2D-4W5, roll 47, 310 images; register images 3–305, page 1 of 2 January 1729 to about page 300 of 24 April 1776, a Latin prose register to 8 October 1773 and a ruled table after it): every register image looked at once by readers, at page size; no Defranceschi, no Kovačina, no Kalanj in any role, no priest Josephus who is a Defranceschi; no baptism of Vincentius Blasius at page size; my level-13 zooms of three cells (Franul, Fran., a canon Fra?ta); the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV BAPTISMS, MARRIAGES AND DEATHS 1700–1728 (waypoint 9R2D-44M, roll 47, 207 images; register images 2–205: baptisms from 9 January 1700, marriages from 13 January 1700 to May 1729 on images 141–175 left, deaths of 1713–1727 on images 179 right–202 left and a death book of 1713 on 182 right–202, a book of extra-marital baptisms of 1700–1723, a chronicle page on 205): every register image looked at once by readers, at page size; no Defranceschi, no Kovačina, no Kalanj in any cell a reader or I could settle, no priest Josephus who is a Defranceschi; my level-13 zooms of seven cells (a Vicentius Calenanj, a godmother Ephemia, Celenach, a Michael Falan, a Matthiae ?adan); the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV MARRIAGES 1729–1806 (waypoint 9R2Z-GPT, roll 50, 200 distinct images; Item 1 images 8–104 1729–1774, Item 2 images 111–198 1774–1806): every register image looked at once by readers; three marriages of a Defranceschi, each enlarged by me at level 13: Josephus son of Joannes (19 January 1744, image 42 right), Franciscus son of Leonardus (14 October 1751, image 59 left, with Maria daughter of Joannes Be[r]ninich: very probably the index lead 6YB2-WGQK) and Vincentius Blasius Defranceschi of Castua 60, 24, bachelor, with Marianna Theresia Tomicich, 29, widow (24 July 1788, image 161 left), the marriage that the births of 1787–1789 pointed to; no Kovačina, no Kalanj, no priest Josephus who is a Defranceschi; the volume is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "KASTAV ROLL 9R2Z-J43 (Croatian State Archives roll 50, 175 distinct images 0–174): marriage table 1806–1819 (images 4–29), deanery circulars 1826–1834 (images 29–114, not marriages), marriages 1831–1835 (images 115–119), loose leaves 1835–1841 over bound pages (images 120–131), bound marriage register 27 October 1806–30 January 1831 (images 133–169), slates (0–3, 170–174): every marriage image looked at once by readers; no Defranceschi in any role, no child of Vincentius Blasius Defranceschi of Castua 60, no Kovačina, no Kalanj, no priest Josephus who is a Defranceschi; the roll is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV ROLL 9R2Z-JWB (Croatian State Archives roll 50, 298 distinct images 0–297): Item 4 «Vjenčanih 1819–1848» (images 4–96, pages 1–183, 17 January 1819 – 27 October 1848) and Item 5 «1842–1883» (images 102–292, pages 1–229, 25 January 1842 – 19 November 1881), slates and targets (0–3, 97–101, 293–297): every register image looked at once by readers; no Defranceschi in any role, no child of Vincentius Blasius Defranceschi of Castua 60, no Kovačina, no Kalanj, no priest Josephus who is a Defranceschi; a Puuži family «Puuž Kalaz/Kalag/Kalac» written without an n 1840–1872; the roll is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KASTAV ROLL 9R2Z-ZNL (Croatian State Archives roll 51, CRO 00008, 452 images 0–451): marriage books Item 1 «Vjenčanih 1842–1883» (images 6–21, Nov 1881 – Nov 1883), Item 2 «1884–1904» (images 27–207, to 29 Aug 1904) and Item 3 «1904–1912» (images 213–450, to 28 Dec 1912), slates and covers (0–5, 22–26, 208–212, 451): every register image looked at once by readers and the last page by me; Emma Defranceschi, schoolmistress of Kastav, marries Ferdinand Kleinmayer 12 March 1893 (image 101, level 13): parents the late Philippus Defranceschi and Josepha Kalin, house Sugulj 83; three Kalanj of Klenovica, children of Josephus Kalanj and Anna Miletić, marry at Kastav 4 Nov 1899 (Josephus), 30 Nov 1907 (Antonius) and 1 Jun 1908 (Catharina); no Kovačina; no child of Vincentius Blasius of Castua 60; the roll is NOT walked",
+     "w": "9 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -37209,7 +38185,7 @@
    "lat": 45.3167,
    "lon": 13.7,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -37274,8 +38250,54 @@
     }
    },
    "volumes": 4,
-   "reads": 0,
-   "readrows": [],
+   "reads": 9,
+   "readrows": [
+    {
+     "t": "Seven register pages David had cited and nobody had opened",
+     "w": "22 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Castelliere (Kaštelir) Liber Mortuorum, FamilySearch image 3:1:3QS7-L99F-Q4B5 (entries of Jul-Sep 1819, priest Evagorio Baichin curate), reached from index record 1:1:6YBL-4MK5",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Kaštelir 'Liber Defunctorum' (Kaštelir. Religious Death Records 1797-1907), ark 3:1:3QS7-899F-Q45T, two leaves, printed pp. 26 and 27, deaths of Mar 1872 - Dec 1873.",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms 1792–1828 (9R2Z-FMH, M and A sections) and Kaštelir births 1805–1815 (9R26-166), for Maria daughter of Antonio Defrancaschi, b. about 1810",
+     "w": "24 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms to the end of 1830 and the Kaštelir curacy baptism book 1815–1830, roll 94 item 2, viewer images 45–75 (to the end of the item)",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada and Kaštelir baptisms 1831–1886 (Matična knjiga rođenih), roll 94 item 3, list images 4–107 (pp. 1–203, to 17 April 1866)",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada and Kaštelir baptisms 1831–1886 (Matična knjiga rođenih), roll 94 item 3, list images 108–185 (pp. 204–351, 8 Jan 1867 – 30 Dec 1886) and the two zoomed cells of image 105",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Kaštelir death books 1797–1858 (Italian) and 1858–1907 (Latin), roll 14–15, list images 4–214",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Kaštelir baptism books 1816–1858 (Italian/Latin) and 1858–1893 (Latin table), roll 14, list images 161–358",
+     "w": "24 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -41710,7 +42732,7 @@
    "lat": 45.27395,
    "lon": 14.5683,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -41768,8 +42790,49 @@
     }
    },
    "volumes": 4,
-   "reads": 0,
-   "readrows": [],
+   "reads": 8,
+   "readrows": [
+    {
+     "t": "KRALJEVICA (PORTO RÈ) DEATHS 1815–1858, «Liber Defunctorum» (waypoint 9R2H-2NL, roll 56 of the Croatian State Archives microfilm, 311 images): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; the books are NOT walked (two gaps and a hidden strip, named in the row)",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KRALJEVICA MARRIAGES 1817–1858 (waypoint 9R2H-VZ7, roll 56, 133 images): every register page looked at once; nothing of Defranceschi, Kovačina or Kalanj in any role; one near-name quoted and left undecided (Francessi, 1818); the book is NOT walked",
+     "w": "4 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KRALJEVICA (PORTO RÈ) MARRIAGES 1790–1815, BAPTISMS 1790–1815, DEATHS 1790–1815 AND THEIR INDEXES (waypoint 9R2Z-VZH, roll 55, 163 images): every image looked at once by readers; nothing of Defranceschi, Kovačina or Kalanj in any role, no priest Josephus Defranceschi; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "KRALJEVICA (PORTO RÈ) BAPTISMS 1815–1858 (waypoint 9R2Z-VZ9), images 57 and 70: a Franciscus Valentini De Franceschi, Prior of the provincial lazaretto, godfather in 1829 and 1831; the whole volume was read afterwards (see the row of the volume)",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "KRALJEVICA (PORTO RÈ) BAPTISMS NOVEMBER 1815 – 12 FEBRUARY 1858 (waypoint 9R2Z-VZ9, roll 55, 299 images): every image looked at once by readers; one Defranceschi-type man in the whole book, a godfather in 1829 and 1831 (told on /rijeka/); no Kovačina, no Kalanj in any role; the volume is NOT walked and the book goes on, on roll 56",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "KRALJEVICA (PORTO RÈ) PARISH FOLDER in FamilySearch «Croatia, Church Books 1516–1994» (waypoint 9R2H-VZQ): four films, none after 1858",
+     "w": "16 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch Croatia, Church Books 1516-1994: Kraljevica parish folder (waypoint 9R2H-VZQ), births volume 9R2Z-VZ9 (DGS film 5494755, frames 288-585 = images 0-298), end cards and the head of the 1850-58 book. Verification of worklist 329, not a discovery.",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch Croatia, Church Books 1516-1994, Kraljevica baptisms 1815-1858, waypoint 9R2Z-VZ9 (film 5494755 frame = 288 + image), re-zoom at level 13 of cells the 8 Nov 2026 read left unsettled. Verification of that read, not discovery.",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -42496,7 +43559,7 @@
    "lat": 45.23583,
    "lon": 14.06306,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -42527,8 +43590,34 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 5,
+   "readrows": [
+    {
+     "t": "⭐⭐ DAPA ZM34K-214 — the Gologorica death INDEX, letter G and the Extranei, read for GRAH: no household, and the one Krbune incomer is a Bortlich",
+     "w": "9 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "⭐⭐⭐ NIL, CONTROLLED — there is NO GRAH or GRACH in the Krbune register 1803–1870. Worklist 168's walk is answered without walking it",
+     "w": "9 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — the GOLOGORICA MARRIAGE REGISTER 1770–1789, opened for the first time: the casa 31 marriage, the archpriest of Krbune named, and a weaver",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ FamilySearch — KRBUNE (Cherbune) parish register 1803–1870, OPENED for the first time: 124 images, structure mapped",
+     "w": "9 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ DAPA ZM34K-214 — Gologorica STATUS ANIMARUM 1826: the «Locus ex quo vel ad quem» column READ IN FULL (M01069319–M01069434)",
+     "w": "7 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -42594,7 +43683,7 @@
    "lat": 45.0325,
    "lon": 14.96306,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -42611,7 +43700,9 @@
          "to": 1884,
          "ark": "3:1:3QSQ-G99X-R6CV",
          "cc": "2040054",
-         "wc": "9R28-DP8:391644801,392355601,392355602"
+         "wc": "9R28-DP8:391644801,392355601,392355602",
+         "how": "part",
+         "readWhat": "One entry of 1875 and the November 1871 pages read from a saved copy; not walked."
         },
         {
          "t": "Deaths (Umrli) 1878-1934",
@@ -42643,11 +43734,17 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "Krivi Put births 1847–1884 (waypoint 9R28-DP8), image 214, entry 109 of 1875; the 1871 pages at images 142–143",
+     "w": "29 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 1,
+   "vknown": true,
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
@@ -42660,8 +43757,8 @@
     "Donje Kricke",
     "Kricka"
    ],
-   "lat": 45.44627,
-   "lon": 17.33865,
+   "lat": 43.82692,
+   "lon": 16.21098,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -43708,7 +44805,7 @@
    "lat": 45.11229,
    "lon": 14.98093,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -43725,7 +44822,9 @@
          "to": 1896,
          "ark": "3:1:3QS7-899X-PL6L",
          "cc": "2040054",
-         "wc": "9R2Z-FMX:391644801,392356601,392356602"
+         "wc": "9R2Z-FMX:391644801,392356601,392356602",
+         "how": "part",
+         "readWhat": "One entry of 1884 read on the page, found through the index of a saved copy; not walked."
         }
        ]
       }
@@ -43739,11 +44838,17 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "Krmpote-Vodice births 1815–1896 (waypoint 9R2Z-FMX), image 67, entry 47 of 1884, found through the saved index and read on the page",
+     "w": "29 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 1,
+   "vknown": true,
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
@@ -46306,7 +47411,7 @@
    "lat": 45.13866,
    "lon": 14.84202,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -46391,8 +47496,69 @@
     }
    },
    "volumes": 7,
-   "reads": 0,
-   "readrows": [],
+   "reads": 17,
+   "readrows": [
+    {
+     "t": "Crikvenica marriages 1899 — Anna Kalanj's brother, found by reading the film that does not contain her husband",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "A catalogue correction: two Vinodol parishes DO have marriage films covering 1883–1889",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    },
+    {
+     "t": "Anna Kalanj's whole household, and the house she was born in",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "The surname put straight to the index — and two children's entries read back",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "CRIKVENICA MARRIAGES 1859–1908 (9R28-3Y9, item 1) — WALKED, pp. 1–254 (images 8–271, 26 Jan 1859 – 25 Nov 1908 and the closing blank leaves with the loose health certificates), every page read with the page image displayed; nothing of the name Defranceschi in any form; Kovačina found (Petar Kovačina, a butcher, a witness 26 May 1895; the Kovačina–Car marriage of 28 Oct 1895 re-found; the joiner Petar Kovačina a witness on 10 Jan 1897, 9 May 1898 and 14 Jan 1906); Kalanj of Ledenice twice (8 and 22 Jan 1899); Hreljac and Alafetić seen; Kovač/Kozina/Franović/Franciskovič and Blažković/Blažić near-names recorded and not counted",
+     "w": "2 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE BIRTHS 1861–1894 (9R2H-RM4) — the year 1888 only: entries 1–102 (pages 88–104, images 438–454), parents' cells read",
+     "w": "2 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE BIRTHS, book 1, 1861 – 21 March 1882 (waypoint 9R2H-RM4, images 5–339): every register image looked at once; no Defranceschi, no Kovačina; the Kalanj household of house 22 read on the page seven times; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE BIRTHS, book 2, 1882 – 1894 (waypoint 9R2H-RM4, images 342–557): every register image looked at once except the right-hand pages of 1888; Josip Defranceschi as father in 1890 and 1892 and as godfather in 1894; no other Defranceschi, no Kovačina; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE BIRTHS 1861–1894 (9R2H-RM4) — the year 1888 again, the right-hand pages: images 438–454, entries 1–102, godparents, baptiser and remarks; no Defranceschi, no Kovačina, no child born on 26 July 1888",
+     "w": "5 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "LEDENICE BIRTHS 1820–1861, MARRIAGES 1826–1865 AND DEATHS 1824–1865 (waypoint 9R2F-4WP, roll 156, 510 images): every register image looked at once by readers; no Defranceschi, no Kovačina in any role; Kalanj in all three registers, and the household of Josip Kalanj and Rosalia Perković at house 22 on the page in 1858 and 1859; the volume is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE DEATHS 1866–1902 (waypoint 9R28-7MW, roll 66, 374 images): every register image looked at once by readers; no Defranceschi, no Kovačina in any role, no priest Josephus; Kalanj in about seventy entries; the baby Joannes of Josip and Rosalia (died 18 July 1877) found in the death book; the Josip with Katarina of house 23 is a different man; the volume is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "LEDENICE BIRTHS 1734–1795, MARRIAGES 1734–1825, DEATHS 1734–1824 AND BIRTHS 1796–1820 (waypoint 9R2F-JW5, roll 155, 400 images): every image looked at once by readers; no Defranceschi, no priest Josephus, no Kovačina settled; Kalanj in all four books from 1735, spelled Callein from 1790; the volume is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -48447,12 +49613,67 @@
     }
    },
    "volumes": 28,
-   "reads": 1,
+   "reads": 40,
    "readrows": [
     {
-     "t": "Ližnjan — the parish record indexes, targeted",
-     "w": "Sept 2026",
-     "o": "yield"
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⭐ LIŽNJAN deaths 1839 — the 1815 groom's own burial, «d.to Marulin» a second time; AND the deaths scout's crop is found to have cut the bottom off every page",
+     "w": "12 Oct 2026",
+     "o": "correction"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — LIŽNJAN MARRIAGES 1861: «nata e Medolino», the first plain ORIGIN in the scout — and the «-ski» spelling turns out to be 1861, not 1896",
+     "w": "12 Oct 2026",
+     "o": "correction"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — LIŽNJAN MARRIAGES: the parish's FIRST Defranceschi, 12 November 1815, and he is «deto Marulin» — a byname that was nearly read as a birthplace",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — the LIŽNJAN DEATH REGISTER 1815–1900 SCOUTED END TO END: eleven of the name, seven more through daughters who married out, and the spelling changes to «Defranceski» in 1896",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ FamilySearch — LIŽNJAN deaths 1875: a twenty-two-day-old child whose entry names his MOTHER and no father, and a second Justina Defranceschi",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠ FamilySearch — LIŽNJAN baptisms 1857: the Mattheus pair NOT settled, and a Defranceschi daughter with seven children found instead",
+     "w": "12 Oct 2026",
+     "o": "partial"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — LIŽNJAN 1888 finished: the Josephus pair settled, the TREE beat the INDEX, and the anagrafe proves a household across a change of house",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⚠ LIŽNJAN — a WIFE of the name found in the 1888 burials, and a count of how much this archive was already holding and had never taken up",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⚠⚠ FamilySearch — LIŽNJAN deaths 1891: a tree-only child turns out to be one this archive ALREADY HELD under another id, and three more pairs look the same",
+     "w": "12 Oct 2026",
+     "o": "correction"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — LIŽNJAN baptisms 1879: the Ližnjan baptism book carries DEATH MARGINS and ANAGRAFE page references, and one of them dates a 1952 death to the day",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ FamilySearch — LIŽNJAN deaths 1875: two more of the seventeen, and the register braces them together because they were TWINS",
+     "w": "12 Oct 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -50285,8 +51506,8 @@
    "name": "Luka (Zaprešić)",
    "alt": [],
    "older": [],
-   "lat": 42.96333,
-   "lon": 16.7225,
+   "lat": 45.95371,
+   "lon": 15.82098,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -50729,6 +51950,90 @@
    ],
    "lat": 45.79639,
    "lon": 16.34639,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2Q-6TL:391644801,392138501",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1821-1834",
+         "wp": "9R2D-DP2:391644801,392138501,392138801",
+         "from": 1821,
+         "to": 1834,
+         "ark": "3:1:3QSQ-G99X-1LF9",
+         "cc": "2040054",
+         "wc": "9R2D-DP2:391644801,392138501,392138801"
+        },
+        {
+         "t": "Births (Rođeni) 1834-1857 Marriages (Vjenčani) 1848-1878, 1790-1847 Deaths (Umrli) 1790-1878 Church Census (Stanje duša) 1813, 1845",
+         "wp": "9R2D-6TG:391644801,392138501,954402301",
+         "from": 1790,
+         "to": 1878,
+         "ark": "3:1:3QS7-L99F-MB2",
+         "cc": "2040054",
+         "wc": "9R2D-6TG:391644801,392138501,954402301"
+        },
+        {
+         "t": "Births (Rođeni) 1858-1900",
+         "wp": "9R2Q-C6T:391644801,392138501,391731102",
+         "from": 1858,
+         "to": 1900,
+         "ark": "3:1:3QS7-899X-3NH1",
+         "cc": "2040054",
+         "wc": "9R2Q-C6T:391644801,392138501,391731102"
+        },
+        {
+         "t": "Church Census (Stanje duša) 1859, 1870",
+         "wp": "9R2X-BZC:391644801,392138501,392139001",
+         "from": 1859,
+         "to": 1870,
+         "ark": "3:1:3QS7-L99F-6N6S",
+         "cc": "2040054",
+         "wc": "9R2X-BZC:391644801,392138501,392139001"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1878-1918 Deaths (Umrli) 1878-1921",
+         "wp": "9R2Q-6TG:391644801,392138501,392138702",
+         "from": 1878,
+         "to": 1921,
+         "ark": "3:1:3QS7-L99X-35CB",
+         "cc": "2040054",
+         "wc": "9R2Q-6TG:391644801,392138501,392138702"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 5,
+     "walked": true
+    }
+   },
+   "volumes": 5,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "lupoglav-pazin",
+   "name": "Lupoglav (Pazin)",
+   "alt": [],
+   "older": [],
+   "lat": 45.3528,
+   "lon": 14.1075,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -54454,7 +55759,7 @@
    "lat": 44.8189,
    "lon": 13.9375,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -54531,8 +55836,69 @@
     }
    },
    "volumes": 5,
-   "reads": 0,
-   "readrows": [],
+   "reads": 16,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "MEDULIN DEATHS 1801–1899 — frames 3–31 of 40 read, every entry column scanned; two Defranceschi found, the rest a nil",
+     "w": "12 Oct 2026",
+     "o": "partial"
+    },
+    {
+     "t": "⭐⭐⭐ MEDULIN DEATHS 1873 — «Maria (Defranceschi) Ant. Verinic uxor», a Defranceschi DAUGHTER married into Medulin",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ MEDULIN DEATHS 1833 — «Mathæus Defranceschi q. Ant. fil. miles», the FIRST Defranceschi ever found in a Medulin register",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ MEDULIN, the 1648–1704 book SCOUTED END TO END — all 24 frames, and the surname is not in it",
+     "w": "12 Oct 2026",
+     "o": "nil"
+    },
+    {
+     "t": "MEDULIN DEATHS 1896 — «Fusca Kirac filia Petri et Mariae Defrancesco», a THIRD bearer, and the second married in",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ MEDULIN DEATHS 1801–1899 (9R2H-HZ7) — READ END TO END, all 40 frames, and one opening is missing from the film",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ MEDULIN MARRIAGES 1874 — «Maria Defranceschi q. Tommasi, oriunda e Pomer» marries Petrus Kirac",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ MEDULIN MARRIAGES 1831–1899 (9R2H-444) — READ END TO END, all 41 frames, both halves of every opening",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ MEDULIN BAPTISMS 1801–1890 (9R2H-HZ2) — READ END TO END, all 88 frames, and Maria Defranceschi's two children become EIGHT",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "POLA WARTIME DEATH BOOK 1915–1916 (9R2F-927) — walked end to end: TWO children «Ivan Defrančeski» (Medulin, 3½, 8 Nov 1915; Ližnjan, 7, 10 Dec 1915)",
+     "w": "17 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "MEDULIN BAPTISMS 1801–1890 (waypoint 9R2H-HZ2, 88 images), READ A SECOND TIME, independently, by six readers: the eight children of Petrus Kirac and Maria Defranceschi confirmed, a probable ninth found, and the 1889 «empty father cell» corrected",
+     "w": "12 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -55818,7 +57184,7 @@
     {
      "t": "Portale Antenati — Mione, «Matrimoni, allegati» 1810 (Archivio di Stato di Udine)",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Portale Antenati — Mione, «Matrimoni, allegati» 1811 (Archivio di Stato di Udine)",
@@ -55833,7 +57199,7 @@
     {
      "t": "Portale Antenati — Mione, «Matrimoni, allegati» 1813, 1814 and 1815",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Portale Antenati — Mione, «Matrimoni» 1809 (Archivio di Stato di Udine)",
@@ -55848,7 +57214,7 @@
     {
      "t": "Portale Antenati — Mione, «Morti» 1806 (Archivio di Stato di Udine)",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Portale Antenati — Mione, «Matrimoni» 1808 (Archivio di Stato di Udine)",
@@ -55858,7 +57224,7 @@
     {
      "t": "Portale Antenati — Mione, «Matrimoni» 1810 and 1811",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     }
    ],
    "vread": 15,
@@ -58940,8 +60306,56 @@
    "gapSpans": []
   },
   {
-   "key": "murvica",
+   "key": "murvica-brac",
    "name": "Murvica (Brač)",
+   "alt": [],
+   "older": [],
+   "lat": 43.26639,
+   "lon": 16.59334,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2S-7MC:391644801,392054301",
+       "books": [
+        {
+         "t": "Marriages (Vjenčani) 1856-1857",
+         "wp": "9R2S-7MZ:391644801,392054301,392054302",
+         "from": 1856,
+         "to": 1857,
+         "ark": "3:1:3QS7-L99C-T99V-9",
+         "cc": "2040054",
+         "wc": "9R2S-7MZ:391644801,392054301,392054302"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "murvica-zadar",
+   "name": "Murvica (Zadar)",
    "alt": [],
    "older": [
     "Murvizza"
@@ -60116,8 +61530,8 @@
    "gapSpans": []
   },
   {
-   "key": "nepoznata",
-   "name": "Nepoznata, Dalmatia",
+   "key": "nepoznata-sjevernadalmaci",
+   "name": "Nepoznata (Sjeverna Dalmaci)",
    "alt": [],
    "older": [],
    "lat": null,
@@ -60125,7 +61539,6 @@
    "geo": null,
    "cat": "untouched",
    "layers": [
-    "mil",
     "rc"
    ],
    "sources": {
@@ -60144,7 +61557,42 @@
          "wc": "9R2H-KXW:391644801,392301501,392301502"
         }
        ]
-      },
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "nepoznata",
+   "name": "Nepoznata, Dalmatia",
+   "alt": [],
+   "older": [],
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "cat": "untouched",
+   "layers": [
+    "mil",
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
       "mil": {
        "wp": "9R23-2NG:391644501,391644502",
        "books": [
@@ -60200,11 +61648,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 6,
+     "n": 5,
      "walked": true
     }
    },
-   "volumes": 6,
+   "volumes": 5,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -61177,8 +62625,8 @@
     "Villanova",
     "Villanova di Parenzo"
    ],
-   "lat": 45.15694,
-   "lon": 13.77194,
+   "lat": 45.26333,
+   "lon": 13.65722,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -61569,7 +63017,7 @@
    "lat": 45.12806,
    "lon": 14.78889,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -61666,8 +63114,69 @@
     }
    },
    "volumes": 7,
-   "reads": 0,
-   "readrows": [],
+   "reads": 19,
+   "readrows": [
+    {
+     "t": "Novi Vinodolski — the parish that serves Klenovica, checked at the source",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "A catalogue correction: two Vinodol parishes DO have marriage films covering 1883–1889",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    },
+    {
+     "t": "NOVI VINODOLSKI BAPTISMS 1650–1784 (waypoint 9RK1-3Y7, roll 217), image 51 left: «Sig:ra Antonia de Franceschi od Rike», godmother, 4 October 1695; the volume is being read on",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1650–1786, MARRIAGES 1674–1786, DEATHS 1704–1782, CONFIRMATIONS 1699–1770 AND BIRTHS 1784–OCT 1804 (waypoint 9RK1-3Y7, roll 217, 463 images): every image looked at once by readers; four Defranceschi-type cells (1695, 1770 twice, 1795), one Kalanj-type cell (1769), no Kovačina; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI CONFIRMATION LISTS (waypoint 9RK1-3Y7, roll 217), images 347 left and 349 right: «P. Porkulab De Franceski» and «Gpa Porkulabicza de Franceski», sponsors, 18–19 July 1770",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BAPTISMS 1784–1804 (waypoint 9RK1-3Y7, roll 217), image 418 right (p. 85): «D. Catharina D. Joannis Baptistae De-franceski Contra-scribae Vinodolensis Consors», godmother, 27 November 1795",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BAPTISMS 1650–1784 (waypoint 9RK1-3Y7, roll 217), image 173 right: «Martin Kal?ny od Klenoviśe», godfather, 19 January 1769",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1804–1852 (waypoint 9R2M-82L), image 52 right, foot of p. 253: «levantibus D. Defran-/cesc?i Joanne D.º 3?tore et Hellena Turina», 10 May 1810, at Jablanac",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI MARRIAGES 1815–1859 (waypoint 9R2M-82L), image 399 left, p. 73, entry 18, November 1841: groom «Josephus ?allanj Parochianus Ledenicensis», bride Catharina Merzljak Antonii",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1784–1852, MARRIAGES 1787–1859 AND DEATHS 1784–1823 (waypoint 9R2M-82L, roll 218, 573 images): every image looked at once by readers; one Defranceschi-type cell (Jablanac 1810), one Kalanj-type cell (1841), no Kovačina; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1852–1874 (waypoint 9R28-T3K, roll 84, item 6, 266 images): every register image (3–260) looked at once by readers; no Defranceschi, no Kovačina, no Kalanj in any role; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "NOVI VINODOLSKI BIRTHS 1875–1900 (waypoint 9R28-YWG, roll 85, item 1, 400 images): every image 6–399 looked at once by readers; five baptisms of the children of Martin Kalanj and Marija Peričić (1893–1900) and one pair of godparents «Josip i Ana Defrancesco» (1898); no Kovačina; the volume is NOT walked",
+     "w": "8 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -62543,9 +64052,9 @@
    "name": "Obljaj (Glina)",
    "alt": [],
    "older": [],
-   "lat": 44.54,
-   "lon": 15.9575,
-   "geo": "geonames-disambiguated",
+   "lat": null,
+   "lon": null,
+   "geo": null,
    "cat": "untouched",
    "layers": [
     "orth"
@@ -63680,12 +65189,37 @@
     }
    },
    "volumes": 9,
-   "reads": 1,
+   "reads": 6,
    "readrows": [
     {
      "t": "Omiš and Split parish registers — DGS 005494111 and 005494166",
      "w": "9 Sept 2026",
-     "o": "hit"
+     "o": "found"
+    },
+    {
+     "t": "Almissa (Omiš) birth register 1825-1850 (FamilySearch 'Almissa. Birth Records Nov 12, 1825 - Dec 27, 1850', DGS film 005494288 item 2, waypoint 9R2C-PY9; 118 images): the nine images the tree links for the Omiš children, viewer images 40, 44, 48, 59, 77, 84, 89, 97, 111 (links i=39, 43, 47, 58, 76, 83, 88, 96, 110).",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Almissa (Omiš) births 1850–1880, waypoint 9R2C-3Y9, images 201–220 (1875, 1876 and 1877), read on the page",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Almissa (Omiš) births 1850–1880, waypoint 9R2C-3Y9, images 183-200 (1873, 1874) and 221-234 (1878, 1879), read on the page",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — the other parishes of the Omiš district (Podgrađe 9R24-C6Y, Tugare 9R2C-C68, Duće 9R2S-GPL; Zakučac from the Atlas list) and the persona index, for the baptism of Ana Grubišić",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Almissa (Omiš) births 1850–1880, waypoint 9R2C-3Y9, images 184–235 (1873 to April 1880) read again on the page, correcting the two Omiš rows of 22 Nov",
+     "w": "28 Nov 2026",
+     "o": "nil"
     }
    ],
    "vread": 0,
@@ -63802,7 +65336,7 @@
    "lat": 45.33658,
    "lon": 14.30782,
    "geo": "geonames",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [],
    "sources": {
     "fs-cat": {
@@ -63834,8 +65368,44 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 7,
+   "readrows": [
+    {
+     "t": "Volosco (Opatija) parish books — asked whether this archive had ever opened them",
+     "w": "30 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "VOLOSKO (VOLOSCA, OPATIJA) MARRIAGES 1794–1831 (waypoint 9R28-3T1, first book of the roll, images 4–23, pp. 1–33): the Defranceschi marriage of 2 February 1807 found, and its second appearance in 1809",
+     "w": "12 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "VOLOSKO (VOLOSCA, OPATIJA) BAPTISMS 1791–1831 (waypoint 9R28-3YD, roll 135, 78 images): every image looked at once by readers; the Defranceschi name at the font three times, as a sponsor only; no Kovačina, no Kalanj; the Peschle family's nine children 1793–1810",
+     "w": "12 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "VOLOSKO (VOLOSCA, OPATIJA) BAPTISMS 1831–1886 (waypoint 9R28-3Y7, roll 135, 157 images): images 0–39 and 80–156 read; the baptism of Aloysius Defranceschi, 9 May 1832, found at the font of his mother's town; images 40–79 (about 1845 to October 1862) NOT read",
+     "w": "12 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "VOLOSKO (VOLOSCA, OPATIJA) DEATHS 1792–1831 (waypoint 9R28-PY8, roll 136, 44 images): the whole of Liber I (2 May 1792 to 26 Feb 1831, pp. 1–41) and the rest of the volume read once by readers; no Defranceschi, no Kovačina, no Kalanj, and no death of the Pesle parents",
+     "w": "12 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "VOLOSKO (VOLOSCA, OPATIJA) DEATHS 1831–1902 and 1927 (waypoint 9R28-PY7, roll 136, 173 images): every image looked at once by readers; no Defranceschi, Kovačina or Kalanj; the Pesle of house 8 (Mattio d. 1831, Alexander 1877, Josephus 1878) and Conradus Peschle of Gologorica (1895)",
+     "w": "12 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "VOLOSKO MARRIAGES 1794–1831 (waypoint 9R28-3T1), image 10 of 229 (pp. 10–11): checked for the marriage of a Giovanni de Franceschi and Teresa Grach naming a father «Guiseppe»",
+     "w": "16 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -63848,8 +65418,8 @@
    "name": "Opatovac (Vukovar)",
    "alt": [],
    "older": [],
-   "lat": 45.3282,
-   "lon": 17.43368,
+   "lat": 45.26056,
+   "lon": 19.17083,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -65336,8 +66906,8 @@
    "older": [
     "Osejnik"
    ],
-   "lat": 45.3926,
-   "lon": 15.2065,
+   "lat": 42.71083,
+   "lon": 18.06722,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -65820,14 +67390,89 @@
    "gapSpans": []
   },
   {
-   "key": "otok",
+   "key": "otok-sinj",
    "name": "Otok (Sinj)",
+   "alt": [],
+   "older": [],
+   "lat": 43.68643,
+   "lon": 16.73329,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2W-2J9:391644801,392207301",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1826-1836",
+         "wp": "9R2W-2JS:391644801,392207301,392057501",
+         "from": 1826,
+         "to": 1836,
+         "ark": "3:1:3QSQ-G99X-XJ5S",
+         "cc": "2040054",
+         "wc": "9R2W-2JS:391644801,392207301,392057501"
+        },
+        {
+         "t": "Births (Rođeni) 1836-1853 Marriages (Vjenčani) 1832-1857 Deaths (Umrli) 1826-1857",
+         "wp": "9R24-ZJH:391644801,392207301,392207401",
+         "from": 1826,
+         "to": 1857,
+         "ark": "3:1:3QS7-899X-FK3J",
+         "cc": "2040054",
+         "wc": "9R24-ZJH:391644801,392207301,392207401"
+        },
+        {
+         "t": "Births (Rođeni) 1854-1866 Deaths (Umrli) 1857-1876",
+         "wp": "9R2C-7MQ:391644801,392207301,392207501",
+         "from": 1854,
+         "to": 1876,
+         "ark": "3:1:3QSQ-G99X-2X8X",
+         "cc": "2040054",
+         "wc": "9R2C-7MQ:391644801,392207301,392207501"
+        },
+        {
+         "t": "Births (Rođeni) 1877-1887",
+         "wp": "9R2C-VZ6:391644801,392207301,392207601",
+         "from": 1877,
+         "to": 1887,
+         "ark": "3:1:3QS7-899X-2HWX",
+         "cc": "2040054",
+         "wc": "9R2C-VZ6:391644801,392207301,392207601"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 4,
+     "walked": true
+    }
+   },
+   "volumes": 4,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "otok-vinkovci",
+   "name": "Otok (Vinkovci)",
    "alt": [],
    "older": [
     "Ottock"
    ],
-   "lat": 45.23861,
-   "lon": 15.25472,
+   "lat": 45.14667,
+   "lon": 18.88389,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -66383,7 +68028,7 @@
     }
    },
    "volumes": 33,
-   "reads": 10,
+   "reads": 11,
    "readrows": [
     {
      "t": "Portale Antenati — access, retested",
@@ -66393,7 +68038,7 @@
     {
      "t": "Portale Antenati — the registers, not the name index",
      "w": "14 Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "Antenati — the Ovaro marriage allegati, opened one by one",
@@ -66403,12 +68048,12 @@
     {
      "t": "Portale Antenati — Ovaro, Lenzone, Luint and Cludinico, «Matrimoni, allegati» 1806–1815",
      "w": "14 Sept 2026",
-     "o": "mixed"
+     "o": "partial"
     },
     {
      "t": "Portale Antenati — Ovaro, Lenzone, Luint, Cludinico and Entrampo, «Matrimoni, allegati» 1806–1815, complete",
      "w": "14 Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Portale Antenati — Ovaro, «Matrimoni» 1815 (Archivio di Stato di Udine)",
@@ -66433,6 +68078,11 @@
     {
      "t": "Portale Antenati — Ovaro, «Matrimoni, allegati» 1807 (Archivio di Stato di Udine), ark an_ua679993",
      "w": "15 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch's index of the Udine registers Antenati will not serve",
+     "w": "20 Sept 2026",
      "o": "found"
     }
    ],
@@ -67750,7 +69400,7 @@
    "lat": 46.53202,
    "lon": 13.01586,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [],
    "sources": {
     "fs-it": {
@@ -68218,8 +69868,14 @@
     }
    },
    "volumes": 56,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch's index of the Udine registers Antenati will not serve",
+     "w": "20 Sept 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -68348,7 +70004,7 @@
    "lat": 45.24,
    "lon": 13.94,
    "geo": "atlas",
-   "cat": "worked",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -68365,7 +70021,9 @@
          "to": 1685,
          "ark": "3:1:3QS7-899X-L6Z",
          "cc": "2040054",
-         "wc": "9R2C-ZNP:391644801,392372801,392372802"
+         "wc": "9R2C-ZNP:391644801,392372801,392372802",
+         "how": "part",
+         "readWhat": "Viewer images 4–36 (1582–January 1583, August 1614–December 1624) read at page size on 29 November 2026, and the books of 1643–1685 on 11 November. Torn, burnt and pale leaves leave unread places in the oldest part."
         },
         {
          "t": "Births (Rođeni) 1685-1847",
@@ -68410,7 +70068,9 @@
          "to": 1852,
          "ark": "3:1:3QS7-899F-QW9K",
          "cc": "2040054",
-         "wc": "9R26-16F:391644801,392372801,392373301"
+         "wc": "9R26-16F:391644801,392372801,392373301",
+         "how": "part",
+         "readWhat": "Viewer images 5–46 (1597–1635) read at page size on 29 November 2026; the later books were swept on 10 and 13 November. Torn and pale leaves leave unread places in the oldest part."
         }
        ]
       }
@@ -69600,7 +71260,7 @@
     }
    },
    "volumes": 148,
-   "reads": 2,
+   "reads": 29,
    "readrows": [
     {
      "t": "Camillo de Franceschi, «Povijest Pazinske knežije na temelju isprava» (Pazin 2023)",
@@ -69610,12 +71270,62 @@
     {
      "t": "The Pazin archive's own price list — the acquisitions queue, priced",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
+    },
+    {
+     "t": "The County of Pazin marriage books, scoped against the parishes Kobler's family actually lived in",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "Pazin marriages, the volume re-anchored after a misread digit sent it thirty years wrong",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    },
+    {
+     "t": "Pazin marriages 1740-1748, read end to end across the item break",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "The Trieste trail run to its end — the original Pisino request, and a surname the two copies disagree on",
+     "w": "21 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "INTERNAL AUDIT — how much of the two Pazin reels has actually been read",
+     "w": "30 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "PAZIN BIRTHS 9R26-168 (Pazin / Pisino / Mitterburg baptism book 1847–1882, DGS film 392373201, 201 images 0–200): ONE ENTRY READ, not a sweep. Image 189 (folios 472–473, 15 Aug – 6 Nov 1881) read whole at level 12 and the entry zoomed at level 13: the baptism of 11 Sept 1881 of Dyonisia Maria Anna, born 2 Sept, daughter of Josephus Dolzan, telegraphista, and Albertha Bernat (house 98); godparents Giov. and Maria Scarpa; later note «Umrla u Ljubljani 26.9.1962». Images 188 (folios 470–471, July–13 Aug 1881), 190 (474–475, Nov–Dec 1881) and 192 (478–479, Feb–Apr 1882) were displayed to find the date and are NOT read for the Defranceschi name",
+     "w": "9 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "PAZIN BIRTHS 9R26-168 (Pazin / Pisino / Mitterburg baptism book 1847–1882, DGS film 392373201, 201 images 0–200), swept 9–10 Nov 2026: images 0–5 filmer's slates; image 6 the cover; images 7–198 the register, folio 1 (26 Jan 1847) to folio 488 (27 Dec 1882, entry 113 of the year) and a folio 489 of three belated non-Catholic births of 1874–75, in ONE printed Latin form; images 199–200 end-of-item slates (identical). Every register image was displayed whole as left and right half-page crops (level 12) and read once by readers, who zoomed the cells they doubted; the hits and doubtful cells were then zoomed again at level 13",
+     "w": "10 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "PAZIN BIRTHS 9R2F-DPD (Pazin / Pisino baptism books 1685–1847, DGS bundle, 676 images), swept 10 Nov 2026 for images 440–670 only: images 440–550 the book of 9 Feb 1785 (folio 26) to 13 Jul 1812 (folio 242), 551 an end-of-item slate, 552 the next item's slate (1812–1847), 553 a filming target, 554 the cover of «Book T VI» (Pazin births July 1812–1847), 555–670 the register to «Sequitur in libro novo IV» (last entry 26 May 1847, image 670), 671–672 slates, 673 a resolution target. Every register image was displayed whole as left and right half-page crops (level 12) and read once by readers, who zoomed the cells they doubted; the hits were zoomed again at level 13 by this session",
+     "w": "10 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "PAZIN BIRTHS 9R2F-DPD (Pazin / Pisino baptism books 1685–1784, DGS bundle, 676 images), swept 10 Nov 2026 for images 6–439: images 6–31 the first book (June 1685 to 1689; 31 is its end, upside down), 32–35 slates and the cover of the book of 1689, 37–230 the prose book 1689 to 19 Dec 1734 («Finis hujus libri» on 230), 231–233 a blank leaf, the back cover and an end-of-item slate, 234 the slate «Rodjenih 1735-1784», 236 its cover, 237–421 the book 1735 to 1784 (Latin prose; a ruled table from 1770 and a printed Masc | Foem form from 1771, one hand), 420–421 its last spread (1784, entries to 6 Jun struck through: «A prima Januarij 1784 fuerunt descripti in Libro Novo»), 422–424 slates and a target, 425–426 the cover and title page of the new book «Liber Secundus Baptizatorum 1784» (label 1784–1812), 427 left a Rovigo certificate of 1 Oct 1812, 427 right–439 its first pages (pp. 1–25, a ruled Latin table, 2 Jan 1784 to 7 Feb 1785). Every register image was displayed whole as left and right half-page crops (level 12) and read once by readers, who zoomed the cells they doubted; the Defranceschi cells were zoomed again at level 13 by this session",
+     "w": "10 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "PAZIN MARRIAGES 9R26-16F (Pazin / Pisino marriage books, DGS bundle of three filmed items, 397 frames), swept 10 Nov 2026 for frames 50–270: 50 the front cover label and an archivist's note (1656–1742), 51 the inside cover and carta 1 (stained, illegible), 52–55 cartas 1v–5 (Nov 1655 to 1656, one hand, the priest Jacobus Rampelius), 56–193 and 194–199 the prose book 1657 to Nov 1742 (burnt and repaired pages from 56 to 61; frame 150 holds two blank pages, cartas 99v–100r; its last entry, 15 Nov 1742, ends at the top of carta 149 recto on frame 199), 200–202 blank leaves and a pen-trial alphabet leaf, 203–205 the end-of-item card, the filming slates and a resolution target, 206–207 the cover and inside board of the second item («Liber Matrimoniorum II / Liber Consensuum 1743–1812 exclus.»), 208–264 the book 1743 to Nov 1783 (a house-number column and yearly tallies from 1770–71; 229 and 230 are one spread twice and 228 a second exposure of 227), 265–267 left its last pages (to 10 May 1784), 267 right the title «Liber Matrimoniorum ab anno 1784–1811», 268–270 a ruled table re-entering 1784 and carrying 1785 (the last entry 23 Nov 1785 on 270 right). Every frame was displayed whole as left and right half-page crops (level 12) and read once by readers, who zoomed the cells they doubted; the Defranceschi cells and the Covaz marriage of 1735 were zoomed again at level 13 by this session",
+     "w": "10 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 2,
+   "vknown": true,
    "gaps": [
     {
      "have": "dapa",
@@ -73407,8 +75117,13 @@
     }
    },
    "volumes": 34,
-   "reads": 1,
+   "reads": 2,
    "readrows": [
+    {
+     "t": "⭐ Catholic-Hierarchy, Wikipedia (Juraj Dobrila; Diocese of Pedena; Diocese of Poreč and Pula) — identifying the bishop who signed the Gologorica death book",
+     "w": "6 Oct 2026",
+     "o": "found"
+    },
     {
      "t": "Državni arhiv u Pazinu (DAPA) — Pićan parish registers",
      "w": "14 Sept 2026, answered",
@@ -74118,8 +75833,8 @@
    "name": "Podgora (Makarska)",
    "alt": [],
    "older": [],
-   "lat": 45.51587,
-   "lon": 14.72301,
+   "lat": 43.24333,
+   "lon": 17.07722,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -74287,11 +76002,9 @@
    "key": "podgrae",
    "name": "Podgrađe (Omiš)",
    "alt": [],
-   "older": [
-    "Podgrage"
-   ],
-   "lat": 45.10556,
-   "lon": 19.03417,
+   "older": [],
+   "lat": 43.43622,
+   "lon": 16.86333,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -74341,7 +76054,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -74372,8 +76085,14 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch — «Births (Rođeni) 1693-1733», place label «Podjezerja», Croatia Church Books 1516-1994, waypoint 9R28-C6V (77 images): IMAGE-RESTRICTED, every image refused to a signed-in session",
+     "w": "12 Nov 2026",
+     "o": "blocked"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -74431,7 +76150,7 @@
   },
   {
    "key": "podolje",
-   "name": "Podolje (Beli Manastir)",
+   "name": "Podolje",
    "alt": [],
    "older": [
     "Podoloje"
@@ -74441,26 +76160,11 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "civil",
-    "rc"
+    "civil"
    ],
    "sources": {
     "fs-hr": {
      "shelves": {
-      "rc": {
-       "wp": "9R2X-PTB:391644801,392427201",
-       "books": [
-        {
-         "t": "Deaths (Umrli) 1900-1906, 1918-1931",
-         "wp": "9R2X-PT1:391644801,392427201,392427202",
-         "from": 1900,
-         "to": 1931,
-         "ark": "3:1:3QS7-L99F-8C7P",
-         "cc": "2040054",
-         "wc": "9R2X-PT1:391644801,392427201,392427202"
-        }
-       ]
-      },
       "civil": {
        "wp": "9R2X-PTT:391644201,391650701",
        "books": [
@@ -74480,11 +76184,61 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 2,
+     "n": 1,
      "walked": true
     }
    },
-   "volumes": 2,
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "podolje-belimanastir",
+   "name": "Podolje (Beli Manastir)",
+   "alt": [],
+   "older": [
+    "Podoloje"
+   ],
+   "lat": 45.815,
+   "lon": 18.73028,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2X-PTB:391644801,392427201",
+       "books": [
+        {
+         "t": "Deaths (Umrli) 1900-1906, 1918-1931",
+         "wp": "9R2X-PT1:391644801,392427201,392427202",
+         "from": 1900,
+         "to": 1931,
+         "ark": "3:1:3QS7-L99F-8C7P",
+         "cc": "2040054",
+         "wc": "9R2X-PT1:391644801,392427201,392427202"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -74632,7 +76386,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -75594,12 +77348,7 @@
    "key": "poljana",
    "name": "Poljana (Varaždin)",
    "alt": [],
-   "older": [
-    "Nova Poljana",
-    "Pogliana",
-    "Povljan",
-    "Povljana"
-   ],
+   "older": [],
    "lat": 46.2668,
    "lon": 16.31651,
    "geo": "kml",
@@ -75693,12 +77442,130 @@
   },
   {
    "key": "poljica",
-   "name": "Poljica (Imotski)",
+   "name": "Poljica",
    "alt": [],
    "older": [],
    "lat": 43.52073,
    "lon": 16.13471,
    "geo": "geonames",
+   "cat": "untouched",
+   "layers": [],
+   "sources": {
+    "fs-cat": {
+     "shelves": {
+      "all": {
+       "wp": null,
+       "books": [
+        {
+         "t": "Obiteljska prezimena u Poljicima 1725. godine",
+         "from": 1725,
+         "to": 1725,
+         "catalogue": true
+        },
+        {
+         "t": "Matična knjiga, 1815-1902",
+         "from": 1815,
+         "to": 1902,
+         "catalogue": true
+        },
+        {
+         "t": "Matična knjiga, 1817-1863",
+         "from": 1817,
+         "to": 1863,
+         "catalogue": true
+        },
+        {
+         "t": "Omiška krajina - Poljica - Makarsko primorje : od antike do 1918 godine/ Bože Mimica",
+         "from": 1918,
+         "to": 1918,
+         "catalogue": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-cat": {
+     "n": 4,
+     "walked": true
+    }
+   },
+   "volumes": 4,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "poljica-imotski",
+   "name": "Poljica (Imotski)",
+   "alt": [],
+   "older": [],
+   "lat": 43.42042,
+   "lon": 17.11481,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R24-ZNL:391644801,392221601",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1825-1863 Marriages (Vjenčani) 1825-1858 Deaths (Umrli) 1825-1857, 1817-1827",
+         "wp": "9R24-BZC:391644801,392221601,392221602",
+         "from": 1817,
+         "to": 1863,
+         "ark": "3:1:3QS7-899X-N9LQ",
+         "cc": "2040054",
+         "wc": "9R24-BZC:391644801,392221601,392221602"
+        },
+        {
+         "t": "Deaths (Umrli) 1857-1863",
+         "wp": "9R24-ZNG:391644801,392221601,392221701",
+         "from": 1857,
+         "to": 1863,
+         "ark": "3:1:3QS7-L99X-FJLT",
+         "cc": "2040054",
+         "wc": "9R24-ZNG:391644801,392221601,392221701"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "poljica-krk",
+   "name": "Poljica (Krk)",
+   "alt": [],
+   "older": [],
+   "lat": 45.08472,
+   "lon": 14.48833,
+   "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
     "rc"
@@ -75757,52 +77624,15 @@
        ]
       }
      }
-    },
-    "fs-cat": {
-     "shelves": {
-      "all": {
-       "wp": null,
-       "books": [
-        {
-         "t": "Obiteljska prezimena u Poljicima 1725. godine",
-         "from": 1725,
-         "to": 1725,
-         "catalogue": true
-        },
-        {
-         "t": "Matična knjiga, 1815-1902",
-         "from": 1815,
-         "to": 1902,
-         "catalogue": true
-        },
-        {
-         "t": "Matična knjiga, 1817-1863",
-         "from": 1817,
-         "to": 1863,
-         "catalogue": true
-        },
-        {
-         "t": "Omiška krajina - Poljica - Makarsko primorje : od antike do 1918 godine/ Bože Mimica",
-         "from": 1918,
-         "to": 1918,
-         "catalogue": true
-        }
-       ]
-      }
-     }
     }
    },
    "counts": {
     "fs-hr": {
      "n": 5,
      "walked": true
-    },
-    "fs-cat": {
-     "n": 4,
-     "walked": true
     }
    },
-   "volumes": 9,
+   "volumes": 5,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -75820,7 +77650,7 @@
    "lat": 44.82389,
    "lon": 13.89583,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -75869,8 +77699,54 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 9,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ MEDULIN MARRIAGES 1874 — «Maria Defranceschi q. Tommasi, oriunda e Pomer» marries Petrus Kirac",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ POMER BAPTISMS 1816–1834, 1842–1900 (9R2F-FMH) — a Defranceschi FAMILY at house 5: Lucia 1844, Michele 1847, Maria 1852 — and the mother is BUICH, not Davić",
+     "w": "13 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐⭐ POMER MARRIAGES 1837–1865 (9R2F-ZNT) — Tomas Defranceschi marries Maddalena Buich, 16 August 1843; and Lucia marries Matheus Lazzaro",
+     "w": "13 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "POMER MARRIAGES 1885–1910 (9R2F-ZNT, item 2) — begun: the first page survives WITHOUT its names; one groom's father is «Defranceschi Antonius»",
+     "w": "13 Oct 2026",
+     "o": "partial"
+    },
+    {
+     "t": "⭐⭐⭐ POMER DEATHS 1842–1866 and 1867–1910 (9R2F-6YM) — WALKED, all 57 frames: Tomas Defranceschi dies of typhus 5 April 1858; his son Michele at fourteen, 12 December 1861",
+     "w": "13 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐⭐ PULA MARRIAGES 1882–1892 (9R28-VZW) — ONE ENTRY, followed from Pomer: Antonius Defranceschi, b. Ližnjan 20 Apr 1848, widower of Euphemia Radešić (d. Pula 1 May 1890), marries Lucia Climan",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA DEATHS 1893–98 (9R2D-YWP) — read IN ORDER, every entry, May 1893 – 15 Oct 1898 (end of roll): FOUR groups — ⭐⭐ the old Antonio of Ližnjan 17 (1895), Joanna illegitimate (1896), the twins Carola and Victor (1896), and Magdalena Buić, widow of Tomas of Pomer (1898)",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "«Popis matičnih knjiga» and «Popis parica», Jelinčić / Poropat / Doblanović, Vjesnik istarskog arhiva 11–13 (2008), and Jelinčić's «Abecedni popis župa i naselja Porečke i Pulske biskupije», read in full as downloaded PDFs",
+     "w": "15 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "POMER BIRTHS 1816–1900 (9R2F-FMH, 86 images), MARRIAGES 1837–1910 (9R2F-ZNT, 44 images) AND DEATHS 1842–1911 (9R2F-6YM, 57 images): every image seen by readers for Kalanj and Kovačina; ONE death, «Thomas Kalan, Josephi e Ledenice», 20 April 1903 (image 47, p. 44), zoomed to level 13 by me",
+     "w": "16 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -76059,8 +77935,6 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "civil",
-    "orth",
     "rc"
    ],
    "sources": {
@@ -76106,7 +77980,42 @@
          "wc": "9RK1-PTY:391644801,392036101,392036501"
         }
        ]
-      },
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 4,
+     "walked": true
+    }
+   },
+   "volumes": 4,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "popovac-belimanastir",
+   "name": "Popovac (Beli Manastir)",
+   "alt": [],
+   "older": [],
+   "lat": 45.80917,
+   "lon": 18.65833,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "civil",
+    "orth"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
       "orth": {
        "wp": "9R2Q-SP2:391644701,391651701",
        "books": [
@@ -76149,11 +78058,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 7,
+     "n": 3,
      "walked": true
     }
    },
-   "volumes": 7,
+   "volumes": 3,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -76168,8 +78077,8 @@
    "name": "Popovići (Benkovac)",
    "alt": [],
    "older": [],
-   "lat": 42.52278,
-   "lon": 18.31861,
+   "lat": 44.07333,
+   "lon": 15.66861,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -80841,7 +82750,7 @@
    "lat": 44.8016,
    "lon": 13.9115,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -80900,8 +82809,39 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 6,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PREMANTURA (PROMONTORE) BAPTISMS 1791–1834 (waypoint 9R26-BZF, roll 36, item 8, 77 images): every image looked at once by a reader; two households of the name, 25 entries at the font or in godparent and mother's-father cells; no Kalanj, no Kovačina",
+     "w": "16 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "PREMANTURA (PROMONTORE) MARRIAGES 1800–1892 (waypoint 9R26-BZX, roll 36, 90 images, 85 register openings, Liber I. Copulatorum): every image looked at once by a reader, name cells zoomed to level 13, four crops re-read by me; Defranceschi marriages 1802–1888, one Kalanj (Thomas, of Ledenice, 8 March 1886), no Kovačina",
+     "w": "16 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — the Premantura parish folder (waypoint 9R26-BZ6, Roman Catholic, Croatia Church Books 1516-1994): its film list, to find baptism and burial books after 1834",
+     "w": "16 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "Search of the parishes round Pola for the baptisms of the «de Francaschi» group (Jacobus, Bartholomeus, Michael, Andrea/Anthea, Elena, Lucia, Maria, Nicolina) of the Pola confirmations of June 1792 (9R2X-SPV); Pola cathedral baptisms 9R2X-BZ9; the Fažana and Premantura rows already on file",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Croatia Church Books folders: Premantura (9R26-BZ6) and Kastav (9R2S-44H), waypoint listing; record index for Kalanj",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -81125,8 +83065,8 @@
    "name": "Presika (Labin)",
    "alt": [],
    "older": [],
-   "lat": 45.29639,
-   "lon": 13.62556,
+   "lat": 45.08039,
+   "lon": 14.11873,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -83629,8 +85569,18 @@
     }
    },
    "volumes": 87,
-   "reads": 2,
+   "reads": 110,
    "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "⭐ Catholic-Hierarchy, Wikipedia (Juraj Dobrila; Diocese of Pedena; Diocese of Poreč and Pula) — identifying the bishop who signed the Gologorica death book",
+     "w": "6 Oct 2026",
+     "o": "found"
+    },
     {
      "t": "Carlo De Franceschi, «Uspomene», Pula–Rijeka 1989",
      "w": "—",
@@ -83640,6 +85590,46 @@
      "t": "Bertoša, «Etos i etnos zavičaja», Pula–Rijeka 1985",
      "w": "—",
      "o": "pending"
+    },
+    {
+     "t": "⭐⭐ PULA MARRIAGES 1882–1892 (9R28-VZW) — ONE ENTRY, followed from Pomer: Antonius Defranceschi, b. Ližnjan 20 Apr 1848, widower of Euphemia Radešić (d. Pula 1 May 1890), marries Lucia Climan",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA DEATHS 1864–1893 (9R2C-T3D) — ONE OPENING, found by date: Euphemia Radešić (wife of Antonius Defranceschi) d. 1 May 1890, and a newborn Joannes d. 25 Apr 1890",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA BIRTHS 1887–1896 (9R2Z-3T1) — from the births INDEX (9R28-3TR) to page 165: Antonius Georgius, born 9 April 1894, son of Antonius Defranceschi «e Lisignano, bajulus» and Lucia Climan",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA DEATHS 1864–1893 (9R2C-T3D) — ONE ENTRY, from an index row: Antonius Defranceschi, «vix natus», 25 March 1893 — son of an Antonius, labourer, at Via Veruda",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA BIRTHS INDEX (9R28-3TR, 1857–95) — the whole D section (images 56–72, vols VI–X) and the F section 1864–85 (images 77–82) read page by page: five Defranceschi, and the pages behind two of them",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "POLA k.u.k. NAVAL PARISH — Sterb-Register 1866–1913 (9R28-FMD, 67 images) and Trauungs-Buch 1866–1918 (9R28-VZN, 60 images): both read; one Defranceschi, a Gologorica bride married to a Dalmatian navy medic in 1914",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA DEATHS 1864–1893 (9R2C-T3D) — TWO ENTRIES from index rows: Francisca (5), 17 Sept 1877, daughter of Franciscus; Josephus (7 days), 29 Feb 1892, illegitimate son of a servant Francisca",
+     "w": "16 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "PULA DEATHS 1864–1893 (9R2C-T3D) — read IN ORDER, every entry, images 4–710 (Jan 1864 – 16 May 1893): SIX Defranceschi burials, none before 1875",
+     "w": "16 Oct 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -87849,7 +89839,7 @@
     }
    },
    "volumes": 69,
-   "reads": 5,
+   "reads": 67,
    "readrows": [
     {
      "t": "Carlo De Franceschi, «Uspomene», Pula–Rijeka 1989",
@@ -87864,17 +89854,52 @@
     {
      "t": "«Defranceschi bridge, Rijeka»",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Pomorski i povijesni muzej Hrvatskog primorja, Rijeka",
      "w": "Sept 2026",
-     "o": "nothing"
+     "o": "nil"
     },
     {
      "t": "Hotel Kvarner Palace, Crikvenica — the former Hotel Therapia",
      "w": "12 Sept 2026, answered",
-     "o": "nothing"
+     "o": "nil"
+    },
+    {
+     "t": "Fiume, St Vitus baptisms, film 005497925 — read at four dates no index reaches",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Fiume baptisms, 23 November 1772 — read instead of the forty-four frames",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Fiume marriages 1769–1771 — hunting Giuseppe's wedding, found somebody else's",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "The Fiume reel's volume structure, got right at the third attempt",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    },
+    {
+     "t": "Fiume marriages 1769 to August 1772, read out — Giuseppe did not marry here",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "Fiume baptisms, 12 July 1774 — the godfather is Ignatio Defranceschi",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "The godparents of all four of Giuseppe's children, read one by one",
+     "w": "20 Sept 2026",
+     "o": "partial"
     }
    ],
    "vread": 0,
@@ -87889,8 +89914,8 @@
    "name": "Ričice (Imotski)",
    "alt": [],
    "older": [],
-   "lat": 44.33778,
-   "lon": 15.74194,
+   "lat": 43.51333,
+   "lon": 17.11056,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -88521,17 +90546,67 @@
     }
    },
    "volumes": 30,
-   "reads": 2,
+   "reads": 15,
    "readrows": [
     {
      "t": "Rovinj, Župa Rovinj — DGS 005497871, images 225 and 466",
      "w": "9 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Rovinj, marriages — DGS 005497870, image 211, entry 31",
      "w": "9 Sept 2026",
-     "o": "hit"
+     "o": "found"
+    },
+    {
+     "t": "ROVINJ DEATHS / burial lists 9R2X-VZ9 (645 images, 4 items, about 1553–1672 and 1722–45): images 190, 203, 216–228 only",
+     "w": "13 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Rovinj burial register, film 005497871, image 225: «ser Piero di Franceschi da Pola», 27 May 1619, re-read for wife, age and house",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "Rovinj marriages, waypoint 9R2X-168",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) BAPTISMS 1786–1796 BOOK, ROLL 67 ITEM 1 (9R2C-SP8, 692 images; folder indexes 6–26, viewer 7–27)",
+     "w": "23 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) BAPTISMS 1816–1863, «LIBER BAPTIZATORUM IN ECCLESIA RUBINI» (9R26-YWR, 636 images; folder indexes 455–510, viewer 456–511)",
+     "w": "23 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) DEATHS 1836–1872 (9R2X-K65, 144 images; folder index 102 left page, viewer 103)",
+     "w": "23 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) BAPTISMS 1769–1790, ŽUPA ROVINJ MATIČNA KNJIGA RODJENIH 1786–1796 item 3 (9R2C-3YM, roll 66, 711 images; folder indexes 662–705, viewer 663–706)",
+     "w": "23 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) BAPTISMS 1790–1816 (9R2C-SP8, roll 67; folder indexes 7–9)",
+     "w": "23 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) BAPTISMS 1786–1796, ŽUPA ROVINJ MATIČNA KNJIGA RODJENIH item 3 (9R2C-3YM, roll 66, 711 images; folder indexes 626–661, viewer 627–662)",
+     "w": "23 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "ROVINJ (ROVIGNO) DEATHS 1836–1872 (9R2X-K65, 144 images; folder index 61 right page, viewer 62, page 59)",
+     "w": "23 Nov 2026",
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -90128,8 +92203,8 @@
    "name": "Selca (Brač)",
    "alt": [],
    "older": [],
-   "lat": 43.16667,
-   "lon": 16.56667,
+   "lat": 43.29722,
+   "lon": 16.85083,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -90186,7 +92261,7 @@
    "lat": 45.30917,
    "lon": 18.35028,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -90203,7 +92278,9 @@
          "to": 1861,
          "ark": "3:1:3QSQ-G99C-5962-Y",
          "cc": "2040054",
-         "wc": "9R2M-BZF:391644801,391919101,391919102"
+         "wc": "9R2M-BZF:391644801,391919101,391919102",
+         "how": "part",
+         "readWhat": "Images 8–293 read at page size by sub-readers on 29 November 2026 (slates and covers apart): the surname six times, 1789–1793, and one Kalan mother, 1846; not walked."
         },
         {
          "t": "Deaths (Umrli) 1816-1886",
@@ -90212,7 +92289,9 @@
          "to": 1886,
          "ark": "3:1:3QS7-L99X-13T7",
          "cc": "2040054",
-         "wc": "9R2D-N32:391644801,391919101,391919301"
+         "wc": "9R2D-N32:391644801,391919101,391919301",
+         "how": "part",
+         "readWhat": "Selce parish, images 4-116: deaths read at page size by sub-readers: no surname, no Kovačina; one Kalan mother (1846)."
         },
         {
          "t": "Marriages (Vjenčani) 1815-1878",
@@ -90221,7 +92300,9 @@
          "to": 1878,
          "ark": "3:1:3QS7-L99X-1QL7",
          "cc": "2040054",
-         "wc": "9R2D-N35:391644801,391919101,391919201"
+         "wc": "9R2D-N35:391644801,391919101,391919201",
+         "how": "part",
+         "readWhat": "Selce parish, images 4-65: marriages read at page size by sub-readers: no surname, Kalanj or Kovačina."
         }
        ]
       }
@@ -90235,11 +92316,32 @@
     }
    },
    "volumes": 3,
-   "reads": 0,
-   "readrows": [],
+   "reads": 4,
+   "readrows": [
+    {
+     "t": "Selce baptisms, the entry of 21 November 1846 for Joseph Barich (waypoint 9R2M-BZF, image 217), found through the saved index and read on the plate",
+     "w": "29 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Selce deaths 1816–1886 (waypoint 9R2D-N32, images 4–116), read by sub-readers at page size; the Barich entries read by me",
+     "w": "29 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Selce marriages 1815–1878 (waypoint 9R2D-N35, images 4–65), read by sub-readers at page size",
+     "w": "29 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "Selce parish book, 1778–1861 (waypoint 9R2M-BZF: baptisms 1778–1815 and 1816–1861, deaths 1790–1815, marriages and confirmations), read by sub-readers; the hits read by me",
+     "w": "29 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 3,
+   "vknown": true,
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
@@ -90248,13 +92350,10 @@
    "key": "selina",
    "name": "Selina (Zadar)",
    "alt": [],
-   "older": [
-    "Nova Vas",
-    "Villanova"
-   ],
-   "lat": 45.15694,
-   "lon": 13.77194,
-   "geo": "geonames-disambiguated",
+   "older": [],
+   "lat": null,
+   "lon": null,
+   "geo": null,
    "cat": "untouched",
    "layers": [
     "rc"
@@ -90321,8 +92420,8 @@
     "Szelencze",
     "Szelenczehegy"
    ],
-   "lat": 45.75,
-   "lon": 16.1,
+   "lat": 46.49307,
+   "lon": 16.38937,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -90640,7 +92739,7 @@
    "lat": 44.971,
    "lon": 14.96383,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "started",
    "layers": [
     "rc"
    ],
@@ -90657,7 +92756,9 @@
          "to": 1900,
          "ark": "3:1:939V-R7SR-M8",
          "cc": "2040054",
-         "wc": "9RKB-W3G:391644801,391731101,391731102"
+         "wc": "9RKB-W3G:391644801,391731101,391731102",
+         "how": "part",
+         "readWhat": "One entry of 1866 read on the page, found through the index of a saved copy; not walked."
         },
         {
          "t": "Marriages (Vjenčani) 1858-1902",
@@ -90680,11 +92781,17 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "Senjska Draga births 1858–1900 (waypoint 9RKB-W3G), image 49, entry 15 of 1866, found through the saved index and read on the page",
+     "w": "29 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
-   "vpart": 0,
-   "vknown": false,
+   "vpart": 1,
+   "vknown": true,
    "gaps": [],
    "ngaps": 0,
    "gapSpans": []
@@ -92265,7 +94372,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -92531,7 +94638,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -93629,9 +95736,9 @@
    "name": "Soline (Zadar)",
    "alt": [],
    "older": [],
-   "lat": 45.14824,
-   "lon": 14.60734,
-   "geo": "geonames-disambiguated",
+   "lat": 44.14139,
+   "lon": 14.88333,
+   "geo": "hand-checked",
    "cat": "untouched",
    "layers": [
     "rc"
@@ -94714,17 +96821,22 @@
     }
    },
    "volumes": 61,
-   "reads": 2,
+   "reads": 3,
    "readrows": [
+    {
+     "t": "⭐⭐⭐ DAPA ZM34K-214 — «Liber Baptizatorum II» restarts in 1782 SPLIT BY SEX: «Catharina … nata Sablich BUCCARENSIS», and two men with one patronymic and two surnames",
+     "w": "11 Oct 2026",
+     "o": "found"
+    },
     {
      "t": "Omiš and Split parish registers — DGS 005494111 and 005494166",
      "w": "9 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Split, Župa Sv. Dujma — DGS 005494174, image 378",
      "w": "9 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -95928,12 +98040,12 @@
    "gapSpans": []
   },
   {
-   "key": "starigrad",
+   "key": "starigrad-hvar",
    "name": "Stari Grad (Hvar)",
    "alt": [],
    "older": [],
-   "lat": 44.79667,
-   "lon": 14.88333,
+   "lat": 43.18387,
+   "lon": 16.59784,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -95943,88 +98055,25 @@
     "fs-hr": {
      "shelves": {
       "rc": {
-       "wp": "9R2Z-MNB:391644801,392303201",
+       "wp": "9R2H-HZ4:391644801,392261401",
        "books": [
         {
-         "t": "Births (Rođeni) 1687-1689",
-         "wp": "9R2Z-MJ6:391644801,392303201,392303801",
-         "from": 1687,
-         "to": 1689,
-         "ark": "3:1:3QS7-L99X-G8FP",
+         "t": "Births (Rođeni) 1824-1853",
+         "wp": "9R2H-HZH:391644801,392261401,392042601",
+         "from": 1824,
+         "to": 1853,
+         "ark": "3:1:3QSQ-G99X-K8FN",
          "cc": "2040054",
-         "wc": "9R2Z-MJ6:391644801,392303201,392303801"
+         "wc": "9R2H-HZH:391644801,392261401,392042601"
         },
         {
-         "t": "Births (Rođeni) 1698-1710",
-         "wp": "9R2Z-MN1:391644801,392303201,392303501",
-         "from": 1698,
-         "to": 1710,
-         "ark": "3:1:3QS7-L99X-G858",
+         "t": "Births (Rođeni) 1853-1859 Marriages (Vjenčani) 1825-1857 Deaths (Umrli) 1825-1836, 1835-1855",
+         "wp": "9R2Z-C6V:391644801,392261401,392261701",
+         "from": 1825,
+         "to": 1859,
+         "ark": "3:1:3QSQ-G99X-P635",
          "cc": "2040054",
-         "wc": "9R2Z-MN1:391644801,392303201,392303501"
-        },
-        {
-         "t": "Births (Rođeni) 1831-1852",
-         "wp": "9R2Z-RM7:391644801,392303201,392303202",
-         "from": 1831,
-         "to": 1852,
-         "ark": "3:1:3QS7-L99X-5ZTG",
-         "cc": "2040054",
-         "wc": "9R2Z-RM7:391644801,392303201,392303202"
-        },
-        {
-         "t": "Deaths (Umrli) 1688-1691",
-         "wp": "9R2Z-MJD:391644801,392303201,392303901",
-         "from": 1688,
-         "to": 1691,
-         "ark": "3:1:3QS7-L99X-G8FP",
-         "cc": "2040054",
-         "wc": "9R2Z-MJD:391644801,392303201,392303901"
-        },
-        {
-         "t": "Deaths (Umrli) 1698-1710",
-         "wp": "9R2Z-MJM:391644801,392303201,392303701",
-         "from": 1698,
-         "to": 1710,
-         "ark": "3:1:3QS7-L99X-G858",
-         "cc": "2040054",
-         "wc": "9R2Z-MJM:391644801,392303201,392303701"
-        },
-        {
-         "t": "Deaths (Umrli) 1826-1857",
-         "wp": "9R28-C6D:391644801,392303201,391821501",
-         "from": 1826,
-         "to": 1857,
-         "ark": "3:1:3QSQ-G99X-5ZYL",
-         "cc": "2040054",
-         "wc": "9R28-C6D:391644801,392303201,391821501"
-        },
-        {
-         "t": "Marriages (Vjenčani) 1688-1691",
-         "wp": "9R2Z-MJ8:391644801,392303201,392304001",
-         "from": 1688,
-         "to": 1691,
-         "ark": "3:1:3QS7-L99X-G8FP",
-         "cc": "2040054",
-         "wc": "9R2Z-MJ8:391644801,392303201,392304001"
-        },
-        {
-         "t": "Marriages (Vjenčani) 1698-1710",
-         "wp": "9R2Z-MJ9:391644801,392303201,392303601",
-         "from": 1698,
-         "to": 1710,
-         "ark": "3:1:3QS7-L99X-G858",
-         "cc": "2040054",
-         "wc": "9R2Z-MJ9:391644801,392303201,392303601"
-        },
-        {
-         "t": "Marriages (Vjenčani) 1830-1857",
-         "wp": "9R2Z-RMD:391644801,392303201,391904101",
-         "from": 1830,
-         "to": 1857,
-         "ark": "3:1:3QSQ-G99X-58QF",
-         "cc": "2040054",
-         "wc": "9R2Z-RMD:391644801,392303201,391904101"
+         "wc": "9R2Z-C6V:391644801,392261401,392261701"
         }
        ]
       }
@@ -96033,11 +98082,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 9,
+     "n": 2,
      "walked": true
     }
    },
-   "volumes": 9,
+   "volumes": 2,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -96204,7 +98253,7 @@
    "lat": 45.23833,
    "lon": 13.92306,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -96235,6 +98284,189 @@
     }
    },
    "volumes": 1,
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "STARI PAZIN baptisms 1826–1884 (9R2C-4WY, viewer images 5–72): no Defranceschi, Kalanj or Kovačina seen",
+     "w": "29 Nov 2026",
+     "o": "nil"
+    }
+   ],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "starigrad",
+   "name": "Starigrad",
+   "alt": [],
+   "older": [],
+   "lat": 44.79667,
+   "lon": 14.88333,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9RKB-C6F:391644801,391733001",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1777-1814 Deaths (Umrli) 1769-1815 Marriages (Vjenčani) 1770-1812 Births (Rođeni) 1816-1839 Deaths (Umrli) 1816-1836 Marriages (Vjenčani) 1816-1841 Births (Rođeni) 1840-1858 Deaths (Umrli) 1840-1867",
+         "wp": "9R2M-N3F:391644801,391733001,954382701",
+         "from": 1769,
+         "to": 1867,
+         "ark": "3:1:3QSQ-G99C-5LYW",
+         "cc": "2040054",
+         "wc": "9R2M-N3F:391644801,391733001,954382701"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1841-1887",
+         "wp": "9RKB-C6N:391644801,391733001,391733002",
+         "from": 1841,
+         "to": 1887,
+         "ark": "3:1:939V-5Y96-D5",
+         "cc": "2040054",
+         "wc": "9RKB-C6N:391644801,391733001,391733002"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "starigrad-zadar",
+   "name": "Starigrad (Zadar)",
+   "alt": [],
+   "older": [],
+   "lat": 44.29601,
+   "lon": 15.43865,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2Z-MNB:391644801,392303201",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1687-1689",
+         "wp": "9R2Z-MJ6:391644801,392303201,392303801",
+         "from": 1687,
+         "to": 1689,
+         "ark": "3:1:3QS7-L99X-G8FP",
+         "cc": "2040054",
+         "wc": "9R2Z-MJ6:391644801,392303201,392303801"
+        },
+        {
+         "t": "Births (Rođeni) 1698-1710",
+         "wp": "9R2Z-MN1:391644801,392303201,392303501",
+         "from": 1698,
+         "to": 1710,
+         "ark": "3:1:3QS7-L99X-G858",
+         "cc": "2040054",
+         "wc": "9R2Z-MN1:391644801,392303201,392303501"
+        },
+        {
+         "t": "Births (Rođeni) 1831-1852",
+         "wp": "9R2Z-RM7:391644801,392303201,392303202",
+         "from": 1831,
+         "to": 1852,
+         "ark": "3:1:3QS7-L99X-5ZTG",
+         "cc": "2040054",
+         "wc": "9R2Z-RM7:391644801,392303201,392303202"
+        },
+        {
+         "t": "Deaths (Umrli) 1688-1691",
+         "wp": "9R2Z-MJD:391644801,392303201,392303901",
+         "from": 1688,
+         "to": 1691,
+         "ark": "3:1:3QS7-L99X-G8FP",
+         "cc": "2040054",
+         "wc": "9R2Z-MJD:391644801,392303201,392303901"
+        },
+        {
+         "t": "Deaths (Umrli) 1698-1710",
+         "wp": "9R2Z-MJM:391644801,392303201,392303701",
+         "from": 1698,
+         "to": 1710,
+         "ark": "3:1:3QS7-L99X-G858",
+         "cc": "2040054",
+         "wc": "9R2Z-MJM:391644801,392303201,392303701"
+        },
+        {
+         "t": "Deaths (Umrli) 1826-1857",
+         "wp": "9R28-C6D:391644801,392303201,391821501",
+         "from": 1826,
+         "to": 1857,
+         "ark": "3:1:3QSQ-G99X-5ZYL",
+         "cc": "2040054",
+         "wc": "9R28-C6D:391644801,392303201,391821501"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1688-1691",
+         "wp": "9R2Z-MJ8:391644801,392303201,392304001",
+         "from": 1688,
+         "to": 1691,
+         "ark": "3:1:3QS7-L99X-G8FP",
+         "cc": "2040054",
+         "wc": "9R2Z-MJ8:391644801,392303201,392304001"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1698-1710",
+         "wp": "9R2Z-MJ9:391644801,392303201,392303601",
+         "from": 1698,
+         "to": 1710,
+         "ark": "3:1:3QS7-L99X-G858",
+         "cc": "2040054",
+         "wc": "9R2Z-MJ9:391644801,392303201,392303601"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1830-1857",
+         "wp": "9R2Z-RMD:391644801,392303201,391904101",
+         "from": 1830,
+         "to": 1857,
+         "ark": "3:1:3QSQ-G99X-58QF",
+         "cc": "2040054",
+         "wc": "9R2Z-RMD:391644801,392303201,391904101"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 9,
+     "walked": true
+    }
+   },
+   "volumes": 9,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -96873,8 +99105,8 @@
    "older": [
     "Studence"
    ],
-   "lat": 44.71056,
-   "lon": 15.34972,
+   "lat": 43.53056,
+   "lon": 17.03056,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -98014,7 +100246,7 @@
    "lat": 45.32934,
    "lon": 14.43552,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -98054,8 +100286,14 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "TRSAT (TERSATTO) DEATHS 1815–1857 (waypoint 9R2F-ZNG, roll 130, item 5, 120 images): every register page looked at once, images 3–109 (Nov 1815 – 31 Dec 1857); one child of Susak, Carolus, 13 days, 2 Feb 1844, whose parents' surname is written De Franc…i (De Francesci in the parish's index), and no Kovačina and no Kalanj; the book is NOT walked",
+     "w": "5 Nov 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -99099,7 +101337,7 @@
    "lat": 43.19611,
    "lon": 18.34167,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -99166,8 +101404,19 @@
     }
    },
    "volumes": 5,
-   "reads": 0,
-   "readrows": [],
+   "reads": 2,
+   "readrows": [
+    {
+     "t": "Sv. Jakov-Šiljevica marriages 1882–1891 — read end to end",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "A catalogue correction: two Vinodol parishes DO have marriage films covering 1883–1889",
+     "w": "20 Sept 2026",
+     "o": "correction"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -100011,7 +102260,9 @@
          "to": 1588,
          "ark": "3:1:3QS7-L99X-RGN6",
          "cc": "2040054",
-         "wc": "9R28-K6L:391644801,392404501,392404502"
+         "wc": "9R28-K6L:391644801,392404501,392404502",
+         "how": "part",
+         "readWhat": "Every opening (viewer images 5–89) read at page size from a saved copy. Torn, faded and water-stained leaves could not be read, so the book is not closed as walked."
         },
         {
          "t": "Births (Rođeni) 1589-1646",
@@ -100076,7 +102327,9 @@
          "to": 1623,
          "ark": "3:1:3QS7-L99X-R99J-4",
          "cc": "2040054",
-         "wc": "9R28-RMN:391644801,392404501,392405401"
+         "wc": "9R28-RMN:391644801,392404501,392405401",
+         "how": "part",
+         "readWhat": "Every opening (viewer images 9–37) read at page size from a saved copy for the surname; entries not transcribed one by one, so not closed as walked."
         },
         {
          "t": "Marriages (Vjenčani) 1762-1858, 1855-1895",
@@ -100987,36 +103240,71 @@
     }
    },
    "volumes": 115,
-   "reads": 5,
+   "reads": 84,
    "readrows": [
     {
      "t": "Doblanović on Svetvinčenat, «Sezonska kretanja začeća/rođenja» (2012)",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Svetvinčenat parish register, DGS 005497884 — read, not searched",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "«il Sig.r Conte Lucciani», Svetvinčenat 1674 — chased",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Svetvinčenat film, seven openings read band by band",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Svetvinčenat, DGS 005497884 — nineteen openings, the indexed run complete",
      "w": "Sept 2026",
-     "o": "hit"
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat — which volumes are filmed, and where this archive's own reading had stopped",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat baptisms 1780 — the first pages of the 1764–1791 book read here",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat births 1709–1764 — the volume's own index, and then the page it points to",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat, the D page of the index — and the same man again thirty-two years later",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat index, letters C to G read — the castle household takes shape",
+     "w": "20 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "Svetvinčenat index, the B page — a third child, the father's full name, and a look-alike that dissolved",
+     "w": "20 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "Anzoletta — whose wife? The 1728 entry against the archive's own 1733 line",
+     "w": "20 Sept 2026",
+     "o": "pending"
     }
    ],
    "vread": 0,
-   "vpart": 1,
+   "vpart": 3,
    "vknown": true,
    "gaps": [
     {
@@ -102557,7 +104845,7 @@
    "lat": 45.218018,
    "lon": 13.83782,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -102625,8 +104913,14 @@
     }
    },
    "volumes": 4,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "Tinjan marriages 1741-1749, read frame by frame for a de Franceschi groom",
+     "w": "20 Sept 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -103186,6 +105480,63 @@
   {
    "key": "topolje",
    "name": "Topolje",
+   "alt": [],
+   "older": [],
+   "lat": 45.86611,
+   "lon": 18.73389,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2S-L29:391644801,392089701",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1784-1882",
+         "wp": "9R2S-L2S:391644801,392089701,392089702",
+         "from": 1784,
+         "to": 1882,
+         "ark": "3:1:3QSQ-G99C-YH71",
+         "cc": "2040054",
+         "wc": "9R2S-L2S:391644801,392089701,392089702"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1826-1867",
+         "wp": "9R2S-N35:391644801,392089701,392089901",
+         "from": 1826,
+         "to": 1867,
+         "ark": "3:1:3QS7-L99C-Y9W2-V",
+         "cc": "2040054",
+         "wc": "9R2S-N35:391644801,392089701,392089901"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 2,
+     "walked": true
+    }
+   },
+   "volumes": 2,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "topolje-belimanastir",
+   "name": "Topolje, Beli Manastir",
    "alt": [],
    "older": [],
    "lat": 45.86611,
@@ -104165,27 +106516,62 @@
     }
    },
    "volumes": 13,
-   "reads": 4,
+   "reads": 11,
    "readrows": [
+    {
+     "t": "⭐ Catholic-Hierarchy, Wikipedia (Juraj Dobrila; Diocese of Pedena; Diocese of Poreč and Pula) — identifying the bishop who signed the Gologorica death book",
+     "w": "6 Oct 2026",
+     "o": "found"
+    },
     {
      "t": "Matricula Online — Altösterreich (evangelisch), walked",
      "w": "16 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "OpenStarts, Università di Trieste",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "SIASP, Trieste (siasp-aps.org)",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     },
     {
      "t": "«Guida schematica di Trieste» 1869 — OCR'd and read",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
+    },
+    {
+     "t": "Rotilio's marriage found at Trieste — and the archive owes the reunion album an apology",
+     "w": "21 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "The Trieste trail run to its end — the original Pisino request, and a surname the two copies disagree on",
+     "w": "21 Sept 2026",
+     "o": "partial"
+    },
+    {
+     "t": "PULA BIRTHS 1874–87 (9R26-BZQ, 699 images) — walked spread by spread, images 6–384 and 390–698 (from p. 494 of Liber VII, 19 May 1874, the last pages of 9R2X-SP8 item 4, to the end of the book, 9 Jun 1887): four entries of the name — Ida Revelant's baptism (1876), Paula Poliak's (1884, mother «Franceschi» of the Trieste orphanage), a godmother «Defranceschi Aloysia» (6 Mar 1887) and a godfather «Defranceschi Antonius» (24 Apr 1887)",
+     "w": "18 Oct 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — «Italy, Pola and Trieste, Catholic Church Records, 1593-1941» (collection 2152685)",
+     "w": "15 Sept 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — «Italy, Trieste, Civil Registration (State Archive), 1924-1944» (collection 2684447)",
+     "w": "15 Sept 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — «Italy, Trieste, Trieste, Civil Registration (Tribunale), 1924-1939» (collection 1947830)",
+     "w": "15 Sept 2026",
+     "o": "nil"
     }
    ],
    "vread": 0,
@@ -105060,11 +107446,9 @@
    "key": "trstenik",
    "name": "Trstenik (Dubrovnik)",
    "alt": [],
-   "older": [
-    "Nartski Trstenik"
-   ],
-   "lat": 45.89771,
-   "lon": 15.75379,
+   "older": [],
+   "lat": 42.91833,
+   "lon": 17.39778,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -105184,7 +107568,7 @@
    "lat": 43.47266,
    "lon": 16.65061,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -105224,8 +107608,14 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch — the other parishes of the Omiš district (Podgrađe 9R24-C6Y, Tugare 9R2C-C68, Duće 9R2S-GPL; Zakučac from the Atlas list) and the persona index, for the baptism of Ana Grubišić",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -106407,7 +108797,7 @@
     {
      "t": "FamilySearch — the Evangelical root of collection 2040054",
      "w": "15 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -109880,8 +112270,8 @@
    "name": "Veliko Brdo (Makarska)",
    "alt": [],
    "older": [],
-   "lat": 45.56667,
-   "lon": 16.65,
+   "lat": 43.31972,
+   "lon": 17.01972,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -112647,7 +115037,7 @@
    "lat": 45.33,
    "lon": 13.75,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -113605,8 +115995,69 @@
     }
    },
    "volumes": 111,
-   "reads": 0,
-   "readrows": [],
+   "reads": 15,
+   "readrows": [
+    {
+     "t": "Vižinada (Visinada) Liber copulatorum 1815-1832, FamilySearch 9R2Z-VZZ (film 005497892 item 4, 16 images; arks_VMZ)",
+     "w": "17 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "Vižinada (Visinada) Liber copulatorum 1821-1829 (items 5-6) and 1831-1888 (item 7), FamilySearch 9R2Z-SPP (film 005497892 items 5-7, 127 images; arks_VMP)",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Vižinada (Visinada) baptisms 1792-1828, FamilySearch 9R2Z-FMH (film 005497892 item 1, 148 images; arks_VZN), arranged by the child's FIRST-NAME initial, chronological inside each letter",
+     "w": "17 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "Vižinada Liber matrimoniorum I (1663-1822, arranged by groom's first-name initial?), FamilySearch 9R26-16B (film 005497891 item 5, 192 images; arks_VMB)",
+     "w": "17 Nov 2026",
+     "o": "partial"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms 1792–1828, waypoint 9R2Z-FMH, M section, viewer images 110, 113 and 115 (ark-list indexes; arks 3:1:3QS7-899X-…)",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms 1792–1828 (9R2Z-FMH, M and A sections) and Kaštelir births 1805–1815 (9R26-166), for Maria daughter of Antonio Defrancaschi, b. about 1810",
+     "w": "24 Nov 2026",
+     "o": "nil"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms 1815–1830, viewer images 4–45 (23 Oct 1815 – 13 Sep 1827)",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada baptisms to the end of 1830 and the Kaštelir curacy baptism book 1815–1830, roll 94 item 2, viewer images 45–75 (to the end of the item)",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada and Kaštelir baptisms 1831–1886 (Matična knjiga rođenih), roll 94 item 3, list images 4–107 (pp. 1–203, to 17 April 1866)",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada and Kaštelir baptisms 1831–1886 (Matična knjiga rođenih), roll 94 item 3, list images 108–185 (pp. 204–351, 8 Jan 1867 – 30 Dec 1886) and the two zoomed cells of image 105",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada death books: «Umrlih 1663–1817» (item 1, from Giacomo) and «Liber Defunctorum Parochiae Vicinatus 1815–1831» (item 2), roll 95, list images 6–173",
+     "w": "24 Nov 2026",
+     "o": "found"
+    },
+    {
+     "t": "FamilySearch — Vižinada death book 1663–1820, letters A–G (roll 94), list images 1–75",
+     "w": "24 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -114544,8 +116995,8 @@
     "Arausa",
     "Vodizze"
    ],
-   "lat": 45.48306,
-   "lon": 14.05333,
+   "lat": 43.76083,
+   "lon": 15.78278,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -114667,7 +117118,7 @@
          "cc": "2040054",
          "wc": "9R2D-927:391644701,391690101,391807401",
          "how": "part",
-         "readWhat": "Two runs through one reel. The Liber Copulatorum at images 172–195, opening by opening, testing Michiela De Franceschi against the marriage register; and the Liber Defunctorum at images 561–572. Everything between and after is unread."
+         "readWhat": "On 13 September, two runs through one reel (images 172–195 of the marriages and 561–572 of the deaths). Since then: the deaths and marriages of 1815–1833 and the marriages to 1884 have been read, and on 29 November 2026 the baptisms of 1867–1878 (viewer images 9–164), from a saved copy at page size, with the family’s entries checked again. None of it is closed as walked."
         },
         {
          "t": "Deaths (Umrli) 1834-1893",
@@ -115846,8 +118297,13 @@
     }
    },
    "volumes": 142,
-   "reads": 40,
+   "reads": 66,
    "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    },
     {
      "t": "Vodnjan, Liber Copulatorum — DGS 005497894, images 172–174",
      "w": "13 Sept 2026",
@@ -115856,57 +118312,52 @@
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 572 (book pages 174–175)",
      "w": "13 Sept 2026",
-     "o": "miss"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 571 (book pages 172–173)",
      "w": "13 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 571",
      "w": "13 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, images 569–570 (book pages 168–171)",
      "w": "13 Sept 2026",
-     "o": "miss"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, images 566–568 (book pages 164–167)",
      "w": "13 Sept 2026",
-     "o": "miss"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 567",
      "w": "13 Sept 2026",
-     "o": "note"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, images 561–564, left-hand pages (book pages 156, 158, 160)",
      "w": "13 Sept 2026",
-     "o": "miss"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 561",
      "w": "13 Sept 2026",
-     "o": "hit"
+     "o": "found"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, images 564–565 (book pages 161, 162, 163)",
      "w": "13 Sept 2026",
-     "o": "miss"
+     "o": "nil"
     },
     {
      "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 563",
      "w": "13 Sept 2026",
-     "o": "hit"
-    },
-    {
-     "t": "Vodnjan, Liber Defunctorum — DGS 005497894, image 562",
-     "w": "13 Sept 2026",
-     "o": "hit"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -118211,7 +120662,6 @@
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
-    "orth",
     "rc"
    ],
    "sources": {
@@ -118248,7 +120698,41 @@
          "wc": "9R2X-SPR:391644801,392377201,392377401"
         }
        ]
-      },
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 3,
+     "walked": true
+    }
+   },
+   "volumes": 3,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "vrbnik-knin",
+   "name": "Vrbnik (Knin)",
+   "alt": [],
+   "older": [],
+   "lat": 44.01667,
+   "lon": 16.19361,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "orth"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
       "orth": {
        "wp": "9R24-Y4M:391644701,391795601",
        "books": [
@@ -118295,11 +120779,11 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 7,
+     "n": 4,
      "walked": true
     }
    },
-   "volumes": 7,
+   "volumes": 4,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -119021,6 +121505,147 @@
     "fs-hr": {
      "shelves": {
       "rc": {
+       "wp": "9R2S-MJ3:391644801,392028201",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1783-1834",
+         "wp": "9R2S-DP2:391644801,392028201,392028202",
+         "from": 1783,
+         "to": 1834,
+         "ark": "3:1:3QS7-L99C-Y8TD",
+         "cc": "2040054",
+         "wc": "9R2S-DP2:391644801,392028201,392028202"
+        },
+        {
+         "t": "Births (Rođeni) 1834-1856 Marriages (Vjenčani) 1783-1857 Deaths (Umrli) 1783-1832",
+         "wp": "9R2S-928:391644801,392028201,392028301",
+         "from": 1783,
+         "to": 1857,
+         "ark": "3:1:3QS7-L99C-TTCC",
+         "cc": "2040054",
+         "wc": "9R2S-928:391644801,392028201,392028301"
+        },
+        {
+         "t": "Births (Rođeni) 1857-1900 Marriages (Vjenčani) 1878-1892",
+         "wp": "9R26-K68:391644801,392028201,392028601",
+         "from": 1857,
+         "to": 1900,
+         "ark": "3:1:3QS7-L99F-SSRT",
+         "cc": "2040054",
+         "wc": "9R26-K68:391644801,392028201,392028601"
+        },
+        {
+         "t": "Deaths (Umrli) 1832-1877",
+         "wp": "9R2S-MJQ:391644801,392028201,392028401",
+         "from": 1832,
+         "to": 1877,
+         "ark": "3:1:3QSQ-G99C-TBM8",
+         "cc": "2040054",
+         "wc": "9R2S-MJQ:391644801,392028201,392028401"
+        },
+        {
+         "t": "Deaths (Umrli) 1917",
+         "wp": "9R2D-3TT:391644801,392028201,392028801",
+         "from": 1917,
+         "to": 1917,
+         "ark": "3:1:3QS7-899X-185Z",
+         "cc": "2040054",
+         "wc": "9R2D-3TT:391644801,392028201,392028801"
+        },
+        {
+         "t": "Marriages (Vjenčani) 1893-1920 Deaths (Umrli) 1878-1920",
+         "wp": "9R2D-GP8:391644801,392028201,392028701",
+         "from": 1878,
+         "to": 1920,
+         "ark": "3:1:3QS7-L99X-1ZR5",
+         "cc": "2040054",
+         "wc": "9R2D-GP8:391644801,392028201,392028701"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 6,
+     "walked": true
+    }
+   },
+   "volumes": 6,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "vrpolje-knin",
+   "name": "Vrpolje (Knin)",
+   "alt": [],
+   "older": [],
+   "lat": 44.07,
+   "lon": 16.22944,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R24-HZX:391644801,392276301",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1802-1826 Deaths (Umrli) 1802-1812 Births (Rođeni) 1827-1860 Deaths (Umrli) 1828-1860 Church Census (Stanje duša) 1880",
+         "wp": "9R24-HZF:391644801,392276301,954408501",
+         "from": 1802,
+         "to": 1880,
+         "ark": "3:1:3QSQ-G99X-FX1S",
+         "cc": "2040054",
+         "wc": "9R24-HZF:391644801,392276301,954408501"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "vrpolje-sibenik",
+   "name": "Vrpolje (Šibenik)",
+   "alt": [],
+   "older": [],
+   "lat": 43.67583,
+   "lon": 16.01194,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
        "wp": "9R24-44M:391644801,392275801",
        "books": [
         {
@@ -119083,7 +121708,7 @@
    "lat": 45.1478,
    "lon": 13.6058,
    "geo": "atlas",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -119160,8 +121785,14 @@
     }
    },
    "volumes": 5,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "DAPA ZM34K-214 — Gologorica STATUS ANIMARUM 1826, «Locus ex quo vel ad quem» across seventy-eight openings (M01069319–M01069396)",
+     "w": "7 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -120638,7 +123269,7 @@
     {
      "t": "Kero & Bobanović on the Zadar notary Tommaso de Franceschi (2023)",
      "w": "Sept 2026",
-     "o": "yield"
+     "o": "found"
     }
    ],
    "vread": 0,
@@ -121265,7 +123896,7 @@
    "lat": 43.45,
    "lon": 16.7,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -121305,8 +123936,14 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "FamilySearch — the other parishes of the Omiš district (Podgrađe 9R24-C6Y, Tugare 9R2C-C68, Duće 9R2S-GPL; Zakučac from the Atlas list) and the persona index, for the baptism of Ana Grubišić",
+     "w": "22 Nov 2026",
+     "o": "nil"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -121824,6 +124461,81 @@
    ],
    "lat": 44.21712,
    "lon": 15.69332,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R24-4WL:391644801,392172101",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1817-1833",
+         "wp": "9R24-4WG:391644801,392172101,392172102",
+         "from": 1817,
+         "to": 1833,
+         "ark": "3:1:3QS7-899X-F6MX",
+         "cc": "2040054",
+         "wc": "9R24-4WG:391644801,392172101,392172102"
+        },
+        {
+         "t": "Births (Rođeni) 1833-1835 Marriages (Vjenčani) 1834-1857 Deaths (Umrli) 1817-1835",
+         "wp": "9R24-82H:391644801,392172101,392172201",
+         "from": 1817,
+         "to": 1857,
+         "ark": "3:1:3QS7-899X-FKSK",
+         "cc": "2040054",
+         "wc": "9R24-82H:391644801,392172101,392172201"
+        },
+        {
+         "t": "Births (Rođeni) 1836-1900 Marriages (Vjenčani) 1858-1920 Deaths (Umrli) 1835-1893",
+         "wp": "9R26-VZ9:391644801,392172101,392172301",
+         "from": 1835,
+         "to": 1920,
+         "ark": "3:1:3QS7-899F-SSKZ",
+         "cc": "2040054",
+         "wc": "9R26-VZ9:391644801,392172101,392172301"
+        },
+        {
+         "t": "Deaths (Umrli) 1893-1920",
+         "wp": "9R26-4WB:391644801,392172101,392172401",
+         "from": 1893,
+         "to": 1920,
+         "ark": "3:1:3QS7-899F-9N68",
+         "cc": "2040054",
+         "wc": "9R26-4WB:391644801,392172101,392172401"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 4,
+     "walked": true
+    }
+   },
+   "volumes": 4,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "zaton-sibenik",
+   "name": "Zaton (Šibenik)",
+   "alt": [],
+   "older": [],
+   "lat": 43.78944,
+   "lon": 15.82528,
    "geo": "geonames-disambiguated",
    "cat": "untouched",
    "layers": [
@@ -122546,9 +125258,9 @@
    "name": "Zlopolje (Radunić, Hrvatska)",
    "alt": [],
    "older": [],
-   "lat": 45.27556,
-   "lon": 19.0975,
-   "geo": "geonames-disambiguated",
+   "lat": null,
+   "lon": null,
+   "geo": null,
    "cat": "untouched",
    "layers": [
     "rc"
@@ -123702,37 +126414,20 @@
    "gapSpans": []
   },
   {
-   "key": "zverinac",
-   "name": "Zverinac (Zadar)",
+   "key": "zverinac-knin",
+   "name": "Zverinac (Knin)",
    "alt": [],
-   "older": [
-    "Zvirinac"
-   ],
-   "lat": 44.16389,
-   "lon": 14.91667,
-   "geo": "geonames-disambiguated",
+   "older": [],
+   "lat": null,
+   "lon": null,
+   "geo": null,
    "cat": "untouched",
    "layers": [
-    "orth",
-    "rc"
+    "orth"
    ],
    "sources": {
     "fs-hr": {
      "shelves": {
-      "rc": {
-       "wp": "9R2H-16L:391644801,392303101",
-       "books": [
-        {
-         "t": "Births (Rođeni) 1857-1928",
-         "wp": "9R2H-16G:391644801,392303101,392303102",
-         "from": 1857,
-         "to": 1928,
-         "ark": "3:1:3QSQ-G99X-KRK",
-         "cc": "2040054",
-         "wc": "9R2H-16G:391644801,392303101,392303102"
-        }
-       ]
-      },
       "orth": {
        "wp": "9R24-T3X:391644701,391787901",
        "books": [
@@ -123797,11 +126492,61 @@
    },
    "counts": {
     "fs-hr": {
-     "n": 7,
+     "n": 6,
      "walked": true
     }
    },
-   "volumes": 7,
+   "volumes": 6,
+   "reads": 0,
+   "readrows": [],
+   "vread": 0,
+   "vpart": 0,
+   "vknown": false,
+   "gaps": [],
+   "ngaps": 0,
+   "gapSpans": []
+  },
+  {
+   "key": "zverinac-zadar",
+   "name": "Zverinac (Zadar)",
+   "alt": [],
+   "older": [
+    "Zvirinac"
+   ],
+   "lat": 44.16389,
+   "lon": 14.91667,
+   "geo": "geonames-disambiguated",
+   "cat": "untouched",
+   "layers": [
+    "rc"
+   ],
+   "sources": {
+    "fs-hr": {
+     "shelves": {
+      "rc": {
+       "wp": "9R2H-16L:391644801,392303101",
+       "books": [
+        {
+         "t": "Births (Rođeni) 1857-1928",
+         "wp": "9R2H-16G:391644801,392303101,392303102",
+         "from": 1857,
+         "to": 1928,
+         "ark": "3:1:3QSQ-G99X-KRK",
+         "cc": "2040054",
+         "wc": "9R2H-16G:391644801,392303101,392303102"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "counts": {
+    "fs-hr": {
+     "n": 1,
+     "walked": true
+    }
+   },
+   "volumes": 1,
    "reads": 0,
    "readrows": [],
    "vread": 0,
@@ -126468,9 +129213,7 @@
    "key": "cista",
    "name": "Čista (Skradin)",
    "alt": [],
-   "older": [
-    "Velika Cista"
-   ],
+   "older": [],
    "lat": 43.89611,
    "lon": 15.76722,
    "geo": "geonames-disambiguated",
@@ -127228,7 +129971,7 @@
    "lat": 43.73404,
    "lon": 15.89664,
    "geo": "kml",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -127259,8 +130002,14 @@
     }
    },
    "volumes": 1,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "Ortalli & Schmitt, «Balcani occidentali, Adriatico e Venezia» — the Šibenik leg had a Greek quay in 1533",
+     "w": "12 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,
@@ -127776,7 +130525,7 @@
    "lat": 44.85222,
    "lon": 13.9425,
    "geo": "geonames-disambiguated",
-   "cat": "untouched",
+   "cat": "worked",
    "layers": [
     "rc"
    ],
@@ -127816,8 +130565,14 @@
     }
    },
    "volumes": 2,
-   "reads": 0,
-   "readrows": [],
+   "reads": 1,
+   "readrows": [
+    {
+     "t": "⭐⭐⭐ «De Franceschi» IN THE 1825 PULA CONFIRMATION LISTS — at Premantura and Fažana, and NOT at Medulin, Ližnjan, Šišan or Vodnjan",
+     "w": "12 Oct 2026",
+     "o": "found"
+    }
+   ],
    "vread": 0,
    "vpart": 0,
    "vknown": false,

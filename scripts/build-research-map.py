@@ -640,9 +640,13 @@ def main():
                      (json.load(open(_hp, encoding="utf-8")).get("places") or {}).items()
                      if v.get("by")})
     prev = {}
+    # «This is not a place» and why, written by hand into the output (a hospital,
+    # a foundling register, «various»). Nothing generates it, so it is carried.
+    marked = {}
     out_path = os.path.join(DATA, "researchmap.json")
     if os.path.exists(out_path):
         for p in load("researchmap.json")["places"]:
+            marked[p["key"]] = {f: p[f] for f in ("notaplace", "whynot") if f in p}
             if p.get("lat"):
                 prev[p["key"]] = (p["lat"], p["lon"], GEO_RENAME.get(p.get("geo"), p.get("geo")))
 
@@ -916,8 +920,13 @@ def main():
         # the reason written beside it, and it beats every automatic method
         # below — including the region box, which moved «Senja, Sv. Juraj» out
         # of Serbia and into Lika, the wrong side of the Velebit from Senj.
-        if k in HAND:
-            return [HAND[k]["lat"], HAND[k]["lon"]], "hand-checked"
+        # An entry keyed «x-district» is for «X (District)» alone. It is asked
+        # first, and by the name rather than the place's key, because a name
+        # only gets a district key while a namesake shares the catalogue.
+        d = district_of(p["name"])
+        h = (HAND.get(norm(d[0]) + "-" + norm(d[1])) if d else None) or HAND.get(k)
+        if h:
+            return [h["lat"], h["lon"]], "hand-checked"
         box = box_for(p)
         if box:
             # Name first, region second: take the candidate that is where the
@@ -1097,7 +1106,8 @@ def main():
                     "reads": reads.get(k, 0), "readrows": readrows.get(k, [])[:12],
                     "vread": vread, "vpart": vpart, "vknown": vknown,
                     "gaps": gaps, "ngaps": len(gaps), "gapSpans": spans,
-                    **({"note": p["note"]} if p.get("note") else {})})
+                    **({"note": p["note"]} if p.get("note") else {}),
+                    **marked.get(k, {})})
 
     # ---- inherited pins -------------------------------------------------
     # A place whose dot sits on a containing place's dot is showing the parent,
