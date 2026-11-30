@@ -116,6 +116,11 @@ run counter   env ARCHIVE_OUT="$OUT" python3 ../scripts/check_counter.py
 # living page does, and an empty build is refused. The second line plants ten faults and requires each caught.
 run alsoin    env ARCHIVE_OUT="$OUT" python3 ../scripts/check_also_in.py
 run alsoin-faults python3 ../scripts/check_also_in.py --self-test
+# PERSON HEADINGS (1 December 2026): a name with two bracketed parts was cut from the first «(» to the last «)», and 15 pages
+# printed an unmatched «)» under the heading. This reads the BUILT person pages: brackets matched, and heading plus bracketed line
+# are the roster's name word for word. The second line plants the faults and requires each caught.
+run headings  python3 ../scripts/check-headings.py --dist "$OUT"
+run headings-faults python3 ../scripts/check-headings.py --self-test
 # THE BOOK (17 October 2026): every built page is a chapter of src/data/book.json, inherits one by prefix, or is listed
 # as outside on purpose, and every running head and Previous / Next agrees with the book's order. It reads the BUILT
 # pages, so it runs here against this gate's private build, after the sitemap.
