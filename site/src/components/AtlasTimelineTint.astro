@@ -265,8 +265,9 @@
        links. On a parish with a single book that meant seeing the same volume
        four times — heading, span, row, link — which is three times too many.
        So the links are MOVED into the timeline rows they belong to, matched on
-       the label the builder deliberately makes identical on both sides, and
-       the leftover list is removed. Nothing in the shared component changes. */
+       the years and label the builder deliberately makes identical on both
+       sides, and the leftover list is removed. Nothing in the shared component
+       changes. */
     function films() {
       var links = body.querySelectorAll(".at-films li");
       var rows = body.querySelectorAll(".at-ev li");
@@ -281,7 +282,7 @@
         var ed = li.querySelector(".at-ed");
         if (!ed || !/^ {4}/.test(ed.textContent || "")) continue;
         var text = (li.textContent || "").slice((ed.textContent || "").length);
-        var k = key(text);
+        var k = key(ed.textContent.trim() + " \u00b7 " + text);
         for (var j = 0; j < pool.length; j++) {
           if (pool[j].used || pool[j].key !== k) continue;
           pool[j].used = true;
@@ -318,14 +319,13 @@
       }
     }
 
-    /* Years and letters only, order-insensitive — so «Deaths (Umrli) 1875-1895»
-       from the kit's link and «1875–1895 · Deaths (Umrli)» from the timeline
-       are recognised as one book. */
+    /* A link reads «1875–1895 · Deaths (Umrli)»: the row's year cell and its
+       words (film_label() in scripts/build-research-map.py). Only the kit's
+       arrow and the outer spaces are forgiven. The years must match, or a link
+       lands on another book's row, and so must «— READ», or the row marked
+       read opens the unread copy. */
     function key(s) {
-      s = String(s || "").replace(/\u2014\s*(READ|not digitised anywhere)/g, "");
-      var years = (s.match(/1[5-9]\d\d/g) || []).sort().join("");
-      var word = s.toLowerCase().replace(/[^a-z\u00c0-\u024f]+/g, "");
-      return years + "|" + word;
+      return String(s || "").replace(/\u2197\s*$/, "").trim();
     }
 
     /* The builder marks a per-volume row by indenting its date by four
