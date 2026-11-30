@@ -61,6 +61,7 @@ HAND_EDITED = {
     "people.json", "pfullingen.json", "places.json", "portraits.json", "pressures.json", "provenance.json",
     "questions.json", "reads.json", "regions.json", "register.json", "registers.json", "ribbon.json",
     "rivers.json", "searched.json", "seget.json", "seget-voce.json", "senjline.json", "shots.json",
+    "source-links.json",       # where a title or a volume the pages name can be followed; typed, read by the kit's sourcelink.py
     "sources.json", "sovereignty.json", "spines.json", "story.json", "story-book.json", "story-maps.json", "sweep.json", "trees.json",
     "trentino.json", "triage.json", "valentino.json", "vodnjan.json", "walk.json", "waypoints.json",
     "worklist.json", "y1948.json", "same-person.json",
