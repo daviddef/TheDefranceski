@@ -421,7 +421,9 @@ const pdata = pics.map(a => ({ id: a.id, title: a.desc || a.file.replace(/^File:
         estimate is not hidden</strong> — the record is simply no longer missing from the page.</p>
     )}
     {(p.ptree.est && !p.recyear) && (
-      <p><strong>This person has no recorded year.</strong> The archive estimates a birth <strong>about {p.ptree.est[0]}</strong>
+      <p>{p.ptree.died
+          ? <><strong>No birth year is recorded for this person</strong>; the year of death, {p.ptree.died}, is.</>
+          : <strong>This person has no recorded year.</strong>} The archive estimates a birth <strong>about {p.ptree.est[0]}</strong>
         {p.ptree.est[1] && <> — somewhere between {p.ptree.est[1][0]} and {p.ptree.est[1][1]}</>}, <Fragment set:html={_md(p.ptree.est[2])} />.
         The households above were tested against that estimate rather than a date, on a deliberately loose window.
         <strong>That is a sanity check, not a verification</strong> — it can throw out an absurdity, and it cannot confirm a link.</p>
