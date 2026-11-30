@@ -5,12 +5,12 @@
   "flag_km": 5.0
  },
  "stats": {
-  "places": 135,
-  "ok": 131,
+  "places": 136,
+  "ok": 132,
   "offset": 4,
   "ambiguous": 0,
   "absent": 0,
-  "with_shelf": 41
+  "with_shelf": 42
  },
  "places": [
   {
@@ -749,6 +749,23 @@
     "people"
    ],
    "shelf": null,
+   "births": null
+  },
+  {
+   "rr": "Karlobag",
+   "rr_lat": 44.528,
+   "rr_lon": 15.073,
+   "atlas_id": "karlobag",
+   "map": "Karlobag",
+   "map_lat": 44.5275,
+   "map_lon": 15.07389,
+   "km": 0.09,
+   "status": "ok",
+   "layers": [
+    "people",
+    "shelf"
+   ],
+   "shelf": "started",
    "births": null
   },
   {
