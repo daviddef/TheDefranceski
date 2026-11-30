@@ -76,8 +76,8 @@
    "place": "Omiš",
    "region": "dalmatia",
    "from": 1639,
-   "to": 1867,
-   "n": 9,
+   "to": 1644,
+   "n": 3,
    "line": "male",
    "children": [
     {
@@ -97,60 +97,6 @@
      "ours": true,
      "id": "XQMM-L1FZ",
      "key": "nicolo"
-    },
-    {
-     "name": "Johan-Antonius",
-     "sex": "Male",
-     "y": 1858,
-     "d": null,
-     "ours": false,
-     "id": "X9DP-3C2R",
-     "key": "johan-antonius"
-    },
-    {
-     "name": "Maria",
-     "sex": "Female",
-     "y": 1859,
-     "d": null,
-     "ours": false,
-     "id": "X9DG-TSN9",
-     "key": "maria"
-    },
-    {
-     "name": "Rosa",
-     "sex": "Female",
-     "y": 1861,
-     "d": null,
-     "ours": false,
-     "id": "X9DP-S7ZW",
-     "key": "rosa"
-    },
-    {
-     "name": "Euphemia",
-     "sex": "Female",
-     "y": 1863,
-     "d": null,
-     "ours": false,
-     "id": "X9DP-9T5Q",
-     "key": "eufemia"
-    },
-    {
-     "name": "Anna",
-     "sex": "Female",
-     "y": 1865,
-     "d": null,
-     "ours": false,
-     "id": "X9DP-9Y3G",
-     "key": "anna"
-    },
-    {
-     "name": "Victorius-Joseph",
-     "sex": "Male",
-     "y": 1867,
-     "d": null,
-     "ours": false,
-     "id": "X9DP-M8PN",
-     "key": "victorius-joseph"
     },
     {
      "name": "Mandalina De Franceschi",
@@ -494,9 +440,9 @@
      "key": "antonio"
     },
     {
-     "name": "Aloysia Defranceschi",
-     "sex": "Female",
-     "y": 1757,
+     "name": "Aloisio Defranceschi",
+     "sex": "Male",
+     "y": null,
      "d": 1757,
      "ours": true,
      "id": "X9DP-3TXC",
@@ -2657,6 +2603,75 @@
      "ours": true,
      "id": "XQMM-5D95",
      "key": "zorzi"
+    }
+   ],
+   "up": [],
+   "down": []
+  },
+  {
+   "id": "h053",
+   "father": "Johannes Defranceschi",
+   "mother": "Johanna Cleva",
+   "place": "unknown",
+   "region": "unplaced",
+   "from": 1858,
+   "to": 1867,
+   "n": 6,
+   "line": "male",
+   "children": [
+    {
+     "name": "Johan-Antonius",
+     "sex": "Male",
+     "y": 1858,
+     "d": 1858,
+     "ours": false,
+     "id": "X9DP-3C25",
+     "key": "johan"
+    },
+    {
+     "name": "Maria",
+     "sex": "Female",
+     "y": 1859,
+     "d": null,
+     "ours": false,
+     "id": "X9DG-TSNM",
+     "key": "maria"
+    },
+    {
+     "name": "Rosa",
+     "sex": "Female",
+     "y": 1861,
+     "d": null,
+     "ours": false,
+     "id": "X9DP-S7Z7",
+     "key": "rosa"
+    },
+    {
+     "name": "Euphemia",
+     "sex": "Female",
+     "y": 1863,
+     "d": null,
+     "ours": false,
+     "id": "X9DP-9T53",
+     "key": "euphemia"
+    },
+    {
+     "name": "Anna",
+     "sex": "Female",
+     "y": 1865,
+     "d": null,
+     "ours": false,
+     "id": "X9DP-9Y3L",
+     "key": "anna"
+    },
+    {
+     "name": "Victorius-Joseph",
+     "sex": "Male",
+     "y": 1867,
+     "d": null,
+     "ours": false,
+     "id": "X9DP-M8PF",
+     "key": "vittorio"
     }
    ],
    "up": [],

@@ -3691,14 +3691,14 @@
       "dt": "",
       "via": "index",
       "ambiguous": 3,
-      "own": 6
+      "own": 3
      },
      {
       "n": "Elena",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -18886,7 +18886,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -21320,15 +21320,19 @@
   "aloisio-defranceschi": {
    "name": "Aloisio Defranceschi",
    "slug": "aloisio-defranceschi",
-   "n": 1,
+   "n": 2,
    "pages": [
+    {
+     "h": "/",
+     "t": "The Defranceschi Archive"
+    },
     {
      "h": "/burials/",
      "t": "The Register of the Dead"
     },
     {
-     "h": "/",
-     "t": "The Defranceschi Archive"
+     "h": "/bloodline/",
+     "t": "Blood relatives"
     },
     {
      "h": "/tree/",
@@ -21344,6 +21348,11 @@
      "page": "/",
      "title": "The Defranceschi Archive",
      "text": "a second live child eight weeks later. (doc — image, index entry) small /person/aloysia-defranceschi-1757/ Aloisio Defranceschi 20 Sept 2026 minor «Defranceski» is not a diaspora spelling — a Crikvenica priest wrote it in 1896, before anyone emigrated /your-name/ The name table dated «Defranceski» to «20c–» and"
+    },
+    {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "merged the two families. The split of 17 November parted them from the seventeenth-century couple but kept the wrong parents. 30 Nov 2026 minor A boy buried at Fiume in 1757 aged four was shown as born in 1757 Aloisio Defranceschi and the burials That he was born in 1757 and, on the burials page, that he died an infant. The burial entry gives his age as 4 (overwritten). His birth is estimated at about 1753;"
     }
    ],
    "facts": [
@@ -21354,7 +21363,7 @@
     ],
     [
      "Years",
-     "1757–1757"
+     "died 1757 · born about 1753 (somewhere 1752–1754), estimated from the age (4, overwritten) in the burial entry of 14 September 1757 and the two Aloysii of the house — **not a recorded year**"
     ],
     [
      "Parish",
@@ -21369,12 +21378,12 @@
      "Parish burial"
     ]
    ],
-   "known": "\n\n17 Nov 2026 (doc, zoomed): the burial entry of 14 September 1757 (waypoint 9R26-YWG image index 419) reads 'Aloisio ... sepolto', d'anni 4, in the masculine, so the child is a BOY: one of the two Aloysii of Valentinus and Helena (Aloysius Joannes Petrus, b. 26 Jun 1752; Aloysius Rochus, b. 16 Aug 1754). Neither age fits 'four' exactly; the figure is overwritten. Which of them is open (inf). The page name 'Aloysia' is the index's reading.\n\n17 Nov 2026 (doc, re-read at 9R26-YWG image 419, level 13, verification): the tomb words are 'de' Giugali Defr...'; 'Giugali' is the scribe's 'jugali', spouses (as in 'Ursula jugal. Defranceschi', 1804), so 'the tomb of the spouses Defran[ceschi]' (inf). Child is a boy, age 4 overwritten; closer by months to Aloysius Rochus (b. 16 Aug 1754, 3 y 1 m) than to Aloysius Joannes Petrus (b. 26 Jun 1752, 5 y 2 m), but neither fits and which is open (inf).",
+   "known": "\n\n17 Nov 2026 (doc, zoomed): the burial entry of 14 September 1757 (waypoint 9R26-YWG image index 419) reads 'Aloisio ... sepolto', d'anni 4, in the masculine, so the child is a BOY: one of the two Aloysii of Valentinus and Helena (Aloysius Joannes Petrus, b. 26 Jun 1752; Aloysius Rochus, b. 16 Aug 1754). Neither age fits 'four' exactly; the figure is overwritten. Which of them is open (inf). The page name 'Aloysia' is the index's reading.\n\n17 Nov 2026 (doc, re-read at 9R26-YWG image 419, level 13, verification): the tomb words are 'de' Giugali Defr...'; 'Giugali' is the scribe's 'jugali', spouses (as in 'Ursula jugal. Defranceschi', 1804), so 'the tomb of the spouses Defran[ceschi]' (inf). Child is a boy, age 4 overwritten; closer by months to Aloysius Rochus (b. 16 Aug 1754, 3 y 1 m) than to Aloysius Joannes Petrus (b. 26 Jun 1752, 5 y 2 m), but neither fits and which is open (inf).\n\n30 Nov 2026: this row gave 1757 as the birth year. It was the index's, and it cannot stand beside the burial entry, which gives the child's age as 4 (the figure is overwritten). Withdrawn. The page now carries an estimate, about 1753, between the two Aloysii of the house, baptised in 1752 and 1754; which of them this is stays open (`inf`).",
    "more": [],
    "records": [
     {
      "kind": "Parish burial",
-     "text": "Buried 14 Sep 1757 @ Fiume, Modrus-Fiume, Ungheria · Rijeka · Valentino Defranceschi ; Ellena Defranceschi",
+     "text": "Buried 14 Sep 1757 @ Fiume, Modrus-Fiume, Ungheria · Rijeka · aged 4 · Valentino Defranceschi ; Ellena Defranceschi",
      "href": "/burials/",
      "url": null
     }
@@ -21398,16 +21407,25 @@
      "Josepham Catharinam Defranceschi",
      "Jacobus Vincentius Defranceschi"
     ],
-    "asChild": "1757",
+    "asChild": "",
     "upN": 1,
     "downN": 0
    },
    "ptree": {
     "self": {
      "n": "Aloisio Defranceschi",
-     "dt": "1757 – 1757",
+     "dt": "d. 1757",
      "via": "index"
     },
+    "est": [
+     1753,
+     [
+      1752,
+      1754
+     ],
+     "estimated from the age (4, overwritten) in the burial entry of 14 September 1757 and the two Aloysii of the house — **not a recorded year**"
+    ],
+    "died": 1757,
     "parents": [
      {
       "n": "Valentino Defranceschi",
@@ -23795,7 +23813,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "d": "1757"
+      "d": ""
      },
      {
       "n": "Maria Defranceschi",
@@ -43807,7 +43825,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -45842,7 +45860,7 @@
     }
    ],
    "tree": {
-    "ambiguous": true,
+    "ambiguous": false,
     "spouse": "Elena",
     "children": [
      {
@@ -45861,7 +45879,7 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 2
+    "downN": 1
    },
    "ptree": {
     "self": {
@@ -45869,56 +45887,8 @@
      "dt": "b. 1815",
      "via": "index"
     },
-    "spouse": {
-     "n": "Elena",
-     "dt": "",
-     "via": "index",
-     "ambiguous": 2,
-     "own": 6
-    },
-    "children": [
-     {
-      "n": "Johan-Antonius",
-      "dt": "b. 5 Nov 1858",
-      "via": "index"
-     },
-     {
-      "n": "Maria",
-      "dt": "b. 1 Dec 1859",
-      "via": "index",
-      "slug": "maria-di-franceschi-nata-defrancaschi-wife-of-giuseppe-ilovar-of-trieste-died-at-pola-1860",
-      "pid": "maria-di-franceschi-wife-of-giuseppe-ilovar-1863",
-      "own": 6
-     },
-     {
-      "n": "Rosa",
-      "dt": "b. 30 Sep 1861",
-      "via": "index"
-     },
-     {
-      "n": "Euphemia",
-      "dt": "b. 30 Nov 1863",
-      "via": "index",
-      "ambiguous": 3,
-      "own": 1
-     },
-     {
-      "n": "Anna",
-      "dt": "b. 1 Apr 1865",
-      "via": "index",
-      "slug": "anna-di-joannes-baptista-defranceschi-fl-1746",
-      "pid": "anna-di-joannes-baptista-defranceschi-fl-1746-c1722"
-     },
-     {
-      "n": "Victorius-Joseph",
-      "dt": "b. 10 Mar 1867",
-      "via": "index"
-     }
-    ],
-    "span": "1858–1867",
-    "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 1,
+    "downN": 0,
     "dropped": [
      [
       "dropped",
@@ -45946,10 +45916,10 @@
     "tally": [
      [
       "index",
-      8
+      1
      ]
     ],
-    "nrel": 8,
+    "nrel": 1,
     "nread": 0,
     "dupNames": []
    },
@@ -47359,7 +47329,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -58428,6 +58398,16 @@
      "text": "to feature one man. Two consecutive days of the same book undid it. The underlying fact is unchanged — Don Stefano was never the parson of Vodnjan — but the phrase was doing work it does not do. /person/don-stefano-de-franceschi-1819/ Don Stefano De Franceschi 13 Sept 2026 Publishing this archive's own method back to it as a discovery serious /istria-sweep/noplace That forty-five per cent of the indexed records carry no town, that the film number in each"
     },
     {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "is estimated at about 1753; which of the two Aloysii of the house he was stays open. The index's year was kept after the page itself had been read and the age recorded. 30 Nov 2026 minor The Vodnjan priest Don Stefano De Franceschi was shown as born in 1819 Don Stefano De Franceschi That he was born in 1819. 1819 is the first year he appears, witnessing a marriage. The death entry of 10 May 1849, taken to"
+    },
+    {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "he was stays open. The index's year was kept after the page itself had been read and the age recorded. 30 Nov 2026 minor The Vodnjan priest Don Stefano De Franceschi was shown as born in 1819 Don Stefano De Franceschi That he was born in 1819. 1819 is the first year he appears, witnessing a marriage. The death entry of 10 May 1849, taken to be his, gives the age 60, so he was born about 1789. A"
+    },
+    {
      "page": "/fiume-1626/",
      "title": "Fiume 1626",
      "text": "of baptisms, seventy of marriages, seventy-eight of deaths, and until today this project did not know they existed. «LIBER BAPTIZATORUM IN ECCLESIA S. BLASII DIGNANI» 149· 4 Decembre 1816· № domus 376 D. Stefano De Franceschi (de Parocho licentia) Domenica Maria De Franceschi, nata li 1.mo Decembre Catholica· Femina· Legitima Pater: Pietro De Franceschi di Giuseppe, agricoltore Mater: Maria Malusà q.m Matteo di Antonio Patrini: Pietro Ved… di Raffael × Maria"
@@ -58456,16 +58436,6 @@
      "page": "/fiume-1626/",
      "title": "Fiume 1626",
      "text": "d'Anni 20 Testes — Don Stefano De Franceschi — Sacerdote Martino Fioranti fu Giò. — Artista Joannes Tromba Sac. Theol. Doct. Parochus Capitulique Praepositus In the baptism of 4 December 1816 he appears as «D. Stefano De Franceschi (de Parocho licentia)» — he baptised the child by the parish priest's leave, which told us he was a priest but not which one, or whose. Here he is again, thirty months later, signing as a witness in his own right and styled simply Sacerdote."
-    },
-    {
-     "page": "/fiume-1626/",
-     "title": "Fiume 1626",
-     "text": "up at a neighbour's wedding. He is also, so far, the only literate De Franceschi in Vodnjan — the only one whose name is written without a cross in front of it. (doc) And then, on 17 August 1820, the clerk writes him out in full: «D.n Stefano De Franceschi di Giuseppe — Sacerdote» Di Giuseppe. The same patronymic, in the same hand, in the same book, as «+ Pietro De Franceschi di Giuseppe, agricoltore» and «+ Cristoforo De Franceschi di Giuseppe, tessitore». They are brothers. A priest,"
-    },
-    {
-     "page": "/fiume-1626/",
-     "title": "Fiume 1626",
-     "text": "the fourth's siblings, all of it out of a book no index touches. (doc) 26 January 1833 — and this archive was wrong about him 1· 26 Gennajo 1833· № domus 177 Subscriptio sacerdotis copulantis: «D.n Stefano De Franceschi, De Parochi lic., li congiunse e benedisse nella Chiesa Parrocchiale» He married them himself. Joined them and blessed them in the parish church. This archive has said, on this page and in its commit messages, that Don Stefano"
     },
     {
      "page": "/open-questions/",
@@ -58799,7 +58769,7 @@
     {
      "page": "/",
      "title": "The Defranceschi Archive",
-     "text": "died (doc, entry numbers run per year): Cristoforo De Franceschi fu Giommaria «detto Frato», 71, house 246, 29 March 1844 (99); Pietro Defranceschi, agricoltore possidente, 74, house 386, 27 January 1849 (44, no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (about 1789, inf; the roster's year is only the year he first appears); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6"
+     "text": "died (doc, entry numbers run per year): Cristoforo De Franceschi fu Giommaria «detto Frato», 71, house 246, 29 March 1844 (99); Pietro Defranceschi, agricoltore possidente, 74, house 386, 27 January 1849 (44, no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (born about 1789, inf); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6 August 1851 (111); Lucia nata Defranceschi,"
     },
     {
      "page": "/",
@@ -63606,7 +63576,7 @@
     {
      "page": "/",
      "title": "The Defranceschi Archive",
-     "text": "no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (about 1789, inf; the roster's year is only the year he first appears); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6 August 1851 (111); Lucia nata Defranceschi, daughter of Giovanni Maria and Lucia Bonapin, 26, wife of Matteo Malusa, house 360, 12 October 1852 (90); the child Agostino, son of Domenico De-/Franceschi q.m"
+     "text": "possidente, 74, house 386, 27 January 1849 (44, no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (born about 1789, inf); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6 August 1851 (111); Lucia nata Defranceschi, daughter of Giovanni Maria and Lucia Bonapin, 26, wife of Matteo Malusa, house 360, 12 October 1852 (90); the child Agostino, son of Domenico De-/Franceschi q.m"
     },
     {
      "page": "/register/",
@@ -77412,7 +77382,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -83467,6 +83437,11 @@
      "text": "were three strangers to every join on this site, and the page reconciling them said it was already fixed. 327 of the 1,122 person pages are in a group of this kind — 98 groups. Ivan Defranceski, Ivan de Franceschi, Joannem Defranceschi, Joannes Defranceschi, Giovanni Defranceschi, Giovanni de Franceschi and Zuane De Franceschi are seven pages. The fix is a cross-reference, not a merge. Identity here is by name on purpose, and collapsing Ivan into Giovanni by machine is the join this archive"
     },
     {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "(/households/) and the household chart on the bloodline page That Zuanne De Franceschi and a wife named only by a forename had six children baptised in 1858–1867, shown at Omiš. They are the six children of Joannes Defranceschi and Joanna Cleva. All six index entries name those parents, and the household of that couple already held the same six birth dates. The second household is removed; the three second person pages point to the first. A household builder compared a"
+    },
+    {
      "page": "/lines/",
      "title": "The Lines",
      "text": "of the house marrying out — Pasqua to Domenico Martincich, Anta to Gio Batta Stefanutto, Ellena to Mattio Santalezza in 1751, Sinforosa to Andrea Vernier in 1801, Veneranda to Antonio Subiotto in 1837, and Maria, Rosa, Euphrosia and Anna, all daughters of Joannes Defranceschi and Joanna Cleva, between 1859 and 1865. Three more are marriages of the men, and they reach back before the book: Zuanne son of Giacomo, Antonio son of Leonardo, and Vittorio son of Antonio, whose bride is Eufemia Bergamo. Bergamo and"
@@ -83550,11 +83525,6 @@
      "page": "/register/",
      "title": "Register",
      "text": "1856 Theresia Dominica De Franceschi Paschalis Zanghirella lead 6B47-7HT4 Andreas Pliscovich Surname not indexed y b. 1857 Euphrosia Defranceschi Joannes Defranceschi Joanna Cleva Andreas Pliscovich lead X7N5-XGWF Antonio Gazzoni Surname not indexed y b. 1857 Anna Defranceschi Giovanni Defranceschi Gaetano Gazzoni"
-    },
-    {
-     "page": "/register/",
-     "title": "Register",
-     "text": "y b. 28 Jul 1858 Stephanus De Franceschi Maria Forlanichio lead 6B47-W2M5 Joannes Vernier Surname not indexed y b. 1858 Joannes Defranceschi Rosa Defranceschi Joanna Cleva Joannes-Bapta Vernier lead X9DP-3C25 Johan-Antonius Surname not indexed M y b. 5 Nov 1858 Johannes Defranceschi Johanna"
     },
     {
      "page": "/snapshots/",
@@ -110015,7 +109985,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -114498,7 +114468,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -118964,7 +118934,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -119986,7 +119956,7 @@
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -121488,14 +121458,14 @@
       "dt": "",
       "via": "index",
       "ambiguous": 3,
-      "own": 6
+      "own": 3
      },
      {
       "n": "Elena",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -122600,7 +122570,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -123459,7 +123429,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -124318,7 +124288,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -125178,7 +125148,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -127936,7 +127906,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -128454,7 +128424,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -132061,7 +132031,7 @@
     ],
     [
      "Years",
-     "1825 · from estimated from a household beginning in 1821 — **not a recorded year**"
+     "died 1825 · born about 1779 (somewhere 1783–1803), estimated from a household beginning in 1821 — **not a recorded year**"
     ],
     [
      "Parish",
@@ -132144,6 +132114,7 @@
      ],
      "estimated from a household beginning in 1821 — **not a recorded year**"
     ],
+    "died": 1825,
     "spouse": {
      "n": "Stela Tamborin",
      "dt": "",
@@ -132936,7 +132907,7 @@
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -133667,7 +133638,7 @@
   "zuanne-de-franceschi": {
    "name": "Zuanne De Franceschi",
    "slug": "zuanne-de-franceschi",
-   "n": 14,
+   "n": 15,
    "pages": [
     {
      "h": "/carnia/",
@@ -133680,6 +133651,10 @@
     {
      "h": "/omis-line/",
      "t": "The Omiš Line"
+    },
+    {
+     "h": "/",
+     "t": "The Defranceschi Archive"
     },
     {
      "h": "/bloodline/",
@@ -133737,6 +133712,11 @@
      "page": "/omis-line/",
      "title": "The Omiš Line",
      "text": "They are set out in the order the index produced them. This is the parish evidence that sits underneath the family's own seventeen-generation chart, gathered independently of it; where the two touch is marked. 1639–1646 Zuanne De Franceschi Elena Omiš n buried 1639 Margarita Franceschi 1644 Nicolaa De Franceschi 1858 Johan-Antonius 1859"
+    },
+    {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "Nov 2026 moderate Six children of one couple were listed twice, once under the wrong parents The households and the household chart on the bloodline page That Zuanne De Franceschi and a wife named only by a forename had six children baptised in 1858–1867, shown at Omiš. They are the six children of Joannes Defranceschi and Joanna Cleva. All six index entries name those parents, and the household of that couple already"
     },
     {
      "page": "/open-questions/",
@@ -133852,7 +133832,7 @@
     }
    ],
    "tree": {
-    "ambiguous": true,
+    "ambiguous": false,
     "spouse": "Elena",
     "children": [
      {
@@ -133871,7 +133851,7 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 2
+    "downN": 1
    },
    "ptree": {
     "self": {
@@ -133892,7 +133872,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 2,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -133922,14 +133902,7 @@
     "dropped": [],
     "unchecked": [],
     "refused": [],
-    "estRej": [
-     [
-      "estimate",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1858"
-     ]
-    ],
+    "estRej": [],
     "parents": [
      {
       "n": "Maria Defranceschi",
@@ -135250,7 +135223,7 @@
   "don-stefano-de-franceschi": {
    "name": "Don Stefano De Franceschi",
    "slug": "don-stefano-de-franceschi",
-   "n": 14,
+   "n": 16,
    "pages": [
     {
      "h": "/",
@@ -135326,6 +135299,16 @@
      "text": "to feature one man. Two consecutive days of the same book undid it. The underlying fact is unchanged — Don Stefano was never the parson of Vodnjan — but the phrase was doing work it does not do. /person/don-stefano-de-franceschi-1819/ Don Stefano De Franceschi 13 Sept 2026 Publishing this archive's own method back to it as a discovery serious /istria-sweep/noplace That forty-five per cent of the indexed records carry no town, that the film number in each"
     },
     {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "birth is estimated at about 1753; which of the two Aloysii of the house he was stays open. The index's year was kept after the page itself had been read and the age recorded. 30 Nov 2026 minor The Vodnjan priest Don Stefano De Franceschi was shown as born in 1819 Don Stefano De Franceschi That he was born in 1819. 1819 is the first year he appears, witnessing a marriage. The death entry of 10 May 1849, taken to"
+    },
+    {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "house he was stays open. The index's year was kept after the page itself had been read and the age recorded. 30 Nov 2026 minor The Vodnjan priest Don Stefano De Franceschi was shown as born in 1819 Don Stefano De Franceschi That he was born in 1819. 1819 is the first year he appears, witnessing a marriage. The death entry of 10 May 1849, taken to be his, gives the age 60, so he was born about 1789. A"
+    },
+    {
      "page": "/fiume-1626/",
      "title": "Fiume 1626",
      "text": "A mother with three generations of her own: Maria Malusà, daughter of the late Matteo, son of Antonio. And a status: civile. And look who is holding the child. The baptising column reads «D. Stefano De Franceschi, de Parocho licentia» — Don Stefano De Franceschi, by licence of the parish priest. A priest of this surname was serving at Vodnjan in 1816, and he is not baptising only his own kin: on the facing page, on 1 January 1817, he baptises a Mescheni child whose mother is Michiela De Franceschi di"
@@ -135369,7 +135352,7 @@
     ],
     [
      "Years",
-     "1819–1849 · from a household entry — Giuseppe De Franceschi q.m Pietro × Lucia Tromba"
+     "died 1849 · born about 1789 (somewhere 1788–1789), estimated from the age (60) in the death entry of 10 May 1849, taken to be his (inf) — **not a recorded year**"
     ],
     [
      "Line",
@@ -135384,7 +135367,7 @@
      "Read off the register"
     ]
    ],
-   "known": "**At Fasana: «Don Stefano Defranceschi da Dignano»** baptises children by the parish priest's licence on 24 November 1825, 27 September 1832 and 8 April 1837 (Fažana baptisms, FamilySearch 9R2H-BZF; level 13; read 16 November 2026), `doc`. That he is this priest is `inf` (same forename and surname, the same town). [Told on the Fažana page](/places/fazana/). «D.n Stefano De Franceschi di Giuseppe, Sacerdote» — priest of the chapter of Vodnjan under the parroco Giovanni Tromba. Witnessed nineteen marriages 1819–1832, and on 26 January 1833 **married a couple himself, «De Parochi lic.»** — by the parish priest's licence — and again on 12 February 1833 in the church of the B. V. del Carmine. The licence formula is the register's standard wording for any deputising priest, not a personal privilege. Brother of Pietro the ploughman and Cristoforo the weaver, who signed the same book with a cross\n\n**His death, read 25 November 2026 (`doc`):** Vodnjan death book 1834–1849, image 119 right (p. 223), #168: «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», **60**, house 324, died **10 May 1849** of dropsy (idrotorace), buried 12 May (9R2H-GPF, level 13). No parents are named in the entry; that he is the priest «di Giuseppe» of the marriage books is `inf` (the same office, house and name). The age puts his birth about 1789. In the same house 324, Cattarina nata Sansa, wife of Stefano Defranceschi q. Pietro, died on 14 November 1850. Told on [the Vodnjan page](/places/vodnjan/).",
+   "known": "**At Fasana: «Don Stefano Defranceschi da Dignano»** baptises children by the parish priest's licence on 24 November 1825, 27 September 1832 and 8 April 1837 (Fažana baptisms, FamilySearch 9R2H-BZF; level 13; read 16 November 2026), `doc`. That he is this priest is `inf` (same forename and surname, the same town). [Told on the Fažana page](/places/fazana/). «D.n Stefano De Franceschi di Giuseppe, Sacerdote» — priest of the chapter of Vodnjan under the parroco Giovanni Tromba. Witnessed nineteen marriages 1819–1832, and on 26 January 1833 **married a couple himself, «De Parochi lic.»** — by the parish priest's licence — and again on 12 February 1833 in the church of the B. V. del Carmine. The licence formula is the register's standard wording for any deputising priest, not a personal privilege. Brother of Pietro the ploughman and Cristoforo the weaver, who signed the same book with a cross\n\n**His death, read 25 November 2026 (`doc`):** Vodnjan death book 1834–1849, image 119 right (p. 223), #168: «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», **60**, house 324, died **10 May 1849** of dropsy (idrotorace), buried 12 May (9R2H-GPF, level 13). No parents are named in the entry; that he is the priest «di Giuseppe» of the marriage books is `inf` (the same office, house and name). The age puts his birth about 1789. In the same house 324, Cattarina nata Sansa, wife of Stefano Defranceschi q. Pietro, died on 14 November 1850. Told on [the Vodnjan page](/places/vodnjan/).\n\n30 Nov 2026: this row gave 1819 as his birth year. It was no birth year: 1819 is the first year of the nineteen marriages he witnessed, taken from a household line that records his office. Withdrawn. The page now carries an estimate, about 1789, from the age of 60 in the death entry of 10 May 1849, which is taken to be his (`inf`).",
    "more": [],
    "records": [],
    "tree": {
@@ -135403,74 +135386,7 @@
     "upN": 1,
     "downN": 0
    },
-   "ptree": {
-    "self": {
-     "n": "Don Stefano De Franceschi",
-     "dt": "1819 – 1849",
-     "via": "read"
-    },
-    "parents": [
-     {
-      "n": "Giuseppe De Franceschi q.m Pietro",
-      "dt": "1758 – 1830",
-      "via": "read",
-      "slug": "giuseppe-de-franceschi",
-      "pid": "giuseppe-de-franceschi-1758",
-      "own": 5
-     },
-     {
-      "n": "Lucia Tromba",
-      "dt": "",
-      "via": "read",
-      "slug": "lucia-tromba-de-franceschi",
-      "pid": "lucia-tromba-de-franceschi-vodnjan",
-      "own": 4
-     }
-    ],
-    "parentsPlace": "Vodnjan",
-    "parentsHref": "/households/",
-    "siblings": [
-     {
-      "n": "Pietro De Franceschi",
-      "dt": "b. agricoltore · signed with a cross, 1818",
-      "via": "read",
-      "ambiguous": 34,
-      "small": true,
-      "own": 5
-     },
-     {
-      "n": "Cristoforo De Franceschi",
-      "dt": "b. tessitore · signed with a cross, 1818 and 1828",
-      "via": "read",
-      "ambiguous": 4,
-      "small": true,
-      "own": 1
-     },
-     {
-      "n": "Maria Francesca De Franceschi",
-      "dt": "b. b. about 1805 · married 27 July 1833, house 324",
-      "via": "read",
-      "slug": "maria-francesca-de-franceschi",
-      "pid": "maria-francesca-de-franceschi-1805",
-      "small": true
-     }
-    ],
-    "upN": 1,
-    "downN": 0,
-    "dropped": [],
-    "unchecked": [],
-    "refused": [],
-    "estRej": [],
-    "tally": [
-     [
-      "read",
-      5
-     ]
-    ],
-    "nrel": 5,
-    "nread": 5,
-    "dupNames": []
-   },
+   "ptree": null,
    "rec": null,
    "chain": null,
    "recyear": null,
@@ -145669,6 +145585,10 @@
      "t": "The Defranceschi Archive"
     },
     {
+     "h": "/bloodline/",
+     "t": "Blood relatives"
+    },
+    {
      "h": "/archive/",
      "t": "The Archive"
     },
@@ -147567,7 +147487,7 @@
     ],
     [
      "Years",
-     "1899 · from estimated from a household beginning in 1870 — **not a recorded year**"
+     "died 1899 · born about 1836 (somewhere 1836–1837), estimated from a household beginning in 1870 — **not a recorded year**"
     ],
     [
      "Line",
@@ -147660,6 +147580,7 @@
      ],
      "estimated from a household beginning in 1870 — **not a recorded year**"
     ],
+    "died": 1899,
     "spouse": {
      "n": "Lucia Defranceschi",
      "dt": "",
@@ -167818,18 +167739,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -167843,7 +167761,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -167899,12 +167817,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -168192,18 +168104,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -168217,7 +168126,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -168273,12 +168182,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -168445,18 +168348,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -168470,7 +168370,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -168526,12 +168426,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -168698,18 +168592,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -168723,7 +168614,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -168779,12 +168670,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -171166,7 +171051,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "d": "1757"
+      "d": ""
      },
      {
       "n": "Maria Defranceschi",
@@ -171240,7 +171125,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757"
@@ -171713,7 +171598,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "d": "1757"
+      "d": ""
      },
      {
       "n": "Maria Defranceschi",
@@ -171787,7 +171672,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757"
@@ -173489,7 +173374,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -174467,7 +174352,7 @@
     {
      "page": "/",
      "title": "The Defranceschi Archive",
-     "text": "no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (about 1789, inf; the roster's year is only the year he first appears); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6 August 1851 (111); Lucia nata Defranceschi, daughter of Giovanni Maria and Lucia Bonapin, 26, wife of Matteo Malusa, house 360, 12 October 1852 (90); the child Agostino, son of Domenico De-/Franceschi q.m"
+     "text": "possidente, 74, house 386, 27 January 1849 (44, no parents named); «il Reverendo Don Stefano Defranceschi, Cooperatore parochiale», 60, house 324, dropsy, died 10 May 1849, buried 12 May (168) — the priest of the chapter (born about 1789, inf); Domenico Defranceschi q. Pietro «detto Roman», 58, house 48, 6 August 1851 (111); Lucia nata Defranceschi, daughter of Giovanni Maria and Lucia Bonapin, 26, wife of Matteo Malusa, house 360, 12 October 1852 (90); the child Agostino, son of Domenico De-/Franceschi q.m"
     },
     {
      "page": "/register/",
@@ -177016,7 +176901,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -186352,12 +186237,12 @@
    "more": [],
    "records": [],
    "tree": {
-    "ambiguous": true,
+    "ambiguous": false,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Johannes Defranceschi",
+     "Johanna Cleva"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "—",
     "siblings": [
      "Johan-Antonius",
      "Maria",
@@ -186375,7 +186260,7 @@
     ],
     "span": "1784–1784",
     "childrenPlace": "Svetvinčenat",
-    "upN": 2,
+    "upN": 1,
     "downN": 1
    },
    "ptree": {
@@ -186405,12 +186290,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1863"
-     ],
      [
       "dropped",
       "Johannes Defranceschi",
@@ -187860,18 +187739,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -187885,7 +187761,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -187941,12 +187817,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -188358,19 +188228,18 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Mathæus Defranceschi",
+     "Maria Primus"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Maria",
-     "Rosa",
-     "Euphemia",
-     "Victorius-Joseph"
+     "Fusca",
+     "Tusca",
+     "Joannes",
+     "Magdalena"
     ],
-    "asChild": "1 Apr 1865",
-    "upN": 3,
+    "asChild": "10 May 1873",
+    "upN": 2,
     "downN": 0
    },
    "ptree": null,
@@ -188758,12 +188627,12 @@
    "more": [],
    "records": [],
    "tree": {
-    "ambiguous": true,
+    "ambiguous": false,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Johannes Defranceschi",
+     "Johanna Cleva"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "—",
     "siblings": [
      "Johan-Antonius",
      "Maria",
@@ -188781,7 +188650,7 @@
     ],
     "span": "1784–1784",
     "childrenPlace": "Svetvinčenat",
-    "upN": 2,
+    "upN": 1,
     "downN": 1
    },
    "ptree": {
@@ -188811,12 +188680,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1863"
-     ],
      [
       "dropped",
       "Johannes Defranceschi",
@@ -189100,18 +188963,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -189125,7 +188985,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -189162,12 +189022,6 @@
     "upN": 0,
     "downN": 2,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -202190,6 +202044,7 @@
      ],
      ""
     ],
+    "died": 1858,
     "spouse": {
      "n": "Magdalena Buić",
      "dt": "1816 – 1898",
@@ -209809,7 +209664,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 2,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -212749,7 +212604,7 @@
      "Household"
     ]
    ],
-   "known": "Named in household h001 on [the households list](/households/), at Omiš, as the **wife** of **Zuanne De Franceschi**, a De Franceschi, and the mother of Margarita Franceschi and Nicolaa De Franceschi (1639, 1644). The children of 1858–1867 once listed with her belong to a different couple of the same forenames: household h137. Evidence class: **index only — no register has been read**. No birth, death or occupation is printed for this person, so none is claimed. **Not of the name's surname** — kept because the person married into it; the household list gives the couple and nothing about their origin. **Recorded by forename only** — no surname is printed, so this is a name and a role and cannot be told apart from another woman of the same forename by anything on the page.",
+   "known": "Named in household h001 on [the households list](/households/), at Omiš, as the **wife** of **Zuanne De Franceschi**, a De Franceschi, and the mother of Margarita Franceschi and Nicolaa De Franceschi (1639, 1644). The children of 1858–1867 once listed with her are not hers: they are the six children of Johannes Defranceschi and Johanna Cleva. Evidence class: **index only — no register has been read**. No birth, death or occupation is printed for this person, so none is claimed. **Not of the name's surname** — kept because the person married into it; the household list gives the couple and nothing about their origin. **Recorded by forename only** — no surname is printed, so this is a name and a role and cannot be told apart from another woman of the same forename by anything on the page.",
    "more": [
     "Named in household h051 on [the households list](/households/), at Omiš, as the **wife** of **Gerolimo Franceschi**, a De Franceschi, and the mother of Laura Franceschi; Zorzi Franceschi. Evidence class: **index only — no register has been read**. No birth, death or occupation is printed for this person, so none is claimed. **Not of the name's surname** — kept because the person married into it; the household list gives the couple and nothing about their origin. **Recorded by forename only** — no surname is printed, so this is a name and a role and cannot be told apart from another woman of the same forename by anything on the page."
    ],
@@ -212774,7 +212629,7 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 3
+    "downN": 2
    },
    "ptree": {
     "self": {
@@ -212787,7 +212642,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 3,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -212813,15 +212668,9 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 3,
+    "downN": 2,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Zuanne De Franceschi",
@@ -215930,18 +215779,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -215955,7 +215801,7 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
@@ -216011,12 +215857,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -224549,12 +224389,12 @@
    "more": [],
    "records": [],
    "tree": {
-    "ambiguous": true,
+    "ambiguous": false,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Johannes Defranceschi",
+     "Johanna Cleva"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "—",
     "siblings": [
      "Johan-Antonius",
      "Maria",
@@ -224572,7 +224412,7 @@
     ],
     "span": "1784–1784",
     "childrenPlace": "Svetvinčenat",
-    "upN": 2,
+    "upN": 1,
     "downN": 1
    },
    "ptree": {
@@ -224583,26 +224423,27 @@
     },
     "parents": [
      {
-      "n": "Zuanne De Franceschi",
-      "dt": "",
+      "n": "Johannes Defranceschi",
+      "dt": "b. 1832",
       "via": "index",
-      "ambiguous": 3,
+      "slug": "johannes-defranceschi",
+      "pid": "johannes-defranceschi-1832",
       "own": 6
      },
      {
-      "n": "Elena",
+      "n": "Johanna Cleva",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
       "own": 6
      }
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "—",
     "parentsHref": "/households/",
     "siblings": [
      {
       "n": "Johan-Antonius",
-      "dt": "b. 5 Nov 1858",
+      "dt": "5 Nov 1858 – 27 Nov 1858",
       "via": "index",
       "small": true
      },
@@ -224654,16 +224495,10 @@
     ],
     "span": "1784–1784",
     "childrenPlace": "Svetvinčenat",
-    "upN": 2,
+    "upN": 1,
     "downN": 1,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Johannes Defranceschi",
@@ -226766,7 +226601,7 @@
      "Household"
     ]
    ],
-   "known": "Child of **Zuanne De Franceschi** and **Elena** (household h137, split on 17 Nov 2026 from the Zuanne and Elena of 1639–1644 (the same two forenames 215 years apart are not the same couple) on [the households list](/households/)). Dated **5 Nov 1858**, at Croazia, Austria. Evidence class: **index only — no register has been read**. The household list gives the given name only; the surname is the father's and is supplied here. Nothing else is claimed.",
+   "known": "**A second index entry for one child.** This row stood in a household at Omiš under the parents Zuanne De Franceschi and Elena. Those parents were wrong: the index export gives them as **Joannes Defranceschi** and **Joanna Cleva**, whose six children of 1858–1867 are on [the households list](/households/). The same child, born 5 Nov 1858, is [Johan-Antonius Defranceschi](/person/johan-antonius-defranceschi-1858/). Corrected 30 Nov 2026.",
    "more": [],
    "records": [],
    "tree": null,
@@ -226816,7 +226651,7 @@
      "Family tree · Household"
     ]
    ],
-   "known": "Child of **Zuanne De Franceschi** and **Elena** (household h137, split on 17 Nov 2026 from the Zuanne and Elena of 1639–1644 (the same two forenames 215 years apart are not the same couple) on [the households list](/households/)). Dated **30 Sep 1861**, at Croazia, Austria. Evidence class: **index only — no register has been read**. The household list gives the given name only; the surname is the father's and is supplied here. Nothing else is claimed.",
+   "known": "**A second index entry for one child.** This row stood in a household at Omiš under the parents Zuanne De Franceschi and Elena. Those parents were wrong: the index export gives them as **Joannes Defranceschi** and **Joanna Cleva**, whose six children of 1858–1867 are on [the households list](/households/). The same child, born 30 Sep 1861, is [Rosa Defranceschi](/person/rosa-defranceschi-1861/). Corrected 30 Nov 2026.",
    "more": [
     "**From David's MyHeritage tree** (filed under the investigation branch «Brazil»; the tree itself calls that node not real). The tree cites FamilySearch: [1:1:66YF-3DJX](https://www.familysearch.org/ark:/61903/1:1:66YF-3DJX). **Read on FamilySearch, 16 November 2026 (an index record, not the page image):** «Christening • Brasil, São Paulo, Registros da Igreja Católica, 1640-2013»: indexed as «UNKNOWN»; born 27 de fevereiro de 1909; baptizou 27 February 1909 at São Paulo, Brasil; on the record with de Franceschi (father), de Francischi (mother). The index is a transcription: it is the record's own word for these facts (doc), and any link to a parent, spouse or line stays the tree's word (lore) until the image is read."
    ],
@@ -227028,7 +226863,7 @@
      "Family tree · Household"
     ]
    ],
-   "known": "Child of **Zuanne De Franceschi** and **Elena** (household h137, split on 17 Nov 2026 from the Zuanne and Elena of 1639–1644 (the same two forenames 215 years apart are not the same couple) on [the households list](/households/)). Dated **1 Apr 1865**, at Croazia, Austria. Evidence class: **index only — no register has been read**. The household list gives the given name only; the surname is the father's and is supplied here. Nothing else is claimed.",
+   "known": "**A second index entry for one child.** This row stood in a household at Omiš under the parents Zuanne De Franceschi and Elena. Those parents were wrong: the index export gives them as **Joannes Defranceschi** and **Joanna Cleva**, whose six children of 1858–1867 are on [the households list](/households/). The same child, born 1 Apr 1865, is [Anna Defranceschi](/person/anna-defranceschi-1865/). Corrected 30 Nov 2026.",
    "more": [
     "**From David's MyHeritage tree** (filed under the investigation branch «Switzerland»; the tree itself calls that node not real). **Tree only (`lore`):** the name, years and place are the tree's word; no register or index record has been read here, and **no kinship to this archive's lines is claimed**. Added on 18 November 2026 so that the country can be searched; what a search finds will be told here.",
     "**From David's MyHeritage tree** (filed under the investigation branch «Italy»; the tree itself calls that node not real). **Tree only (`lore`):** the name, years and place are the tree's word; no register or index record has been read here, and **no kinship to this archive's lines is claimed**. Added on 18 November 2026 so that the country can be searched; what a search finds will be told here.",
@@ -248082,7 +247917,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -253183,6 +253018,11 @@
      "text": "were three strangers to every join on this site, and the page reconciling them said it was already fixed. 327 of the 1,122 person pages are in a group of this kind — 98 groups. Ivan Defranceski, Ivan de Franceschi, Joannem Defranceschi, Joannes Defranceschi, Giovanni Defranceschi, Giovanni de Franceschi and Zuane De Franceschi are seven pages. The fix is a cross-reference, not a merge. Identity here is by name on purpose, and collapsing Ivan into Giovanni by machine is the join this archive"
     },
     {
+     "page": "/",
+     "title": "The Defranceschi Archive",
+     "text": "(/households/) and the household chart on the bloodline page That Zuanne De Franceschi and a wife named only by a forename had six children baptised in 1858–1867, shown at Omiš. They are the six children of Joannes Defranceschi and Joanna Cleva. All six index entries name those parents, and the household of that couple already held the same six birth dates. The second household is removed; the three second person pages point to the first. A household builder compared a"
+    },
+    {
      "page": "/lines/",
      "title": "The Lines",
      "text": "of the house marrying out — Pasqua to Domenico Martincich, Anta to Gio Batta Stefanutto, Ellena to Mattio Santalezza in 1751, Sinforosa to Andrea Vernier in 1801, Veneranda to Antonio Subiotto in 1837, and Maria, Rosa, Euphrosia and Anna, all daughters of Joannes Defranceschi and Joanna Cleva, between 1859 and 1865. Three more are marriages of the men, and they reach back before the book: Zuanne son of Giacomo, Antonio son of Leonardo, and Vittorio son of Antonio, whose bride is Eufemia Bergamo. Bergamo and"
@@ -253266,11 +253106,6 @@
      "page": "/register/",
      "title": "Register",
      "text": "1856 Theresia Dominica De Franceschi Paschalis Zanghirella lead 6B47-7HT4 Andreas Pliscovich Surname not indexed y b. 1857 Euphrosia Defranceschi Joannes Defranceschi Joanna Cleva Andreas Pliscovich lead X7N5-XGWF Antonio Gazzoni Surname not indexed y b. 1857 Anna Defranceschi Giovanni Defranceschi Gaetano Gazzoni"
-    },
-    {
-     "page": "/register/",
-     "title": "Register",
-     "text": "y b. 28 Jul 1858 Stephanus De Franceschi Maria Forlanichio lead 6B47-W2M5 Joannes Vernier Surname not indexed y b. 1858 Joannes Defranceschi Rosa Defranceschi Joanna Cleva Joannes-Bapta Vernier lead X9DP-3C25 Johan-Antonius Surname not indexed M y b. 5 Nov 1858 Johannes Defranceschi Johanna"
     },
     {
      "page": "/snapshots/",
@@ -261433,7 +261268,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -263040,10 +262875,6 @@
    "n": 12,
    "pages": [
     {
-     "h": "/",
-     "t": "The Defranceschi Archive"
-    },
-    {
      "h": "/changes/",
      "t": "Changes"
     },
@@ -263052,8 +262883,8 @@
      "t": "The Omiš Line"
     },
     {
-     "h": "/bloodline/",
-     "t": "Blood relatives"
+     "h": "/",
+     "t": "The Defranceschi Archive"
     },
     {
      "h": "/archive/",
@@ -266724,18 +266555,15 @@
    "tree": {
     "ambiguous": true,
     "parents": [
-     "Zuanne De Franceschi",
-     "Elena"
+     "Gregorius Defranceski",
+     "Maria Vojnić"
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "siblings": [
-     "Johan-Antonius",
-     "Rosa",
-     "Euphemia",
-     "Anna",
-     "Victorius-Joseph"
+     "Anastasia",
+     "Anastasia"
     ],
-    "asChild": "1 Dec 1859",
+    "asChild": "1875",
     "spouse": "Gio Batta De Franceschi",
     "children": [
      {
@@ -266749,18 +266577,12 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2
    },
    "ptree": {
     "none": true,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -268536,7 +268358,7 @@
     ],
     [
      "Years",
-     "1894 · from estimated from the WikiTree profile's «about 1810» — **not a recorded year**"
+     "died 1894 · born about 1810 (somewhere 1805–1815), estimated from the WikiTree profile's «about 1810» — **not a recorded year**"
     ],
     [
      "Line",
@@ -272015,7 +271837,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -273596,6 +273418,7 @@
      ],
      ""
     ],
+    "died": 1873,
     "parents": [
      {
       "n": "Valentini Defranceschi",
@@ -277831,7 +277654,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -282390,7 +282213,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "d": "1757"
+      "d": ""
      },
      {
       "n": "Maria Defranceschi",
@@ -292715,7 +292538,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -292839,10 +292662,6 @@
    "n": 12,
    "pages": [
     {
-     "h": "/",
-     "t": "The Defranceschi Archive"
-    },
-    {
      "h": "/changes/",
      "t": "Changes"
     },
@@ -292851,8 +292670,8 @@
      "t": "The Omiš Line"
     },
     {
-     "h": "/bloodline/",
-     "t": "Blood relatives"
+     "h": "/",
+     "t": "The Defranceschi Archive"
     },
     {
      "h": "/archive/",
@@ -361996,7 +361815,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -363107,7 +362926,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -380282,9 +380101,18 @@
    "ptree": {
     "self": {
      "n": "Aloisio Defranceschi",
-     "dt": "1757 – 1757",
+     "dt": "d. 1757",
      "via": "index"
     },
+    "est": [
+     1753,
+     [
+      1752,
+      1754
+     ],
+     "estimated from the age (4, overwritten) in the burial entry of 14 September 1757 and the two Aloysii of the house — **not a recorded year**"
+    ],
+    "died": 1757,
     "parents": [
      {
       "n": "Valentino Defranceschi",
@@ -380555,7 +380383,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -391553,7 +391381,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -391709,7 +391537,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -391865,7 +391693,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -392787,7 +392615,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -393025,7 +392853,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -393263,7 +393091,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -393509,7 +393337,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -395424,7 +395252,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -418594,78 +418422,6 @@
     "dupNames": []
    }
   },
-  "don-stefano-de-franceschi-1819": {
-   "pid": "don-stefano-de-franceschi-1819",
-   "name": "Don Stefano De Franceschi",
-   "ptree": {
-    "self": {
-     "n": "Don Stefano De Franceschi",
-     "dt": "1819 – 1849",
-     "via": "read"
-    },
-    "parents": [
-     {
-      "n": "Giuseppe De Franceschi q.m Pietro",
-      "dt": "1758 – 1830",
-      "via": "read",
-      "slug": "giuseppe-de-franceschi",
-      "pid": "giuseppe-de-franceschi-1758",
-      "own": 5
-     },
-     {
-      "n": "Lucia Tromba",
-      "dt": "",
-      "via": "read",
-      "slug": "lucia-tromba-de-franceschi",
-      "pid": "lucia-tromba-de-franceschi-vodnjan",
-      "own": 4
-     }
-    ],
-    "parentsPlace": "Vodnjan",
-    "parentsHref": "/households/",
-    "siblings": [
-     {
-      "n": "Pietro De Franceschi",
-      "dt": "b. agricoltore · signed with a cross, 1818",
-      "via": "read",
-      "ambiguous": 34,
-      "small": true,
-      "own": 5
-     },
-     {
-      "n": "Cristoforo De Franceschi",
-      "dt": "b. tessitore · signed with a cross, 1818 and 1828",
-      "via": "read",
-      "ambiguous": 4,
-      "small": true,
-      "own": 1
-     },
-     {
-      "n": "Maria Francesca De Franceschi",
-      "dt": "b. b. about 1805 · married 27 July 1833, house 324",
-      "via": "read",
-      "slug": "maria-francesca-de-franceschi",
-      "pid": "maria-francesca-de-franceschi-1805",
-      "small": true
-     }
-    ],
-    "upN": 1,
-    "downN": 0,
-    "dropped": [],
-    "unchecked": [],
-    "refused": [],
-    "estRej": [],
-    "tally": [
-     [
-      "read",
-      5
-     ]
-    ],
-    "nrel": 5,
-    "nread": 5,
-    "dupNames": []
-   }
-  },
   "donald-gerard-defranceschi-1956": {
    "pid": "donald-gerard-defranceschi-1956",
    "name": "Donald Gerard Defranceschi",
@@ -420200,7 +419956,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757"
@@ -420332,7 +420088,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757"
@@ -420584,7 +420340,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 3,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -420610,15 +420366,9 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 3,
+    "downN": 2,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Zuanne De Franceschi",
@@ -420659,7 +420409,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 3,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -420685,15 +420435,9 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 3,
+    "downN": 2,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Zuanne De Franceschi",
@@ -423748,12 +423492,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1863"
-     ],
-     [
-      "dropped",
       "Johannes Defranceschi",
       "Johanna Cleva",
       "1863"
@@ -423803,12 +423541,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1863"
-     ],
      [
       "dropped",
       "Johannes Defranceschi",
@@ -424170,26 +423902,27 @@
     },
     "parents": [
      {
-      "n": "Zuanne De Franceschi",
-      "dt": "",
+      "n": "Johannes Defranceschi",
+      "dt": "b. 1832",
       "via": "index",
-      "ambiguous": 3,
+      "slug": "johannes-defranceschi",
+      "pid": "johannes-defranceschi-1832",
       "own": 6
      },
      {
-      "n": "Elena",
+      "n": "Johanna Cleva",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
       "own": 6
      }
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "—",
     "parentsHref": "/households/",
     "siblings": [
      {
       "n": "Johan-Antonius",
-      "dt": "b. 5 Nov 1858",
+      "dt": "5 Nov 1858 – 27 Nov 1858",
       "via": "index",
       "small": true
      },
@@ -424241,16 +423974,10 @@
     ],
     "span": "1784–1784",
     "childrenPlace": "Svetvinčenat",
-    "upN": 2,
+    "upN": 1,
     "downN": 1,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Johannes Defranceschi",
@@ -428648,7 +428375,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -433121,7 +432848,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 2,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -450350,7 +450077,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -457026,7 +456753,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -461475,7 +461202,7 @@
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -468569,14 +468296,14 @@
       "dt": "",
       "via": "index",
       "ambiguous": 3,
-      "own": 6
+      "own": 3
      },
      {
       "n": "Elena",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -468884,14 +468611,14 @@
       "dt": "",
       "via": "index",
       "ambiguous": 3,
-      "own": 6
+      "own": 3
      },
      {
       "n": "Elena",
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -469329,12 +469056,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
-     [
-      "dropped",
       "Gregorius Defranceski",
       "Maria Vojnić",
       "1875"
@@ -469493,12 +469214,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
-     [
-      "dropped",
       "Paulus Damiani",
       "Lucia Defranceschi",
       "1855"
@@ -469582,12 +469297,6 @@
     "upN": 5,
     "downN": 0,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Angelus Ferrarese",
@@ -469674,12 +469383,6 @@
     "upN": 0,
     "downN": 0,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -471587,7 +471290,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -474224,7 +473927,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -474679,7 +474382,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -475134,7 +474837,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -475338,7 +475041,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -475554,7 +475257,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -480375,7 +480078,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -480678,7 +480381,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -480981,7 +480684,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -481284,7 +480987,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -481587,7 +481290,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -482136,7 +481839,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -482439,7 +482142,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -482742,7 +482445,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -483045,7 +482748,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -483408,7 +483111,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -483722,7 +483425,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -484234,7 +483937,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -484499,6 +484202,7 @@
      ],
      ""
     ],
+    "died": 1873,
     "parents": [
      {
       "n": "Valentini Defranceschi",
@@ -484777,7 +484481,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -485414,12 +485118,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
-     [
-      "dropped",
       "Gregorius Defranceski",
       "Maria Vojnić",
       "1875"
@@ -485511,12 +485209,6 @@
    "ptree": {
     "none": true,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -485659,12 +485351,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -485810,12 +485496,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
-     [
-      "dropped",
       "Gregorius Defranceski",
       "Maria Vojnić",
       "1875"
@@ -485957,12 +485637,6 @@
     "upN": 0,
     "downN": 1,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -486108,12 +485782,6 @@
     "dropped": [
      [
       "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
-     [
-      "dropped",
       "Gregorius Defranceski",
       "Maria Vojnić",
       "1875"
@@ -486236,12 +485904,6 @@
     "upN": 0,
     "downN": 2,
     "dropped": [
-     [
-      "dropped",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1859"
-     ],
      [
       "dropped",
       "Gregorius Defranceski",
@@ -490923,59 +490585,39 @@
    "ptree": {
     "self": {
      "n": "Maria",
-     "dt": "b. 1 Dec 1859",
+     "dt": "b. 1875",
      "via": ""
     },
     "parents": [
      {
-      "n": "Zuanne De Franceschi",
-      "dt": "",
+      "n": "Gregorius Defranceski",
+      "dt": "b. 1862",
       "via": "index",
-      "ambiguous": 3,
-      "own": 6
+      "slug": "gregorius-defranceschi",
+      "pid": "gregorius-defranceschi-1862",
+      "own": 3
      },
      {
-      "n": "Elena",
-      "dt": "",
+      "n": "Maria Vojnić",
+      "dt": "b. 1852",
       "via": "index",
-      "ambiguous": 2,
-      "own": 6
+      "slug": "maria-vojnic-defranceschi",
+      "pid": "maria-vojnic-defranceschi-1852",
+      "own": 3
      }
     ],
-    "parentsPlace": "Omiš",
+    "parentsPlace": "Ližnjan",
     "parentsHref": "/households/",
     "siblings": [
      {
-      "n": "Johan-Antonius",
-      "dt": "b. 5 Nov 1858",
+      "n": "Anastasia",
+      "dt": "1875 – 22 Feb 1875",
       "via": "index",
       "small": true
      },
      {
-      "n": "Rosa",
-      "dt": "b. 30 Sep 1861",
-      "via": "index",
-      "small": true
-     },
-     {
-      "n": "Euphemia",
-      "dt": "b. 30 Nov 1863",
-      "via": "index",
-      "ambiguous": 3,
-      "small": true,
-      "own": 1
-     },
-     {
-      "n": "Anna",
-      "dt": "b. 1 Apr 1865",
-      "via": "index",
-      "slug": "anna-di-joannes-baptista-defranceschi-fl-1746",
-      "pid": "anna-di-joannes-baptista-defranceschi-fl-1746-c1722",
-      "small": true
-     },
-     {
-      "n": "Victorius-Joseph",
-      "dt": "b. 10 Mar 1867",
+      "n": "Anastasia",
+      "dt": "b. 23 Feb 1876",
       "via": "index",
       "small": true
      }
@@ -491005,16 +490647,10 @@
     ],
     "span": "1809–1809",
     "childrenPlace": "Sterna",
-    "upN": 12,
+    "upN": 11,
     "downN": 2,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Gregorius Defranceski",
@@ -491099,10 +490735,10 @@
     "tally": [
      [
       "index",
-      10
+      7
      ]
     ],
-    "nrel": 10,
+    "nrel": 7,
     "nread": 0,
     "dupNames": []
    }
@@ -495379,7 +495015,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -495782,6 +495418,7 @@
      ],
      "estimated from a household beginning in 1870 — **not a recorded year**"
     ],
+    "died": 1899,
     "spouse": {
      "n": "Lucia Defranceschi",
      "dt": "",
@@ -499107,7 +498744,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -502091,7 +501728,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -502612,7 +502249,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -502756,7 +502393,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -502932,7 +502569,7 @@
      },
      {
       "n": "Aloisio Defranceschi",
-      "dt": "1757 – 14 Sep 1757",
+      "dt": "d. 14 Sep 1757",
       "via": "index",
       "slug": "aloisio-defranceschi",
       "pid": "aloysia-defranceschi-1757",
@@ -524305,6 +523942,7 @@
      ],
      ""
     ],
+    "died": 1858,
     "spouse": {
      "n": "Magdalena Buić",
      "dt": "1816 – 1898",
@@ -529124,6 +528762,7 @@
      ],
      "estimated from a household beginning in 1821 — **not a recorded year**"
     ],
+    "died": 1825,
     "spouse": {
      "n": "Stela Tamborin",
      "dt": "",
@@ -530826,7 +530465,7 @@
       "dt": "",
       "via": "index",
       "ambiguous": 2,
-      "own": 6
+      "own": 3
      }
     ],
     "parentsPlace": "Omiš",
@@ -531229,7 +530868,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 2,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -531259,14 +530898,7 @@
     "dropped": [],
     "unchecked": [],
     "refused": [],
-    "estRej": [
-     [
-      "estimate",
-      "Zuanne De Franceschi",
-      "Elena",
-      "1858"
-     ]
-    ],
+    "estRej": [],
     "parents": [
      {
       "n": "Maria Defranceschi",
@@ -531300,56 +530932,8 @@
      "dt": "b. 1815",
      "via": "index"
     },
-    "spouse": {
-     "n": "Elena",
-     "dt": "",
-     "via": "index",
-     "ambiguous": 2,
-     "own": 6
-    },
-    "children": [
-     {
-      "n": "Johan-Antonius",
-      "dt": "b. 5 Nov 1858",
-      "via": "index"
-     },
-     {
-      "n": "Maria",
-      "dt": "b. 1 Dec 1859",
-      "via": "index",
-      "slug": "maria-di-franceschi-nata-defrancaschi-wife-of-giuseppe-ilovar-of-trieste-died-at-pola-1860",
-      "pid": "maria-di-franceschi-wife-of-giuseppe-ilovar-1863",
-      "own": 6
-     },
-     {
-      "n": "Rosa",
-      "dt": "b. 30 Sep 1861",
-      "via": "index"
-     },
-     {
-      "n": "Euphemia",
-      "dt": "b. 30 Nov 1863",
-      "via": "index",
-      "ambiguous": 3,
-      "own": 1
-     },
-     {
-      "n": "Anna",
-      "dt": "b. 1 Apr 1865",
-      "via": "index",
-      "slug": "anna-di-joannes-baptista-defranceschi-fl-1746",
-      "pid": "anna-di-joannes-baptista-defranceschi-fl-1746-c1722"
-     },
-     {
-      "n": "Victorius-Joseph",
-      "dt": "b. 10 Mar 1867",
-      "via": "index"
-     }
-    ],
-    "span": "1858–1867",
-    "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 1,
+    "downN": 0,
     "dropped": [
      [
       "dropped",
@@ -531377,10 +530961,10 @@
     "tally": [
      [
       "index",
-      8
+      1
      ]
     ],
-    "nrel": 8,
+    "nrel": 1,
     "nread": 0,
     "dupNames": []
    }
@@ -531399,7 +530983,7 @@
      "dt": "",
      "via": "index",
      "ambiguous": 2,
-     "own": 6
+     "own": 3
     },
     "children": [
      {
@@ -531425,15 +531009,9 @@
     "span": "1639–1644",
     "childrenPlace": "Omiš",
     "upN": 0,
-    "downN": 2,
+    "downN": 1,
     "dropped": [],
     "unchecked": [
-     [
-      "unchecked",
-      "Zuanne De Franceschi",
-      "Elena",
-      ""
-     ],
      [
       "unchecked",
       "Zuanne De Franceschi",

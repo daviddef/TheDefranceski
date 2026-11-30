@@ -49,11 +49,11 @@ DATA = os.path.join(ROOT, "site", "src", "data")
 #   dated  rows carrying a date, so check 3 applies
 EVIDENCE = [
     {"file": "valentino", "rows": "children", "key": "slug", "field": "who",
-     "date": "says", "label": "the fourteen children of Fiume"},
+     "date": "says", "birth": True, "label": "the fourteen children of Fiume"},
     {"file": "burials",   "rows": "rows", "key": "name", "field": "name",
      "date": "buried", "label": "the parish burial register"},
     {"file": "graves",    "rows": "rows", "key": "name", "field": "name",
-     "date": "span",   "label": "the headstones"},
+     "date": "span",   "birth": True, "label": "the headstones"},
     {"file": "fsrecords", "rows": "rows", "key": "name", "field": "name",
      "date": None,     "label": "the FamilySearch record index"},
 ]
@@ -72,6 +72,9 @@ EVIDENCE = [
 NO_RECORD = "no record stands behind it"
 NO_YEAR   = "This person has no recorded year"
 NO_YEAR_2 = "estimated, not recorded"
+# said where a death year is recorded and a birth year is not (30 Nov 2026). True of a burial; false, and refused
+# below, where the evidence file's date gives the birth.
+NO_BIRTH  = "No birth year is recorded"
 HAS_RECORD = ('class="rk"', 'class="recstrip"')
 SAYS_IT = re.compile(r'class="(?:mt-warn[^"]*|prov|facts)"(.*?)(?=<section|</section)', re.S)
 
@@ -181,7 +184,7 @@ def main():
                 fails.append((ev["file"], who, f"/who/{slug}/ says «{NO_RECORD}»"))
                 continue
             if ev["date"] and (r.get(ev["date"]) or "").strip():
-                if NO_YEAR in own or NO_YEAR_2 in own:
+                if NO_YEAR in own or NO_YEAR_2 in own or (ev.get("birth") and NO_BIRTH in own):
                     fails.append((ev["file"], who,
                                   f"/who/{slug}/ claims no recorded year, and {ev['file']}.json gives "
                                   f"«{r[ev['date']]}»"))
