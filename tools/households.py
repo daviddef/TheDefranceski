@@ -190,6 +190,15 @@ def lev(a, b):
         prev = cur
     return prev[-1]
 
+def surname_of(mother):
+    """The mother's surname as the index wrote it, or '' where it gives forenames only
+    («Elena», «Anna Maria»). Comparing a lone forename as a surname joined «Elena», 1639,
+    to «Joanna Cleva», 1858: two letters apart (corrected 30 November 2026)."""
+    toks = (mother or '').split()
+    if len(toks) < 2 or norm_token(toks[-1]) in CANON:
+        return ''
+    return toks[-1].lower()
+
 def build(rows):
     houses = defaultdict(lambda: {'father': None, 'mother': None, 'fatherKey': '', 'motherKey': '',
                                   'children': [], 'places': defaultdict(int), 'years': []})
@@ -271,12 +280,10 @@ def build(rows):
             if m2.get('region') and h.get('region') and m2['region'] != h['region']:
                 continue
             # the mother decides. Where her maiden name survives, compare surnames;
-            # where the index gave her the family surname it carries no information,
-            # so the normalised given name has to match exactly.
-            ma, mb = (m2['mother'] or ''), (h['mother'] or '')
-            sa, sb = ma.lower().split()[-1], mb.lower().split()[-1]
-            family_a, family_b = bool(OURS.search(sa)), bool(OURS.search(sb))
-            if family_a or family_b:
+            # where the index gave her the family surname, or forenames only, there
+            # is no surname to compare and the normalised name has to match exactly.
+            sa, sb = surname_of(m2['mother']), surname_of(h['mother'])
+            if not sa or not sb or OURS.search(sa) or OURS.search(sb):
                 same = m2['motherKey'] == h['motherKey']
             else:
                 same = lev(sa, sb) <= 2
