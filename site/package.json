@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev --port 4321",
-    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:directline && npm run publish:index && npm run placeflags && astro build && npm run check:row-pages && npm run autolink && npm run sourcelink && npm run check:names-index && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:living && npm run check:living-v2 && npm run check:prose && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:names && npm run check:places && npm run check:pages && npm run check:sources && npm run check:inline && npm run check:rows && npm run check:nav && npm run check:vocab && npm run check:lines && npm run check:familyribbon && npm run check:ribbonflags && npm run check:alsoin && npm run check:links && npm run check:namesakes && npm run check:dossierfold && npm run check:rec && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era:selftest && npm run typeset",
+    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:directline && npm run publish:index && npm run placeflags && astro build && npm run check:row-pages && npm run autolink && npm run sourcelink && npm run check:names-index && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:living && npm run check:living-v2 && npm run check:prose && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:names && npm run check:places && npm run check:pages && npm run check:sources && npm run check:inline && npm run check:rows && npm run check:nav && npm run check:vocab && npm run check:lines && npm run check:familyribbon && npm run check:ribbonflags && npm run check:alsoin && npm run check:links && npm run check:namesakes && npm run check:headings && npm run check:dossierfold && npm run check:rec && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era:selftest && npm run typeset",
     "preview": "astro preview --port 4321",
     "placeflags": "python3 ../scripts/build-place-flags.py",
     "sitemap": "python3 node_modules/@daviddef/archive-kit/kit/tools/sitemap.py",
@@ -28,6 +28,7 @@
     "typeset": "python3 node_modules/@daviddef/archive-kit/kit/tools/typeset.py --dist dist",
     "check:names-index": "python3 ../scripts/check-names-index.py --dist dist && python3 ../scripts/check-names-index.py --self-test",
     "check:namesakes": "python3 ../tools/checknamesakes.py --dist ${ARCHIVE_OUT:-dist} && python3 ../tools/checknamesakes.py --dist ${ARCHIVE_OUT:-dist} --selftest",
+    "check:headings": "python3 ../scripts/check-headings.py --dist ${ARCHIVE_OUT:-dist} && python3 ../scripts/check-headings.py --self-test",
     "check:dossierfold": "python3 ../tools/checkdossierfold.py --dist ${ARCHIVE_OUT:-dist} && python3 ../tools/checkdossierfold.py --dist ${ARCHIVE_OUT:-dist} --selftest",
     "check:links": "python3 node_modules/@daviddef/archive-kit/kit/tools/checklinks.py --dist dist --index ../private/autolink/names-index.json --living ../private/autolink/living.json --allow-prefix /person/ --allow-prefix /who/ --allow-prefix /search/ --floor .linkfloor.json",
     "check:records": "python3 ../scripts/build-records.py --check && python3 ../scripts/build-read-names.py --check",
@@ -55,7 +56,7 @@
     "check:kin": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkkin.py --data src/data/roster.json --born b --died d --max 0"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#63f1390c0d364bc6903e0acb542a3929bfe7c566",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#903240efcf98d5853d655a865fdb069985ca3524",
     "astro": "^5.18.2"
   },
   "devDependencies": {
