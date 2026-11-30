@@ -1089,18 +1089,21 @@
       });
     }
 
+    /* Every circle marker the kit makes, kept as it is made, and the map they
+       are on — the kit's own array is in a closure and a marker the filter has
+       hidden is not on the map to be found. The layer switch and the find box
+       both need them. */
+    var all = [], theMap = null;
+
     document.addEventListener("DOMContentLoaded", function () {
       if (typeof L === "undefined" || !L.Map || !L.Map.addInitHook) return;
-      /* Every circle marker the kit makes, kept as it is made — the kit's own
-         array is in a closure and a marker the filter has hidden is not on the
-         map to be found. */
-      var all = [];
-      if (SCHEMES && L.CircleMarker && L.CircleMarker.addInitHook) {
+      if (L.CircleMarker && L.CircleMarker.addInitHook) {
         L.CircleMarker.addInitHook(function () { all.push(this); });
       }
       L.Map.addInitHook(function () {
         var self = this;
         if (self.getContainer && self.getContainer().id !== "atlas") return;
+        theMap = self;
         /* One tick after the map says it is ready. «Ready» fires inside the
            first setView, at which point the kit's tile layer is registered
            but has no DOM container yet — removing it there throws inside
@@ -1125,6 +1128,7 @@
     fetch(hitsUrl).then(function (r) { return r.json(); }).then(function (d) {
       places = (d.places || []).map(function (p) {
         return { name: p.name, also: p.also || [], cat: p.cat, n: p.n || 0,
+                 lat: p.lat, lon: p.lon,
                  cats: p.cats || null, ns: p.ns || null,
                  vols: (String(p.what).match(/(\d+)\s+volumes?\s+catalogued/) || [])[1] || null };
       });
@@ -1196,20 +1200,35 @@
       list.hidden = false;
     }
 
-    /* Choosing a place means making the kit's own filter resolve to exactly
-       one marker, because that is the moment the kit pans the map and opens
-       the panel. The place's own name is tried first; if it is a prefix of a
-       neighbour's — Senj inside Senjska Draga — an older name usually is not. */
+    /* Choosing a place narrows the map as far as the kit's own filter can: the
+       place's name first, and if that is inside a neighbour's — Senj inside
+       Senjska Draga — an older name that is not. Many places have neither
+       (Drniš is inside «Badanj (Drniš)» under every spelling), and some are
+       switched off by a filter, so the panel is not left to the filter: the
+       chosen place's own marker is clicked. */
+    function narrow(text) {
+      q.value = text;
+      q.dispatchEvent(new Event("input", { bubbles: true }));
+      return !!count && /^1 of\b/.test(count.textContent || "");
+    }
     function pick(p) {
-      var tries = [p.name].concat(p.also);
-      for (var i = 0; i < tries.length; i++) {
-        q.value = tries[i];
-        q.dispatchEvent(new Event("input", { bubbles: true }));
-        if (count && /^1 of\b/.test(count.textContent || "")) break;
-      }
+      var tries = [p.name].concat(p.also), alone = false;
+      for (var i = 0; i < tries.length && !alone; i++) alone = narrow(tries[i]);
+      /* Nothing narrowed it: leave the map filtered by what the box will say. */
+      if (!alone) narrow(p.name);
       q.value = p.name;
       list.hidden = true;
       q.blur();
+      openPlace(p);
+    }
+    function openPlace(p) {
+      for (var i = 0; i < all.length; i++) {
+        var m = all[i], d = m._p;
+        if (!d || d.name !== p.name || d.lat !== p.lat || d.lon !== p.lon) continue;
+        if (theMap) theMap.setView(m.getLatLng(), 11);
+        m.fire("click");   /* the kit's own handler opens the panel */
+        return;
+      }
     }
 
     q.addEventListener("input", draw);
