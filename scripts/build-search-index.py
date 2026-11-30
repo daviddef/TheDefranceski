@@ -11,6 +11,8 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "site", "src", "data")
+sys.path.insert(0, os.path.join(ROOT, "site", "node_modules", "@daviddef", "archive-kit", "kit", "tools"))
+from searchkit import fold   # noqa: E402  the same folding the search box applies to what is typed
 OWNED = {"Person", "Register reading"}
 
 def p(name): return os.path.join(DATA, name)
@@ -48,7 +50,7 @@ for r in roster["rows"]:
         "t": r["name"],
         "s": sub,
         "h": r.get("who") or r.get("href") or "/people/",
-        "q": plain(q).lower(),
+        "q": fold(plain(q)),
     })
 
 # ---- the narrative sections that hold register readings ----
@@ -75,7 +77,7 @@ for fn, keys, href in SECTIONS:
                 "t": plain(row["lab"]),
                 "s": plain(head or doc.get("title", "")),
                 "h": href,
-                "q": (plain(row["lab"]) + " " + body).lower()[:1400],
+                "q": fold(plain(row["lab"]) + " " + body)[:1400],
             })
 
 out = kept + people + readings
