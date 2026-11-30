@@ -49,7 +49,7 @@ for r in roster["rows"]:
         "k": "Person",
         "t": r["name"],
         "s": sub,
-        "h": r.get("who") or r.get("href") or "/people/",
+        "h": ("/person/%s/" % r["pid"]) if (r.get("who") or r.get("href")) == "/cheryl-lerena/" else (r.get("who") or r.get("href") or "/people/"),   # the memoir is kept out of every search
         "q": fold(plain(q)),
     })
 
