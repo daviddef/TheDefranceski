@@ -130,7 +130,11 @@ def add(rec, scheme, cat, n, what, when, href, events, films, ppl, more, order):
     p["events"] += events or []
     known = {f.get("ark") for f in p["films"]}
     for f in films or []:
-        if f.get("ark") not in known:
+        # One film often holds several books, each with its own timeline row
+        # (Drniš: births, marriages and deaths at one address), and the panel
+        # needs each book's link. So the shelf keeps them all; a later layer
+        # adds only an address the place does not have yet.
+        if scheme == "shelf" or f.get("ark") not in known:
             p["films"].append(f); known.add(f.get("ark"))
     seen = {(q.get("n"), q.get("y")) for q in p["people"]}
     for q in ppl or []:
@@ -238,7 +242,7 @@ for p in places:
             k = p["ns"]["people"]
             bits.append(TAG[sc] + ("%d named here" % k if k != 1 else "one named here"))
     p["what"] = "  ".join(bits)
-    p["nfilms"] = len(p["films"])
+    p["nfilms"] = len({f.get("ark") for f in p["films"]})   # films, not books
     p["n"] = p["ns"].get("shelf", 0)
     p["cat"] = p["cats"].get("shelf", "_none")
     del p["blocks"]

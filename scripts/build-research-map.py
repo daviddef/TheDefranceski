@@ -516,10 +516,8 @@ def vol_years(b):
             else (str(b.get("from")) if b.get("from") else "—"))
 
 def timeline_label(b):
-    """One label for a volume, used by the timeline row AND by the clickable
-    list, so the page can recognise that they are the same book and show it
-    once. Years are stripped from the title because the row already carries
-    them in its own column."""
+    """The words of a volume's timeline row. Years are stripped from the title
+    because the row already carries them in its own column."""
     # A register's title is «Births (Rođeni) 1716-1816» and the years belong in
     # their own column. A catalogue entry's title is a book's title, and
     # cutting years out of it mangles the name of the book.
@@ -549,11 +547,11 @@ def merge(spans):
             out.append([lo, hi])
     return out
 
-def row_order(b):
-    """The order timeline() lists books in. The panel gives each link to the
-    first unused row of the same wording, and the wording carries no years, so
-    the links have to arrive in the rows' order."""
-    return (b.get("from") or (9999 if kinds(b["t"]) else 0), b["t"])
+def film_label(b):
+    """The words of a volume's link: its timeline row's two cells, years first.
+    The panel moves a link onto the row that reads exactly this, so the years
+    have to be in it — the row's wording alone names many books at once."""
+    return f"{vol_years(b)} · {timeline_label(b)}"
 
 def timeline(books):
     """[[when, what]] rows: covered stretches and the gaps between them.
@@ -1285,15 +1283,12 @@ def main():
             for s, blk in sorted(got.items()):
                 for sh in blk["shelves"].values():
                     allb += sh["books"] or []
-            if any(b.get("folder") for b in allb):
-                allb.sort(key=row_order)
             for b in allb:
                 if b.get("ark") and not b.get("antenati"):
                     # The title here is built to match the volume row in
                     # the timeline exactly, so the page can move this
                     # link into that row and drop the duplicate list.
-                    vr = timeline_label(b)
-                    films.append({"t": vr, "ark": b["ark"],
+                    films.append({"t": film_label(b), "ark": b["ark"],
                                   "cc": b.get("cc"), "wc": b.get("wc")})
             # Why the «open at page one» list is missing, when it is missing.
             # Silence there reads as an oversight; for Gračišće it is a fact
