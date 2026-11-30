@@ -6,7 +6,7 @@ import { u } from "../lib/url.js";
 import d from "../data/cheryl.json";
 const P = (s) => `<p>${mdp(s)}</p>`;
 ---
-<Base title={d.title} eyebrow={d.eyebrow} dek={d.dek}>
+<Base title={d.title} eyebrow={d.eyebrow} dek={d.dek} noindex>
 
 <section class="blk">
   <p class="prose note living" set:html={mdp(d.living)}></p>
