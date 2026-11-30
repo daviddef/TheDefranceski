@@ -366,7 +366,7 @@ def main():
             living = L2.row_is_living(r, year) and not was      # committed data only
             minor = False
         if was and p is None:
-            living = False          # no birth year the archive can show: not living by the rule
+            living = pid in led.get("hand", [])   # no birth year the archive can show: not living, unless listed by hand in the ledger (a record that shows the age)
         if minor:
             held_pids.append(pid)
             if uid and uid not in led["held"]:
