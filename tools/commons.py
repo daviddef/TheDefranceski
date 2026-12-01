@@ -10,7 +10,7 @@ import json, os, re, subprocess, sys, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT  = os.path.join(ROOT, "site", "public", "art")
 MAN  = os.path.join(ROOT, "site", "src", "data", "art-src.json")
-UA   = {"User-Agent": "DefranceschiArchive/1.0 (family history research; contact david.defranceski@gmail.com)"}
+UA   = {"User-Agent": "DefranceschiArchive/1.0 (family history research)"}
 
 WANT = [
  ("carlo-portrait",   "File:CarloDeFranceschi.jpg"),
