@@ -22,7 +22,7 @@
     "check:names": "python3 ../scripts/name-forms-audit.py --check",
     "check:places": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkplaces.py --data public/atlas-data.json",
     "check:templates": "python3 node_modules/@daviddef/archive-kit/kit/tools/checktemplates.py --root .",
-    "check:pages": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkpages.py --root . --estate ../.. --max-bespoke 0",
+    "check:pages": "python3 ../scripts/check-pages.py --max-bespoke 0 && python3 ../scripts/check-pages.py --self-test",
     "autolink": "python3 ../scripts/build-names-index.py && python3 node_modules/@daviddef/archive-kit/kit/tools/autolink.py --dist dist --index ../private/autolink/names-index.json --living ../private/autolink/living.json --allow-prefix /person/ --allow-prefix /who/ --allow-prefix /search/",
     "sourcelink": "python3 node_modules/@daviddef/archive-kit/kit/tools/sourcelink.py --dist dist --root ..",
     "typeset": "python3 node_modules/@daviddef/archive-kit/kit/tools/typeset.py --dist dist",
