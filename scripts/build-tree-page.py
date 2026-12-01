@@ -18,7 +18,12 @@ PLACES come from the archive's own atlas.json (coordinates from data/gazetteer.j
 `geo.country_of` (coordinates, never the importer's context), and a Record Atlas place only when it has the same name within 15 km.
 
 Estimated years are flagged, never passed off: `bye` (born about) and `dye` (deceased, death year not recorded) show as "c. 1809" and
-"1809–?". A person with no year and no relative with a year is not drawn and is counted in the report.
+"1809–?", and `dya` (the recorded death year is approximate) as "1809–c.1870". A person with no year and no relative with a year is not
+drawn and is counted in the report.
+
+A PLACE OF DEATH is drawn (`dp`) only where the row says the person died there (scripts/tree_stated.py quotes the words; or a row written
+«born X; died Y»). Otherwise `dp` is null and the row says so (`dpu`), with the place's name in `dpt` where the row names one the map cannot
+show. The birth place, the end of a route, a residence, a burial and a «probably» are never a place of death.
 
 The scripts in scripts/tree-page/ are the family-tree-page skill's, vendored so CI and other sessions do not depend on ~/.claude.
 """
@@ -30,6 +35,7 @@ OUT = os.path.join(ROOT, "data", "tree-page")
 TP = os.path.join(ROOT, "scripts", "tree-page")
 EXT = os.path.join(TP, "painted-lines.ext.html")   # the five animated views (Night sky, Ink ledger, Household, Generations, Where they lived)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tree-page"))
+import tree_stated as TS
 NOW = datetime.date.today().year
 HOST = "archive.defranceski.com"
 ATLAS_CANDIDATES = [os.environ.get("RECORD_ATLAS", ""), os.path.expanduser("~/Projects/Family Projects/Record Atlas"),
@@ -42,13 +48,14 @@ def yr(v):
     try: return int(v)
     except (TypeError, ValueError): return None
 
-INPUTS = ["roster.json", "dossiers.json", "households.json", "directline.json", "directline-pids.json", "atlas.json", "same-person.json"]
+INPUTS = ["roster.json", "dossiers.json", "households.json", "directline.json", "directline-pids.json", "atlas.json", "same-person.json",
+          "fsrecords.json", "burials.json"]   # the last two say which years of a burial-index row are an age counted back or a burial year
 def inputs_hash():
     h = hashlib.sha1()
     for n in INPUTS: h.update(io.open(os.path.join(DATA, n), "rb").read())
     h.update(io.open(os.path.join(TP, "tree-views.template.html"), "rb").read())
     h.update(io.open(os.path.join(TP, "painted-lines.ext.html"), "rb").read())
-    h.update(io.open(os.path.join(ROOT, "scripts", "build-tree-page.py"), "rb").read())
+    for n in ("build-tree-page.py", "tree_stated.py"): h.update(io.open(os.path.join(ROOT, "scripts", n), "rb").read())
     for n in ("place-crosswalk.json", "shelf-cats.json"): h.update(io.open(os.path.join(ROOT, "site", "src", "data", n), "rb").read())
     return h.hexdigest()[:16]
 
@@ -86,6 +93,22 @@ def find_atlas():
     for c in ATLAS_CANDIDATES:
         if c and os.path.exists(os.path.join(c, "data", "countries.json")): return c
     sys.exit("Record Atlas checkout not found; set RECORD_ATLAS")
+
+def death_and_years(people, undrawn, roster_by_pid, about_birth, about_death, rep):
+    """Run after the privacy and same-person decisions, which it must not change: it only settles the death-place keys of each drawn row and marks the years
+    the sources give as approximate."""
+    for n in people:
+        if n.get("dp"):
+            n.pop("dpu", None); n.pop("dpt", None)
+            if n.get("route") and n["route"][-1][0] != n["dp"]: n["route"] = None; rep["routes_dropped_other_death_place"] += 1
+        else:
+            n["dp"] = None; n["dpu"] = 1; n["my"] = None; n["mye"] = 0
+    for n in people + undrawn:
+        ids = [n["id"]] + [a["id"] for a in n.get("also") or []]
+        for year, key, flag, about in (("by", "b", "bye", about_birth), ("dy", "d", "dya", about_death)):
+            if n.get(year) is None or (year == "dy" and n.get("dye")): continue
+            from_ = [i for i in ids if i in roster_by_pid and yr(roster_by_pid[i].get(key)) == n[year]]
+            if from_ and all(i in about for i in from_): n[flag] = True   # an exact record of the same year in a merged row keeps it exact
 
 def apply_same(people, undrawn, living, placeholders, roster_by_pid, rep):
     """site/src/data/same-person.json: several roster rows that are ONE person are drawn as one card. The `keep` row takes the relatives of every `also` row
@@ -134,6 +157,7 @@ def apply_same(people, undrawn, living, placeholders, roster_by_pid, rep):
                     if on.get(pl): kn[pl] = on[pl]
                     if pe and pe in on: kn[pe] = on[pe]
                 elif not kn.get(pl) and on.get(pl): kn[pl] = on[pl]
+            if not kn.get("dpt") and on.get("dpt"): kn["dpt"] = on["dpt"]
             for par, gr in (("father", "fg"), ("mother", "mg")):
                 if not kn.get(par) and on.get(par): kn[par] = on[par]; kn[gr] = on.get(gr)
             for fld in ("spouse", "kids"): kn[fld] = list(kn.get(fld) or []) + [x for x in (on.get(fld) or []) if x not in (kn.get(fld) or [])]
@@ -217,15 +241,32 @@ def build(args):
                 p = lookup(cand)
                 if p: return p
         return None
-    def resolve_death_place(row):
-        route = route_of(row)
-        return lookup(route[-1]) if len(route) > 1 else None
+    stale = []   # entries of tree_stated.py whose words are no longer in the row: not used, and listed in the report to be read again
+    def words_of(row): return plain(row.get("note")) + " || " + plain(row.get("deathSource"))
+    def stated_death(row):
+        """(the place on the map, None) where the row says the person died there; (None, its name) where the map cannot show it; else (None, None)."""
+        pid = row["pid"]
+        for table, on_map in ((TS.DEATH, True), (TS.DEATH_OFF_MAP, False)):
+            if pid not in table: continue
+            place, words = table[pid]
+            if words not in words_of(row): stale.append(pid); return None, None
+            if not on_map: return None, place
+            q = lookup(place)
+            if not q: sys.exit("tree_stated.py: %s: %r is not a place on the archive's map. Nothing written." % (pid, place))
+            return q["name"], None
+        m = re.match(r"\s*born\s+.+?\s*;\s*died\s+(.+)", str(row.get("place") or ""), re.I)
+        if not m: return None, None
+        q = lookup(m.group(1))
+        return (q["name"], None) if q else (None, plain(m.group(1)))
 
     # ---- who is in
     def is_living(r):
         if r.get("living") or L2.row_is_living(r): return True   # a row the archive itself marks living (a scrubbed row has no year for the rule to read) is living: until 17 Nov 2026 only the rule was asked, and 30 such rows were named in `undrawn` as if dead
         b = yr(r.get("b")); dead = bool(r.get("d") or r.get("deathRecorded") or r.get("deceased") or r.get("deathSource"))
         return (not dead) and b is not None and b > NOW - 110
+    named_dead = (set(TS.DEATH) | set(TS.DEATH_OFF_MAP) | set(TS.ABOUT_DEATH))
+    bad_ = sorted(r["pid"] for r in roster if r.get("pid") in named_dead and is_living(r))
+    if bad_: sys.exit("LIVING RULE: tree_stated.py records a death for %d rows the archive holds as living. Nothing written." % len(bad_))
     P, order = {}, []
     for r in roster:
         pid = r["pid"]
@@ -358,7 +399,7 @@ def build(args):
     # ---- places
     for p in P.values():
         sp_ = resolve_place(p["row"]); p["site_place"] = sp_["name"] if sp_ else None; p["bpe"] = False
-        dq = resolve_death_place(p["row"]); p["death_place"] = dq["name"] if dq and p["site_place"] else None
+        p["death_place"], p["dpt"] = stated_death(p["row"])
     for _ in range(3):
         for p in P.values():
             if p["site_place"]: continue
@@ -368,24 +409,27 @@ def build(args):
     # first and the last place were drawn, so Ivan Defranceski (born Senj, Zimbabwe, South Africa, Brisbane) was drawn Senj → Brisbane as if
     # he had made one move. A roster row may carry `moves`: [{"place", "y", "est", "g"}], the year a person arrived at a stop (approximate when
     # est). The first stop is the birth place (born there, no arrival year) and a stop with no year has an undated arrival: the views draw
-    # it dashed and say so. A route that does not start at the person's drawn birth place is a data question, listed in the report, not drawn.
-    rep["routes_with_stops_between"] = 0; rep["route_start_mismatch"] = []
+    # it dashed and say so. Where the row states a place of death, a route of three or more stops must end there. Where it states none, the
+    # route (two or more stops) is the places the record has the person, and no stop is called the place of death. A route that does not start
+    # at the person's own drawn birth place is a data question, listed in the report, not drawn.
+    rep["routes_with_stops_between"] = 0; rep["routes_with_no_death_place"] = 0; rep["route_start_mismatch"] = []
     for p in P.values():
         p["route"] = None
-        if not (p["site_place"] and p.get("death_place")): continue
+        if not p["site_place"]: continue
+        raw = route_of(p["row"]); dp = p["death_place"]
         stops = []
-        for x in route_of(p["row"]):
+        for x in raw:
             q = lookup(x)
             if q and (not stops or stops[-1] != q["name"]): stops.append(q["name"])
-        if len(stops) < 3: continue
-        if stops[0] != p["site_place"] or stops[-1] != p["death_place"]:
+        if len(stops) < (3 if dp else 2): continue
+        if stops[0] != p["site_place"] or (dp and stops[-1] != dp) or (not dp and (p["bpe"] or not lookup(raw[0]))):
             rep["route_start_mismatch"].append(p["id"]); continue
         yrs_ = {}
         for m_ in (p["row"].get("moves") or []):
             q = lookup(m_.get("place") or "")
             if q and m_.get("y") is not None: yrs_[q["name"]] = (int(m_["y"]), 1 if m_.get("est", True) else 0)
         p["route"] = [[n, yrs_.get(n, (None, 0))[0], yrs_.get(n, (None, 0))[1]] for n in stops]
-        rep["routes_with_stops_between"] += 1
+        rep["routes_with_stops_between" if dp else "routes_with_no_death_place"] += 1
     names_used = ({p["site_place"] for p in P.values() if p["site_place"]} | {p["death_place"] for p in P.values() if p.get("death_place")}
                   | {s_[0] for p in P.values() if p.get("route") for s_ in p["route"]})
     # Record Atlas ids by name within 15 km
@@ -403,10 +447,10 @@ def build(args):
     bad = [k for k, v in placemap.items() if not v["iso"]]
     if bad: sys.exit("no country for coordinates: %s" % bad[:8])
 
-    for p in P.values():   # a route that ends elsewhere is a move; its year is not recorded, so it is estimated at 60% of the life and counted
+    for p in P.values():   # a stated place of death away from the birth place is a move; its year is not recorded, so it is estimated at 60% of the life and counted
         p["my"] = None; p["mye"] = False
         if p.get("route"): continue    # the route's own stops, dated or not, replace the single estimated year
-        if p["site_place"] and p.get("death_place") and p["death_place"] != p["site_place"] and p["by"] is not None and p["dy"] is not None and p["dy"] - p["by"] > 24:
+        if p["site_place"] and not p["bpe"] and p.get("death_place") and p["death_place"] != p["site_place"] and p["by"] is not None and p["dy"] is not None and p["dy"] - p["by"] > 24:
             p["my"] = p["by"] + int((p["dy"] - p["by"]) * .6); p["mye"] = True; rep["move_years_estimated"] += 1
     # ---- keep only people we can draw
     keep = {i: p for i, p in P.items() if p["by"] is not None and p["site_place"]}
@@ -465,12 +509,15 @@ def build(args):
         for a_ in ([r.get("ark")] if r.get("ark") else []) + list(r.get("arks") or []):
             if a_ and not any(x["u"].endswith(str(a_)) for x in srcs): srcs.append({"t": "FamilySearch record " + str(a_), "u": "https://www.familysearch.org/ark:/61903/" + str(a_)})
         people.append({"id": pid, "sex": p["sex"], "given": p["given"], "sur": p["sur"], "line": p["line"], "by": p["by"], "bp": p["site_place"],
-                       "dy": p["dy"], "dp": p["death_place"] or p["site_place"], "my": p["my"], "mye": 1 if p.get("mye") else 0, "route": p.get("route"), "bpe": p["bpe"], "occ": None,
+                       "dy": p["dy"], "dp": p["death_place"], "my": p["my"], "mye": 1 if p.get("mye") else 0, "route": p.get("route"), "bpe": p["bpe"], "occ": None,
                        "father": p["father"] if p["father"] in keep else None, "mother": p["mother"] if p["mother"] in keep else None,
                        "fg": grade.get((p["id"], p["father"])) if p["father"] in keep else None, "mg": grade.get((p["id"], p["mother"])) if p["mother"] in keep else None,
                        "spouse": [s for s in p["spouse"] if s in keep], "kids": [k for k in p["kids"] if k in keep],
                        "srcs": srcs[:4], "href": who if who and str(who).startswith("/") else None, "page": "/person/%s/" % pid,   # this exact person's page (every roster person id has one); href is the name index several people share
                        "bye": p["bye"], "dye": p["dye"], "note": plain(r.get("note"))[:320] or None})
+        if not p["death_place"]:
+            people[-1]["dpu"] = 1
+            if p.get("dpt"): people[-1]["dpt"] = p["dpt"]
         if spn_of.get(pid): people[-1]["spn"] = spn_of[pid]
         # FULL DATES (bd, dd): only for the dead people `keep` lets through (never living, never withheld), the roster's own string BYTE FOR BYTE, and never an estimate.
         if FULLDATE.match(str(r.get("b") or "")) and not p["bye"]: people[-1]["bd"] = r["b"]
@@ -640,6 +687,24 @@ def build(args):
         if sc > best: best, focus = sc, pid
     redirect = apply_same(people, undrawn, living, placeholders, {r["pid"]: r for r in roster}, rep)
     if focus in redirect: focus = redirect[focus]
+    fsrec = {x["id"]: x for x in jl(os.path.join(DATA, "fsrecords.json"))}
+    burial = {x["pid"]: x for x in jl(os.path.join(DATA, "burials.json"))["rows"] if x.get("pid")}
+    about_birth, about_death = set(), set()
+    for r in roster:
+        b_, d_ = TS.from_burials(r, fsrec, burial)
+        if b_: about_birth.add(r["pid"])
+        if d_: about_death.add(r["pid"])
+        for table, into in ((TS.ABOUT_BIRTH, about_birth), (TS.ABOUT_DEATH, about_death)):
+            if r["pid"] in table:
+                if table[r["pid"]] in words_of(r): into.add(r["pid"])
+                else: stale.append(r["pid"])
+    death_and_years(people, undrawn, {r["pid"]: r for r in roster}, about_birth, about_death, rep)
+    rep["death_place_drawn"] = sum(1 for x in people if x["dp"])
+    rep["death_place_not_drawn"] = sum(1 for x in people if not x["dp"])
+    rep["death_place_named_off_map"] = sum(1 for x in people if x.get("dpt"))
+    rep["approximate_death_year"] = sum(1 for x in people if x.get("dya"))
+    rep["stated_words_no_longer_in_row"] = sorted(set(stale))
+    if stale: print("tree_stated.py: the quoted words are no longer in %d row(s), so they are not used: %s" % (len(set(stale)), ", ".join(sorted(set(stale)))))
     meta = {"title": "Roots & Routes", "sub": "Every person this archive holds, by generation, place, era and relationship. Click anyone and every view follows. A dashed line is a link seen in an index entry only, not yet read from a register.",
             "living": "names", "generated": datetime.date.today().isoformat(), "inputs": inputs_hash(), "source": "the archive's own roster, dossiers, households and direct line",
             "rowLabel": "Research line", "lineLabel": "Research line"}

@@ -7,7 +7,7 @@
 The page is one self-contained HTML file: no network calls except links the reader clicks.
 """
 import argparse, json, os, re, html
-VERSION = '1.4.0'
+VERSION = '1.4.0+death-and-year-rules-1.7.5'   # the vendored 1.4.0 copy with the skill's place-of-death and exact-year rules ported in, not the whole of 1.7.5
 SCOPE = 'rr'
 
 def _split(sel):

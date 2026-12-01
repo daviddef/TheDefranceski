@@ -69,12 +69,28 @@ is dropped, both counted in `tree.report.json`. The links run from the living ro
   death born in the last 110 years, and nobody whose only evidence of death is an estimate. The builder refuses to write if its own
   output breaks the rule. No birth year at or after the cutoff is ever printed without a recorded death.
 - **Identity is by record** (see `roster.json`): two rows may be one person; the page shows them as two.
-- **Estimated years are flagged**: "c. 1809" is a birth estimated from a parent, child, spouse or death year; "1809–?" is a death not recorded.
+- **Estimated years are flagged**: "c. 1809" is a birth estimated from a parent, child, spouse or death year, written as approximate, or worked out from an age; "1809–?" is a death not recorded; "1809–c.1870" is an approximate death year. See "Places of death and exact years".
 - **Sex is guessed from the first name** unless a household says. It only affects kinship wording (mother/father, aunt/uncle).
 - **Not drawn yet** lists everyone who cannot be drawn (no year, or no place) with a link to their page. Every roster row is on the page,
   in the withheld count, or on that list.
 - **Colour and rows are research lines** (Carnia, S. Istria, Venice, Abroad, Trentino, Other lines, Not yet placed), not surnames,
   because this is a one-name study.
+
+## Places of death and exact years (1 December 2026)
+
+Until now a person with no recorded place of death was published as having died where they were born (`dp` was filled from `bp` by the builder and again by the viewer).
+The family-tree-page skill's rules (1.7.2 to 1.7.4) are now ported into this builder and viewer:
+
+- **`dp` is the recorded place of death, placed on the map, or null.** Null rows carry `dpu: 1`. Where the record names a place the map cannot show (or is not placed), `dpt`
+  holds those words and the person card prints them. The viewer never fills `dp` from `bp`, and a person with `dpt` is shown at the birth place only for the year recorded there.
+- **The statements are a list, `scripts/tree_stated.py`**, because the roster's `place` column mixes birth, residence, burial and death. Each entry is a person id, the Atlas
+  place and the exact words of that row's `note` or `deathSource` that say the person died there. A "born X; died Y" `place` is read directly. A burial, a headstone, a residence,
+  a house number in a register column with no statement of death there, an inferred identity or a "probably" is not entered. If a row's words change, the entry is dropped from the
+  page and listed in `tree.report.json` as `stated_words_no_longer_in_row`. **To add a death place, add it there with the quotation.**
+- **`bye` / `dya`** mark an approximate year (written "about", "c.", "?", a range, taken from a christening or burial, or worked out from an age); the list of such rows is in
+  the same file. They are applied after the living and same-person decisions, which they do not change. **`dye`**: no death year recorded; the viewer writes "?" and narrates no death.
+- **`mye`**: the move year is an estimate. `my` exists only with `dp`.
+- **A borrowed birth place (`bpe`) draws no family move.**
 
 ## The five animated views (Painted Lines)
 
@@ -92,10 +108,11 @@ template, `scripts/tree-page/painted-lines.ext.html` (tabs, views, style and scr
 - **Not in the Atlas yet:** wars and famines. Only the Atlas's own events are drawn (flu 1918, Jasenovac, the Holocaust and so on).
 - The hash is `#sky`, `#ink`, `#house`, `#gen` or `#routes`; `#p=<id>` chooses the person.
 
-## Routes (three or more places)
+## Routes (a life in more than two ends)
 
-A roster row's `places` (or a `place` written "A → B → C") is the route of a life in order. `build-tree-page.py` carries it whole as `route` when it has three or more
-places and starts at the drawn birth place and ends at the drawn death place (a mismatch is listed in `tree.report.json` as `route_start_mismatch`, not drawn). A row may
+A roster row's `places` (or a `place` written "A → B → C") is the route of a life in order. `build-tree-page.py` carries it whole as `route` when it starts at the drawn birth
+place and either ends at the recorded death place (three or more places) or, where no death place is drawn, has two or more places, none of which is then called the place of death
+(a mismatch of the first stop is listed in `tree.report.json` as `route_start_mismatch`, not drawn). A row may
 also carry `moves: [{"place", "y", "est", "g"}]`: the (approximate, when `est`) year a person arrived at a stop, and the grade of that statement (`lore`, `tree`, `doc`).
 A stop with no year is an undated arrival: the views list it, draw it dashed, and do not place the person on a map for the years between undated stops. Until 2 November 2026
 only the first and last place were drawn, and a father who went Senj, Zimbabwe, South Africa, Brisbane was drawn Senj to Brisbane. `scripts/check-propagation.py` now
@@ -110,4 +127,5 @@ to pass the dist checks (nav, pages, kit, living scan). To publish, decide where
 ## Sync with the skill
 
 `scripts/tree-page/` is the `family-tree-page` skill's code, vendored so CI and other sessions do not need `~/.claude`. The skill's copy is the
-master; `build_page.py --check` compares versions.
+master; `build_page.py --check` compares versions. The vendored copy is 1.4.0 with the place-of-death and exact-year rules of 1.7.5 ported into the template, the checker and
+this archive's own builder (`painted-lines.ext.html` is the skill's file as it stood); the rest of the later template changes are not here, and the version label says so.
