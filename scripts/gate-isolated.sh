@@ -204,15 +204,14 @@ python3 ../scripts/build-place-crosswalk.py --check | head -2
 # FINISHED, so a sampled book marked walked is worse than an unread one.
 # SPEAKS, because a page read and found empty leaves no citation behind it.
 ../scripts/check-walked.py | head -12
-# ESTATE: checkpages compares this archive's pages with its siblings', and «fewer than two
-# archives found» is «cannot run», which it reports with exit 0. From site/, ../.. is ~/Projects,
-# one level ABOVE the siblings (they live in ~/Projects/Family Projects, where this checkout is
-# a symlink), so this check printed «not run» and passed on every build until the 14 October
-# fault sweep noticed. It is told where the estate is when it exists; where it does not (a CI
-# runner, one repository) «not run» is the honest answer. --max-bespoke 0 is what package.json
-# already asked for — the 9 here was looser than the build it stands in for.
-ESTATE="../../Family Projects"; [ -d "$ESTATE" ] || ESTATE="../.."
-[ -f "$KIT/checkpages.py" ] && run pages python3 "$KIT/checkpages.py" --root . --estate "$ESTATE" --max-bespoke 0
+# ESTATE: checkpages compares this archive's pages with its siblings', and «fewer than two archives found» is «cannot run»,
+# which it reports with exit 0. For weeks it was pointed one folder too high and printed «not run» on every build; from a git
+# worktree it then failed on the other worktrees, or, pointed at the real folder, judged no page of ours and passed.
+# scripts/check-pages.py asks git where the main checkout is and judges THIS checkout under that name among its siblings; on a
+# CI runner (one repository) «not run» is still the honest answer. The second line makes an estate with a worktree in it and
+# requires a hand-drawn page to be caught there and in the main checkout.
+run pages     python3 ../scripts/check-pages.py --max-bespoke 0
+run pages-faults python3 ../scripts/check-pages.py --self-test
 # The checks package.json's build runs and this gate did not. A gate that stands in for the
 # build has to run what the build runs, or green here means less than green there.
 # sources: no ratchet means it can only fail when the list is missing — ten sources have no way to

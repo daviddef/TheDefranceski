@@ -232,7 +232,7 @@ def data_cases(D):
         lambda: Edit(SE, jedit(lambda o: rows(o).append(dict(src="zz sweep search", what="zz", when="16 Oct 2026", outcome="pending")))))
     add("places: a Croatian place pinned in the Philippines", "kit checkplaces", kit("checkplaces.py", "--data", "public/atlas-data.json"),
         lambda: Edit(os.path.join(SITE, "public/atlas-data.json"), lambda s: _pin_wrong(s)))
-    add("pages: a shared page rewritten by hand (bespoke count up)", "kit checkpages", kit("checkpages.py", "--root", ".", "--estate", "../../Family Projects", "--max-bespoke", "0"),
+    add("pages: a shared page rewritten by hand (bespoke count up)", "check-pages", ["python3", "../scripts/check-pages.py", "--max-bespoke", "0"],
         lambda: Edit(os.path.join(SITE, "src/pages/worklist.astro"), lambda s: '---\nimport Base from "../layouts/Base.astro";\n---\n<Base title="zz"><p>zz</p></Base>\n'))
     big = "[\n" + ",\n".join('  { n: "place %d", t: "a long descriptive string about a place and what happened there %d", href: "/x/%d/" }' % (i, i, i) for i in range(60)) + "\n]"
     add("inline: a list of 60 evidence rows inside a template", "kit checkinline", kit("checkinline.py", "--root", ".", "--max-inline", "2"),
