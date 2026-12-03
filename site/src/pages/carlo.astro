@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import { md, mdps, md as _md } from "../lib/md.js";
 import Rule from "../components/Rule.astro";
 import Plates from "../components/Plates.astro";
+import Lightbox from "../components/Lightbox.astro";
 import { u } from "../lib/url.js";
 import c from "../data/carlo.json";
 ---
@@ -45,4 +46,5 @@ import c from "../data/carlo.json";
   .life.is-key .body { border-left: 3px solid var(--terra, #a5442c); padding-left: 20px; margin-left: -20px; }
   @media (max-width: 680px) { .life { grid-template-columns: 1fr; } .life .yr { padding-top: 0; margin-bottom: 6px; } }
 </style>
+<Lightbox />
 </Base>

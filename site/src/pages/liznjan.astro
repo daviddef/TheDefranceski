@@ -10,6 +10,7 @@ import { u } from "../lib/url.js";
 import d from "../data/liznjan.json";
 import { mdHtml } from "../lib/md.js";
 import Plates from "../components/Plates.astro";
+import Lightbox from "../components/Lightbox.astro";
 ---
 <Base title="Ližnjan" eyebrow="Third of eighteen towns, and no page until now" dek={d.note}>
   <FamilyBand id="liznjan" />
@@ -195,4 +196,5 @@ import Plates from "../components/Plates.astro";
 </section>
 
 <Sources ids={["familysearch", "dapa", "dfcom"]} />
+<Lightbox />
 </Base>
