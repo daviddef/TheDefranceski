@@ -16,9 +16,9 @@ LOW = {"death_year", "atlas_place"}   # shown on the card, but alone they do not
 KINDS = {   # kind -> (order, short label); order puts the gaps that unlock most first
     "parents":      (1, "No parents recorded"),
     "parent_index": (2, "Parent link seen in an index only"),
-    "birth_year":   (3, "Birth year estimated"),
+    "birth_year":   (3, "Birth year estimated or approximate"),
     "birth_place":  (4, "Birth place borrowed from a relative"),
-    "death_year":   (5, "Death year estimated"),
+    "death_year":   (5, "Death year not recorded"),
     "spouse":       (6, "Children but no spouse recorded"),
     "atlas_place":  (7, "Place not in Record Atlas yet"),
 }
@@ -64,11 +64,11 @@ def gaps_for(p, byid, atlas):
         g.append({"kind": "parent_index", "text": "The link to the %s comes from an index entry, not a register page that has been read." % " and ".join(weak),
                   "look": look_for(bp, by, places, prov, regions=regions, want=("birth", "baptism", "rođeni", "born"))})
     if p.get("bye"):
-        g.append({"kind": "birth_year", "text": "The birth year (%s) is an estimate, not a recorded date." % by, "look": look_for(bp, by, places, prov, regions=regions, want=("birth", "baptism", "rođeni", "born"))})
+        g.append({"kind": "birth_year", "text": "The birth year (%s) is estimated or approximate, not a recorded date." % by, "look": look_for(bp, by, places, prov, regions=regions, want=("birth", "baptism", "rođeni", "born"))})
     if p.get("bpe"):
         g.append({"kind": "birth_place", "text": "The birth place (%s) is borrowed from a relative." % bp, "look": []})
     if p.get("dye") and p.get("dy") is not None:
-        g.append({"kind": "death_year", "text": "The death year (%s) is an estimate." % p["dy"],
+        g.append({"kind": "death_year", "text": "No death year is recorded.",
                   "look": look_for(p.get("dp") or bp, p["dy"], places, prov, regions=regions, want=("death", "burial", "umrli", "died"))})
     if p["kids"] and not p["spouse"]:
         g.append({"kind": "spouse", "text": "Has children recorded but no spouse.", "look": look_for(bp, by, places, prov, regions=regions, want=("marriage", "vjenčani", "matrimon"))})

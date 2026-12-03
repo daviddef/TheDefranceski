@@ -294,6 +294,13 @@ const THREADS = FAM ? ancestryOf(TREE_BY, r.pid, { ...ORIGIN, go: "Back to Carni
 const elsewhere = (n) => { const o = n && n.id && otherArchives[n.id]; if (o) Object.assign(n, { href: o.href, external: true, site: o.site }); };
 if (FAM) { for (const list of [FAM.parents, FAM.grand, FAM.siblings, FAM.children, FAM.spouses]) list.forEach(elsewhere);
   for (const t of THREADS) { elsewhere(t.parent); elsewhere(t.earliest); t.between.forEach(elsewhere); } }
+/* The tree data marks a death year that is not recorded (`dye`, the year is only an estimate) or is approximate (`dya`); the kit's card writes either as a plain or
+   «c.» year. A year that is not recorded is shown as «?», and an approximate one with «c.». Only a card that already shows dates is touched, so a living
+   relative stays a name; TREE_BY keeps its years, which the kit's living rule reads. */
+const years = (n) => { const q = n && n.id && TREE_BY[n.id]; if (!q || !n.dates || !(q.dye || q.dya)) return;
+  n.dates = [q.by ? (q.bye ? "c. " : "") + q.by : "", q.dye ? "?" : "c. " + q.dy].filter(Boolean).join(" \u2013 "); };
+if (FAM) { for (const list of [[FAM.self], FAM.parents, FAM.grand, FAM.siblings, FAM.children, FAM.spouses]) list.forEach(years);
+  for (const t of THREADS) { years(t.parent); years(t.earliest); t.between.forEach(years); } }
 /* the mark on each card: what this archive holds for that person (from their own roster row), and, where the archive has tested the link
    to this person, what the link rests on (family-links.json). Someone with no roster row of their own has no mark. */
 const ROW_OF = Object.fromEntries(roster.rows.filter((x) => x.pid).map((x) => [x.pid, x]));
