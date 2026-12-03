@@ -20,7 +20,8 @@ const K = {
 <Changes u={u} days={c.days.map(d => ({
   when: d.when,
   entries: d.rows.map(r => ({
-    title: r.what,
+    /* the kit prints a title as HTML; 103 of these carry **bold** or [a link](/path/), which printed as literal symbols (4 Dec 2026) */
+    title: mdHtml(r.what),
     kind: (K[r.kind] || K.search)[0],
     did: mdHtml(r.text),
     src: r.src ? mdHtml(r.src) : "",
