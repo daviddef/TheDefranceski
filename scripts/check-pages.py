@@ -65,6 +65,11 @@ def self_test():
         with open(os.path.join(d, "sources.astro"), "w", encoding="utf-8") as f:
             f.write(body)
 
+    def config(checkout, host):
+        # the kit (#49) names an archive by the `site:` address in its astro.config, not by its folder
+        with open(os.path.join(checkout, "site", "astro.config.mjs"), "w", encoding="utf-8") as f:
+            f.write("export default {\n  site: 'https://%s',\n  base: '/',\n};\n" % host)
+
     def git(where, *a):
         subprocess.run(["git", "-C", where, "-c", "user.name=t", "-c", "user.email=t@example.invalid",
                         "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", *a],
@@ -73,9 +78,15 @@ def self_test():
     wrong = []
     with tempfile.TemporaryDirectory() as d:
         mine = os.path.join(d, "estate", "Mine")
-        for sib in ("One", "Two"):
-            page(os.path.join(d, "estate", sib), kit)
+        for sib, host in (("One", "falco.defranceski.com"), ("Two", "booyzen.defranceski.com")):
+            here = os.path.join(d, "estate", sib)
+            page(here, kit)
+            config(here, host)
+            # siblings are read as committed, so each is a repository with one commit
+            for step in (("init", "-q"), ("add", "-A"), ("commit", "-qm", "t")):
+                git(here, *step)
         page(mine, kit)
+        config(mine, "archive.defranceski.com")
         git(mine, "init", "-q")
         git(mine, "add", "-A")
         git(mine, "commit", "-qm", "t")
@@ -98,6 +109,7 @@ def self_test():
         want("and a good worktree is judged on its own pages", wt, 0, "every shared page drawn by the kit")
         alone = os.path.join(d, "runner", "Mine")
         page(alone, hand)
+        config(alone, "archive.defranceski.com")
         git(alone, "init", "-q")
         want("one checkout with no siblings is «not run»", alone, 0, "not run")
     for w in wrong:
