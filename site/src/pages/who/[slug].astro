@@ -99,6 +99,32 @@ const shownFacts = (p.facts || []).filter(f => bearers.length <= 1 || (f[0] !== 
 const byPage = {};
 for (const h of p.hits) { (byPage[h.title] ||= { page: h.page, hits: [] }).hits.push(h); }
 const groups = Object.entries(byPage);
+
+/* WHERE THE NAME IS WRITTEN ABOUT, IN THREE KINDS OF PAGE (4 December 2026).
+ * This section was one box per page that mentions the name, in the order the files are read: 35 of them on a common name, each a
+ * run of text cut from the page with nothing to click, so the pages that tell a family's story, the lists everybody is in and the
+ * archive's own logs all looked alike. Now the pages that WRITE about the name come first, with a sentence or two each; the lists
+ * that merely include it follow as links; the working pages (logs, worklist, corrections) are folded away. */
+const HOUSE = new Set(["/", "/about/", "/archive/", "/worklist/", "/changes/", "/corrections/", "/errands/", "/open-questions/", "/method/",
+  "/sources/", "/contents/", "/story/", "/your-name/", "/name/", "/findmypast/", "/dna/", "/parish-books/", "/snapshots/", "/whats-new/", "/searched/"]);
+const LISTS = new Set(["/lives/", "/register/", "/tree/", "/bloodline/", "/map/", "/burials/", "/marriages/", "/households/", "/people/",
+  "/live-tree/", "/undigitised/", "/explorer/", "/timeline/", "/namesakes/", "/direct-line/", "/gallery/", "/lines/"]);
+const kindOf = (h) => (HOUSE.has(h) ? "house" : LISTS.has(h) ? "list" : "story");
+const quotes = {};
+for (const h of p.hits) (quotes[h.page] ||= []).push(tidyHit(h.text));
+const seenHref = new Set();
+const written = { story: [], list: [], house: [] };
+for (const x of p.pages) {
+  if (seenHref.has(x.h)) continue;
+  seenHref.add(x.h);
+  written[kindOf(x.h)].push({ h: x.h, t: x.t, q: (quotes[x.h] || []).filter(Boolean).slice(0, 2) });
+}
+written.story.sort((a, b) => b.q.length - a.q.length);
+const needleName = String(p.name || "").replace(/\s*\(.*?\)\s*/g, " ").trim();
+const nameRe = needleName.length > 4 ? new RegExp("(" + needleName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi") : null;
+const emph = (t) => (nameRe ? t.split(nameRe) : [t]);
+/* a link to the page that scrolls to where the name is, in the browsers that support it (the rest simply open the page) */
+const spot = (h) => u(h) + "#:~:text=" + encodeURIComponent(needleName.length > 4 ? needleName : p.name);
 const art = Object.fromEntries(artsrc.map(a => [a.id, a]));
 import { placeSlugs, slugify } from "../../lib/exists.js";
 
@@ -469,11 +495,6 @@ const pdata = pics.map(a => ({ id: a.id, title: a.desc || a.file.replace(/^File:
     in this archive they share this page, and it is for the reader to keep them apart — the surrounding text
     usually makes it obvious. Nothing here is new evidence; it is the same evidence, brought together.
   </div>
-  {p.pages.length > 0 && (
-    <p class="prose" style="margin-top:20px">
-      Appears on: {p.pages.map((x, i) => (<>{i > 0 ? " · " : ""}<a href={u(x.h)}>{x.t}</a></>))}
-    </p>
-  )}
 </section>
 
 {(p.records && p.records.length > 0) && (
@@ -503,15 +524,42 @@ const pdata = pics.map(a => ({ id: a.id, title: a.desc || a.file.replace(/^File:
 </section>
 )}
 
-{groups.map(([title, g]) => (
-<Rule name="arrows" />
-  <section class="blk">
-    <h2>{g.page ? <a href={u(g.page)}>{title}</a> : title}</h2>
-    <div style="margin-top:16px;display:flex;flex-direction:column;gap:14px">
-      {g.hits.map(h => tidyHit(h.text)).filter(Boolean).map(t => (<div class="one"><p style="font-size:14px;line-height:1.65">…{t}…</p></div>))}
+{(written.story.length + written.list.length + written.house.length) > 0 && (
+<Rule name="arrows" label="Where this name is written about" />
+<section class="blk wh">
+  <h2>Where this name is written about</h2>
+  <p class="wh-lede">
+    {written.story.length + written.list.length + written.house.length} page{(written.story.length + written.list.length + written.house.length) === 1 ? "" : "s"} of the archive
+    {written.story.length > 0 ? <> — {written.story.length} that write{written.story.length === 1 ? "s" : ""} about it, first</> : null}{written.list.length > 0 ? <>, then {written.list.length} list{written.list.length === 1 ? "" : "s"} it is in</> : null}{written.house.length > 0 ? <>, and {written.house.length} of the archive&#8217;s own working page{written.house.length === 1 ? "" : "s"}</> : null}.
+  </p>
+  {written.story.length > 0 && (
+    <ul class="wh-stories">
+      {written.story.map(x => (
+        <li class="wh-item">
+          <h3><a href={spot(x.h)}>{x.t}</a></h3>
+          {x.q.map(t => (<p class="wh-ex">{emph(t).map((seg, k) => (k % 2 ? <strong>{seg}</strong> : seg))}</p>))}
+        </li>
+      ))}
+    </ul>
+  )}
+  {written.list.length > 0 && (
+    <div class="wh-group">
+      <h3 class="wh-h">Lists and indexes it is in</h3>
+      <ul class="wh-chips">
+        {written.list.map(x => (<li><a href={spot(x.h)}>{x.t}</a></li>))}
+      </ul>
     </div>
-  </section>
-))}
+  )}
+  {written.house.length > 0 && (
+    <details class="wh-group wh-fold">
+      <summary>The archive&#8217;s working pages that mention it ({written.house.length})</summary>
+      <ul class="wh-chips">
+        {written.house.map(x => (<li><a href={spot(x.h)}>{x.t}</a></li>))}
+      </ul>
+    </details>
+  )}
+</section>
+)}
 <Rule name="pomegranate" />
 
 <section class="blk">
@@ -523,6 +571,22 @@ const pdata = pics.map(a => ({ id: a.id, title: a.desc || a.file.replace(/^File:
 </Base>
 
 <style>
+  .wh h2 { margin: 0 0 8px; }
+  .wh-lede { margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: var(--ink-2, #555); max-width: 74ch; }
+  .wh-stories { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; }
+  .wh-item { margin: 0; padding: 14px 16px 12px; border: 1px solid var(--rule, #dcd6cc); border-top: 3px solid var(--accent, #8a5a3b);
+             border-radius: 3px; background: var(--panel, transparent); min-width: 0; }
+  .wh-item h3 { margin: 0 0 6px; font-size: 18px; line-height: 1.3; }
+  .wh-ex { margin: 8px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--ink-2, #444); overflow-wrap: anywhere; }
+  .wh-ex strong { color: var(--ink, #222); font-weight: 600; }
+  .wh-group { margin-top: 22px; }
+  .wh-h, .wh-fold summary { margin: 0 0 10px; font-size: 11.5px; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3, #777); font-weight: 600; }
+  .wh-fold summary { cursor: pointer; }
+  .wh-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .wh-chips li { margin: 0; }
+  .wh-chips a { display: inline-block; padding: 5px 11px; border: 1px solid var(--rule, #dcd6cc); border-radius: 999px; font-size: 14px; line-height: 1.3; text-decoration: none; }
+  .wh-chips a:hover { border-color: var(--accent, #8a5a3b); }
+  @media (max-width: 760px) { .wh-stories { grid-template-columns: minmax(0, 1fr); } }
   .mt { border: 1px solid var(--rule, #dcd6cc); border-radius: 3px; padding: 4px 0; margin-top: 14px; }
   .mt.chain { border-left: 3px solid var(--ochre, #8a7f5c); }
   .mt-head { padding: 10px 16px 4px; font-size: 12px; letter-spacing: .04em; opacity: .72; }

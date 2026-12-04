@@ -61,7 +61,10 @@ for f in glob.glob(os.path.join(PAGES, "**", "*.astro"), recursive=True):
     href = href.replace("/index", "") or "/"
     if not href.endswith("/"): href += "/"
     src = open(f, encoding="utf-8").read()
-    m = re.search(r'title=\{?["\`]([^"\`]{2,80})["\`]', src)
+    # THE PAGE'S TITLE IS THE ONE ON ITS <Base> TAG. It used to be the first `title=` anywhere in the file, which on /story/
+    # is a link's tooltip, «${markTitle[p.g]}: ${p.why}», printed on 35 name pages as the name of a page (4 December 2026).
+    bm = re.search(r'<Base\b[^>]*?\btitle=\{?["\`]([^"\`{}$]{2,80})["\`]', src, re.S)
+    m = bm or re.search(r'title=\{?["\`]([^"\`{}$]{2,80})["\`]', src)
     title = m.group(1) if m else href.strip("/").replace("-", " ").title() or "Home"
     for dm in re.finditer(r'from\s+["\'][^"\']*data/([a-z0-9_-]+)\.json["\']', src):
         route_of.setdefault(dm.group(1), (href, title))
@@ -79,6 +82,47 @@ TABULAR = {"households", "explorer", "roster", "fsrecords", "registers", "sweep"
            "tree", "names", "givennames", "atlas", "searched", "eleven", "arrivals",
            "lineages", "onename", "parishmap", "parishbooks", "library", "sources"}
 blobs = {}
+leaves = {}
+
+_ROWLIKE = re.compile(r"\s,\s[a-z]{2,12}:\s")
+
+def _leaves(x, out=None):
+    """Every string of a data file, in order. A quotation is taken from ONE of these, never across two."""
+    out = [] if out is None else out
+    if isinstance(x, str):
+        # a string that is a table row run together («, id: 6VYQ-7DJZ , name: Albin …») is data, not a sentence to quote
+        if len(x) >= 20 and len(_ROWLIKE.findall(x)) < 2: out.append(x)
+    elif isinstance(x, dict):
+        for v in x.values(): _leaves(v, out)
+    elif isinstance(x, (list, tuple)):
+        for v in x: _leaves(v, out)
+    return out
+
+_STOP = re.compile(r"(?<=[.!?\u00bb])\s+(?=[A-Z0-9\u00ab\"\u201c\u2318\u26a0\u2b50*])|\n+")
+
+def sentence_around(text, i, n, before=170, after=230):
+    """The sentence (or part of one) of `text` that holds text[i:i+n], whole words, at most ~400 characters."""
+    a = 0
+    for m in _STOP.finditer(text, 0, i):
+        a = m.end()
+    if i - a > before:
+        a = text.rfind(" ", 0, i - before) + 1 or a
+        a = max(a, i - before - 30)
+    b = len(text)
+    m = _STOP.search(text, i + n)
+    if m: b = m.start()
+    if b - (i + n) > after:
+        b = text.find(" ", i + n + after)
+        b = len(text) if b < 0 else b
+    return text[a:b]
+
+def _tidy_cut(t):
+    """plain() text of a cut that may start or end inside markdown: drop the stump of a link or a bracket."""
+    t = re.sub(r"^[^\[\]]{0,60}\]\([^)]*\)\s*", "", t)
+    t = re.sub(r"\s*\[[^\]]{0,80}$", "", t)
+    t = re.sub(r"\s*\]\([^)]*$", "", t)
+    return t.strip(" ,;:\u00b7-")
+
 for f in sorted(glob.glob(os.path.join(DATA, "*.json"))):
     name = os.path.basename(f)[:-5]
     if name in SKIP or name not in route_of:
@@ -93,6 +137,7 @@ for f in sorted(glob.glob(os.path.join(DATA, "*.json"))):
                     for k in ("state", "owner", "since"):
                         row.pop(k, None)
         blobs[name] = json.dumps(data, ensure_ascii=False)
+        leaves[name] = _leaves(data)
     except Exception:
         pass
 
@@ -906,30 +951,48 @@ by_slug = {}
 for r in roster["rows"]:
     by_slug.setdefault(slugify(r["name"]), []).append(r)
 
-for slug, rows in by_slug.items():
-    name = rows[0]["name"]
-    needle = re.sub(r"\s*\(.*?\)\s*", "", name).strip()
-    if len(needle) < 5:
-        continue
+def gather(needle, all_living=False):
+    """Every data file that holds the name: the quotations (one field's own sentence each), the page list, the mention count."""
     hits, pages = [], []
+    n_mentions = 0
     # A name page whose every bearer is living quotes nothing: the standard (16 October
     # 2026) lets a living person show a name, relationships and a town and country, and
     # a quotation of every page that mentions them is neither. The page keeps its facts.
-    _all_living = all(r.get("living") for r in rows)
-    for dataname, blob in ({} if _all_living else blobs).items():
+    for dataname, blob in ({} if all_living else blobs).items():
         href, title = route_of[dataname]
         if dataname in TABULAR:
             if needle in blob and not any(pp["h"] == href for pp in pages):
                 pages.append({"h": href, "t": title})
             continue
-        for m in re.finditer(re.escape(needle), blob):
-            a, b = max(0, m.start() - 260), min(len(blob), m.end() + 260)
-            snip = plain(blob[a:b])
-            snip = " ".join(snip.split(" ")[1:-1]) if len(snip.split(" ")) > 6 else snip
-            hits.append({"page": href, "title": title, "text": snip})
-            if len(hits) >= 24: break
-        if any(h["page"] == href for h in hits) and not any(p["h"] == href for p in pages):
+        # A QUOTATION IS ONE FIELD'S OWN SENTENCE (4 December 2026). It was a 520-character window cut out of the file's JSON, so it ran
+        # across fields and printed a contents list, a log line and a caption as one run («...and the name still at Mione in 1939.
+        # Where it begins /istri Every Town in Istria...»). The page still lists every file the name is in; a field too short to say
+        # anything beside the name (a heading, a label) is counted and not quoted.
+        seen, per_page, mentions = set(), 0, 0
+        for leaf in leaves.get(dataname, ()):
+            i = leaf.find(needle)
+            while i != -1:
+                mentions += 1
+                snip = _tidy_cut(plain(sentence_around(leaf, i, len(needle))))
+                key = snip[:80].lower()
+                if len(snip) >= 48 and needle.lower() in snip.lower() and key not in seen and per_page < 3:
+                    seen.add(key); per_page += 1
+                    hits.append({"page": href, "title": title, "text": snip})
+                i = leaf.find(needle, i + len(needle))
+                if mentions >= 24: break
+            if mentions >= 24: break
+        if (mentions or needle in blob) and not any(pp["h"] == href for pp in pages):
             pages.append({"h": href, "t": title})
+        n_mentions += mentions
+    return hits, pages, n_mentions
+
+for slug, rows in by_slug.items():
+    name = rows[0]["name"]
+    needle = re.sub(r"\s*\(.*?\)\s*", "", name).strip()
+    if len(needle) < 5:
+        continue
+    _all_living = all(r.get("living") for r in rows)
+    hits, pages, n_mentions = gather(needle, _all_living)
     facts = []
     r0 = rows[0]
     yrs = "–".join([str(r0["b"]) if r0.get("b") else "", str(r0["d"]) if r0.get("d") else ""]).strip("–")
@@ -960,7 +1023,7 @@ for slug, rows in by_slug.items():
     if srcs and not _all_living: facts.append(["Found in", " · ".join(srcs)])
     notes = [r["note"] for r in rows if r.get("note") and not r.get("living")]
     people[slug] = {
-        "name": name, "slug": slug, "n": len(hits) or len(rows),
+        "name": name, "slug": slug, "n": n_mentions or len(hits) or len(rows),
         "pages": pages or [{"h": r0.get("href") or "/people/", "t": "Everyone"}],
         "hits": hits,
         "facts": facts,
@@ -1066,6 +1129,14 @@ for slug, p in old.get("people", {}).items():
         p.setdefault("tree", mini_tree(p.get("name"))); p.setdefault("chain", chain_tree(p.get("name")))
         p["adjacent"] = adjacent_name(p.get("name"))
         p["roster"] = False
+        # Its quotations are gathered again, by the same one-field-one-sentence rule: the ones it carried were cut from the
+        # file's JSON by an older window and printed table rows run together («, id: 6VYQ-7DJZ , name: Albin …»).
+        _nd = re.sub(r"\s*\(.*?\)\s*", "", p.get("name") or "").strip()
+        if len(_nd) >= 5:
+            _h, _pg, _n = gather(_nd)
+            p["hits"] = _h
+            if _pg: p["pages"] = _pg
+            p["n"] = _n or len(_h) or p.get("n", 0)
         # A carried-over page keeps hit snippets built by an OLDER plain(),
         # so a fix to plain() never reaches it. One of these 210 was still
         # printing «|---|---|» on /who/catharina-defranceschi/ after the

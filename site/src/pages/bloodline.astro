@@ -130,18 +130,10 @@ const kids = nodes.reduce((s, n) => s + n.children.length, 0);
     {big.length} families of three or more; the largest holds <strong>{comps[0].length}</strong>.
     The rest stand alone — not because they are unrelated, but because the register that would join
     them has not been read.</p>
+    <p class="cap">Searching by surname: these registers say <b>Defranceschi</b> and <b>De Franceschi</b> far more
+    often than Defranceski — <b>Franceschi</b> finds every one of them.</p>
   </section>
 
-  <div class="bl-ctl">
-    <label for="who">Choose a person</label>
-    <input id="who" type="search" placeholder="A name, or just a surname — Franceschi, Pietro, Bonetta…" autocomplete="off" />
-    <p id="bl-none" class="cap" hidden>Nobody of that name is drawn here — and if you were looking
-      for someone alive, they are here — carried by <b>name and nothing else</b>, no dates and no
-      detail, which is the rule across all seven archives. <a href={u("/about/")}>How that works →</a><br />
-      If it was somebody long dead, it may be the spelling. These registers say
-      <b>Defranceschi</b> and <b>De Franceschi</b> far more often than Defranceski —
-      <b>Franceschi</b> finds every one of them.</p>
-  </div>
 
   <Bloodline people={people} start={start} total={Object.keys(linked).length} />
 
