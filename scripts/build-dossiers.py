@@ -84,11 +84,14 @@ TABULAR = {"households", "explorer", "roster", "fsrecords", "registers", "sweep"
 blobs = {}
 leaves = {}
 
+_ROWLIKE = re.compile(r"\s,\s[a-z]{2,12}:\s")
+
 def _leaves(x, out=None):
     """Every string of a data file, in order. A quotation is taken from ONE of these, never across two."""
     out = [] if out is None else out
     if isinstance(x, str):
-        if len(x) >= 20: out.append(x)
+        # a string that is a table row run together («, id: 6VYQ-7DJZ , name: Albin …») is data, not a sentence to quote
+        if len(x) >= 20 and len(_ROWLIKE.findall(x)) < 2: out.append(x)
     elif isinstance(x, dict):
         for v in x.values(): _leaves(v, out)
     elif isinstance(x, (list, tuple)):
@@ -948,18 +951,14 @@ by_slug = {}
 for r in roster["rows"]:
     by_slug.setdefault(slugify(r["name"]), []).append(r)
 
-for slug, rows in by_slug.items():
-    name = rows[0]["name"]
-    needle = re.sub(r"\s*\(.*?\)\s*", "", name).strip()
-    if len(needle) < 5:
-        continue
+def gather(needle, all_living=False):
+    """Every data file that holds the name: the quotations (one field's own sentence each), the page list, the mention count."""
     hits, pages = [], []
     n_mentions = 0
     # A name page whose every bearer is living quotes nothing: the standard (16 October
     # 2026) lets a living person show a name, relationships and a town and country, and
     # a quotation of every page that mentions them is neither. The page keeps its facts.
-    _all_living = all(r.get("living") for r in rows)
-    for dataname, blob in ({} if _all_living else blobs).items():
+    for dataname, blob in ({} if all_living else blobs).items():
         href, title = route_of[dataname]
         if dataname in TABULAR:
             if needle in blob and not any(pp["h"] == href for pp in pages):
@@ -985,6 +984,15 @@ for slug, rows in by_slug.items():
         if (mentions or needle in blob) and not any(pp["h"] == href for pp in pages):
             pages.append({"h": href, "t": title})
         n_mentions += mentions
+    return hits, pages, n_mentions
+
+for slug, rows in by_slug.items():
+    name = rows[0]["name"]
+    needle = re.sub(r"\s*\(.*?\)\s*", "", name).strip()
+    if len(needle) < 5:
+        continue
+    _all_living = all(r.get("living") for r in rows)
+    hits, pages, n_mentions = gather(needle, _all_living)
     facts = []
     r0 = rows[0]
     yrs = "–".join([str(r0["b"]) if r0.get("b") else "", str(r0["d"]) if r0.get("d") else ""]).strip("–")
@@ -1121,6 +1129,14 @@ for slug, p in old.get("people", {}).items():
         p.setdefault("tree", mini_tree(p.get("name"))); p.setdefault("chain", chain_tree(p.get("name")))
         p["adjacent"] = adjacent_name(p.get("name"))
         p["roster"] = False
+        # Its quotations are gathered again, by the same one-field-one-sentence rule: the ones it carried were cut from the
+        # file's JSON by an older window and printed table rows run together («, id: 6VYQ-7DJZ , name: Albin …»).
+        _nd = re.sub(r"\s*\(.*?\)\s*", "", p.get("name") or "").strip()
+        if len(_nd) >= 5:
+            _h, _pg, _n = gather(_nd)
+            p["hits"] = _h
+            if _pg: p["pages"] = _pg
+            p["n"] = _n or len(_h) or p.get("n", 0)
         # A carried-over page keeps hit snippets built by an OLDER plain(),
         # so a fix to plain() never reaches it. One of these 210 was still
         # printing «|---|---|» on /who/catharina-defranceschi/ after the
