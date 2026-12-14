@@ -825,6 +825,15 @@ header.site nav.topnav{display:flex;align-items:center;gap:1px;flex-wrap:nowrap}
 /* the Research menu (12 Nov 2026, menu trial): three groups side by side, a heading that links to the group's own page, and plain
    sub-labels inside a group. It is the last menu in the bar, so its panel opens leftwards and never runs off the right edge. */
 .topnav .panel.wide{left:auto;right:0;display:grid;grid-template-columns:repeat(3,minmax(190px,1fr));gap:4px 14px;min-width:min(720px,92vw);padding:12px}
+/* 14 Dec 2026: a wide panel hangs from the header bar, not from its own button. It was pinned to the right edge of its button and opened
+   leftwards, which only fits the last menu in the bar. People and Places & families sit further left, so on an iPad in landscape and on a
+   13-inch laptop (1181px to about 1550px wide) their panels ran up to 230px off the left edge of the screen. Only where the inline bar shows
+   (the Menu button takes over at 1180px), so the phone header is untouched. 28px is the header's side padding. */
+@media (min-width:1181px){
+  .sitein{position:relative}
+  .topnav details.menu:has(>.panel.wide:not(.w2)){position:static}
+  .topnav .panel.wide:not(.w2){top:calc(100% + 4px);left:auto;right:28px}
+}
 .topnav .panel .pg{display:flex;flex-direction:column;min-width:0}
 .topnav .panel a.ph{font-weight:600;color:var(--ink);letter-spacing:.01em;border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
 .topnav .panel .ps{font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding:11px 11px 3px}
