@@ -39,7 +39,7 @@ export const NAMED_FAMILIES = [
 
 export const MENU = [
   ["Start", [
-    ["/", "Home"], ["/story/", "Start with the story"], ["/about/", "About"],
+    ["/", "Home"], ["/story/", "The story"], ["/about/", "About"],
   ]],
   ["Our line", [
     { head: "The line", items: [
