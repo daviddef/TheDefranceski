@@ -851,10 +851,20 @@ header.site nav.topnav a.findbtn{padding:8px 15px;border-bottom:0;flex:0 0 auto}
   background:none;border:1px solid var(--rule-strong);border-radius:999px;padding:7px 14px;
   color:var(--ink);cursor:pointer}
 /* Tree Canvas (16 Nov 2026): the same round orange button as the Record Atlas header, at the end of the icon group (estate spec, all eight archives alike). */
-header.site nav.topnav a.canvasbtn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;flex:none;margin-left:3px;
+header.site nav.topnav .canvasbtn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;flex:none;margin-left:3px;
   border:1px solid #D9822B;border-radius:50%;background:#D9822B;color:#fff;text-decoration:none;line-height:1}
-header.site nav.topnav a.canvasbtn:hover,header.site nav.topnav a.canvasbtn:focus-visible{background:#C4721F;border-color:#C4721F;color:#fff}
-header.site nav.topnav a.canvasbtn:focus-visible{outline:2px solid #C4721F;outline-offset:2px}
+header.site nav.topnav .canvasbtn:hover,header.site nav.topnav .canvasbtn:focus-visible{background:#C4721F;border-color:#C4721F;color:#fff}
+header.site nav.topnav .canvasbtn:focus-visible{outline:2px solid #C4721F;outline-offset:2px}
+/* the tree tools menu (15 Dec 2026): the orange button opens a small panel with the four places a tree can be opened, each a direct link into the Atlas's canvas. It is a .menu, so the header's own script opens and closes it with the others. */
+.topnav .toolsmenu summary{padding:0;border:1px solid #D9822B}
+.topnav .toolsmenu summary::after{display:none}
+.topnav .toolsmenu summary.canvasbtn:hover,.topnav .toolsmenu[open] summary.canvasbtn{color:#fff;background:#C4721F;border-color:#C4721F}
+.topnav .panel.tools{left:auto;right:0;min-width:250px}
+.topnav .panel.tools a{display:grid;gap:1px;white-space:normal;padding:8px 11px 8px 26px;position:relative}
+.topnav .panel.tools a b{font-weight:600;color:var(--ink)}
+.topnav .panel.tools a small{font-size:12px;color:var(--ink-3)}
+.topnav .panel.tools a::before{content:"";position:absolute;left:10px;top:14px;width:9px;height:9px;border-radius:50%;background:#C4721F}
+.topnav .panel.tools a.t-compass::before{background:#2E62B0} .topnav .panel.tools a.t-orbit::before{background:#6B4FC8} .topnav .panel.tools a.t-atlas::before{background:#3F8A33}
 .drawer{border-top:1px solid var(--rule);background:var(--panel);padding:16px 0 22px;max-height:70vh;overflow:auto}
 .drawer .dgrp{padding:10px 0;border-bottom:1px solid var(--rule)}
 .drawer .dgrp:last-child{border-bottom:0}
