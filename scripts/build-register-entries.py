@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Build site/src/data/register-entries.json from the triage files (one entry per CONFIRMED / CORRECTED hit).
+
+Source: _scans/_reads/triage/*.md, written by the triage pass (every hit settled on the original image).
+Lines look like:  HIT <WP>_<chunk> #n | image NNNN L/R | VERDICT | spelling | event | date | page, entry | names | notes
+Only CONFIRMED / CORRECTED hits become entries (status "confirmed"); UNREADABLE ones are counted as unsettled; LOOKALIKE and
+DUPLICATE are dropped. A reader lead that was never triaged is never published.
+Only forms of the name (Defranceschi, De Franceschi, da Franceschi, Defrancesco ...) are written: house bynames, Franceski and look-alikes are not.
+Living rule: no entry dated at or after the living cutoff (this year - 80) is written.
+Run:  python3 -I scripts/build-register-entries.py [--scans DIR] [--check]
+"""
+import sys, os, re, json, glob, datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+OUT = os.path.join(ROOT, 'site/src/data/register-entries.json')
+SCANS = os.path.expanduser('/Volumes/DJ - Crucial - 4TB-SSD/Claude Projects/Family Projects/_scans')
+if '--scans' in sys.argv: SCANS = sys.argv[sys.argv.index('--scans') + 1]
+CUTOFF = datetime.date.today().year - 80
+MONTHS = {'jan':1,'gen':1,'feb':2,'mar':3,'apr':4,'mag':5,'may':5,'jun':6,'giu':6,'jul':7,'lug':7,'aug':8,'ago':8,'sep':9,'sept':9,'set':9,
+          'oct':10,'ott':10,'nov':11,'dec':12,'dic':12,'8bris':10,'9bris':11,'xbris':12,'7bris':9,'7bre':9,'8bre':10,'9bre':11,'xbre':12,'10bre':12}
+ROLES = ['child','father','mother','groom','bride','deceased','godfather','godmother','patrini','patrinus','godparents','godparent','witnesses','witness',
+         'baptiser','baptised by','buried by','priest','parochus','midwife','husband','wife','widow','widower','son','daughter']
+
+def iso(d):
+    y = re.search(r'\b(1[5-9]\d\d)\b', d or '')
+    if not y: return None, None
+    yr = int(y.group(1)); m = None; dd = None
+    for tok in re.findall(r"[A-Za-z0-9]+", d):
+        t = tok.lower()
+        if t in MONTHS or t[:3] in MONTHS:
+            m = MONTHS.get(t) or MONTHS.get(t[:3]); break
+    dm = re.search(r'\b(\d{1,2})\b', re.sub(r'\b1[5-9]\d\d\b', '', d))
+    if dm: dd = int(dm.group(1))
+    s = f'{yr:04d}'
+    if m: s += f'-{m:02d}'
+    if m and dd and 1 <= dd <= 31: s += f'-{dd:02d}'
+    return yr, s
+
+def people(txt):
+    out = []
+    for part in re.split(r';\s*', txt or ''):
+        part = part.strip()
+        if not part: continue
+        role = ''; name = part
+        low = part.lower()
+        for r in sorted(ROLES, key=len, reverse=True):
+            if low.startswith(r + ' '):
+                role = r; name = part[len(r):].strip(); break
+        out.append({'role': role or 'named', 'name': re.sub(r'\s+', ' ', name).strip(' .')})
+    return out
+
+def volumes():
+    q = json.load(open(os.path.join(SCANS, '_plans/defranceski-queue.json')))
+    v = {}
+    for g in q['groups']:
+        for x in g['list']: v[x['waypoint']] = x
+    return v
+
+def main():
+    vols = volumes()
+    try: places = {p['slug']: p['name'] for p in json.load(open(os.path.join(ROOT, 'site/src/data/places.json')))}
+    except Exception: places = {}
+    entries, volout, unsettled = [], {}, {}
+    for f in sorted(glob.glob(os.path.join(SCANS, '_reads/triage/*.md'))):
+        txt = open(f).read()
+        if 'TRIAGE COMPLETE: yes' not in txt:
+            print('skip (not complete):', os.path.basename(f)); continue
+        for line in txt.splitlines():
+            if not line.startswith('HIT '): continue
+            c = [s.strip() for s in line.split(' | ')]
+            if len(c) < 8: print('short line', line[:80]); continue
+            m = re.match(r'HIT (\S+?)_(\d+) #(\d+)', c[0]); im = re.match(r'image (\d+)\s*([LR])?', c[1])
+            if not (m and im): print('bad head', c[0], c[1]); continue
+            wp, chunk, n = m.group(1), m.group(2), m.group(3); image = int(im.group(1)); side = im.group(2) or ''
+            verdict = c[2].split()[0].rstrip(',;').upper()
+            if verdict == 'UNREADABLE': unsettled[wp] = unsettled.get(wp, 0) + 1
+            if verdict not in ('CONFIRMED', 'CORRECTED'): continue
+            form = re.sub(r'^"|"$', '', c[3].split(' (')[0]).replace(' / ', '').strip('"')
+            if not re.search(r'franc[eao]s?c|defranc|de franc', form, re.I) or re.search(r'francesk|calan', form, re.I): continue
+            yr, d_iso = iso(c[5])
+            if yr is None or yr >= CUTOFF: continue
+            pg = re.search(r'page\s+([\w/ ]+?)(?:,|$)', c[6]); en = re.search(r'entry\s+(\w+)', c[6])
+            v = vols.get(wp, {}); parish = v.get('parish', ''); arks = None
+            try: arks = json.load(open(os.path.join(SCANS, wp, 'arks.json')))
+            except Exception: pass
+            ark = arks[image - 1] if arks and 0 < image <= len(arks) else None
+            grade = 'doc'
+            entries.append({
+                'id': f'{wp}-{chunk}-{n}', 'wp': wp, 'image': image, 'side': side,
+                'event': (c[4].split()[0].lower() if c[4] else 'entry'),
+                'date': re.sub(r'\s*[(,].*', '', c[5]).strip(), 'date_iso': d_iso, 'year': yr,
+                'form': form,
+                'page': pg.group(1).strip() if pg else '', 'entry': en.group(1) if en else '',
+                'people': people(c[7]), 'note': ' | '.join(c[8:])[:500], 'grade': grade, 'status': 'confirmed', 'ark': ark,
+            })
+            volout.setdefault(wp, {'title': v.get('title', wp), 'place': places.get(parish, parish.title()), 'placeSlug': parish,
+                                   'from': v.get('from'), 'to': v.get('to'), 'note': '', 'read': 'entries that name the family, checked on the page'})
+    for wp, n in unsettled.items():
+        if wp in volout: volout[wp]['unsettled'] = n
+    for wp, v in volout.items():
+        k = sum(1 for e in entries if e['wp'] == wp)
+        v['note'] = f"{k} entries in this book name the family, each read on the original image and checked against the scribe's own hand."
+    json.dump({'volumes': volout, 'entries': entries}, open(OUT, 'w'), ensure_ascii=False, indent=1)
+    print(len(entries), 'entries in', len(volout), 'volumes ->', os.path.relpath(OUT, ROOT))
+
+main()

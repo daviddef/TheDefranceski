@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import reg from "../../data/register-entries.json";
+const vols = Object.entries(reg.volumes).map(([wp, v]) => ({
+  wp, ...v,
+  n: reg.entries.filter(e => e.wp === wp && e.status === "confirmed").length,
+})).sort((a, b) => (a.place || "").localeCompare(b.place || "") || (a.from || 0) - (b.from || 0));
+---
+<Base title="Register volumes" eyebrow="Books read" dek="Every register volume whose entries have been read for the name, with what each one holds. A volume appears here once its entries have been checked on the page; reader leads are not counted.">
+<section class="blk">
+  <div class="prose"><p>Each volume lists the entries that name the family, in date order, with who is in each entry and how they relate. <a href="../searched/">The search log</a> says which pages were read and what was not found.</p></div>
+  <table class="vtab" style="width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14px;margin-top:14px">
+    <thead><tr><th style="text-align:left">Place</th><th style="text-align:left">Book</th><th style="text-align:left">Years</th><th style="text-align:right">Entries</th></tr></thead>
+    <tbody>
+    {vols.map(v => (
+      <tr style="border-top:1px solid var(--line, #ddd)">
+        <td>{v.place}</td>
+        <td><a href={`./${v.wp}/`}>{v.title}</a></td>
+        <td>{v.from}–{v.to}</td>
+        <td style="text-align:right;font-family:var(--mono)">{v.n}</td>
+      </tr>
+    ))}
+    </tbody>
+  </table>
+</section>
+</Base>

@@ -1,0 +1,101 @@
+---
+import Base from "../../layouts/Base.astro";
+import reg from "../../data/register-entries.json";
+export function getStaticPaths() {
+  return Object.entries(reg.volumes).map(([wp, v]) => ({ params: { wp }, props: { wp, v } }));
+}
+const { wp, v } = Astro.props;
+const all = reg.entries.filter(e => e.wp === wp);
+const confirmed = all.filter(e => e.status === "confirmed")
+  .sort((a, b) => (a.date_iso || "").localeCompare(b.date_iso || "") || a.image - b.image);
+const leads = all.filter(e => e.status !== "confirmed");
+const events = [...new Set(confirmed.map(e => e.event))];
+const forms = [...new Set(confirmed.map(e => e.form))];
+/* entries that share a named person in this volume: a parent pair, or one person in two roles */
+const key = s => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+const seen = new Map();
+confirmed.forEach(e => (e.people || []).forEach(p => {
+  const k = key(p.name); if (!k || k.split(" ").length < 2) return;
+  if (!seen.has(k)) seen.set(k, new Set()); seen.get(k).add(e.id);
+}));
+const related = e => {
+  const ids = new Set();
+  (e.people || []).forEach(p => { const s = seen.get(key(p.name)); if (s) s.forEach(i => { if (i !== e.id) ids.add(i); }); });
+  return [...ids];
+};
+const num = Object.fromEntries(confirmed.map((e, i) => [e.id, i + 1]));
+const link = e => e.ark ? `https://www.familysearch.org/ark:/61903/3:1:${e.ark}?cc=2040054&wc=${wp}` : null;
+---
+<Base title={`${v.place}: ${v.title}`} eyebrow="Register volume" dek={`${v.from}–${v.to}. ${confirmed.length} ${confirmed.length === 1 ? "entry" : "entries"} that name the family, each checked on the page.`}>
+<section class="blk">
+  <div class="grid g2">
+    <div class="prose">
+      <p>{v.note}</p>
+      <p>The images are on FamilySearch and are not shown here; each entry links to its frame. A claim marked <b>doc</b> is read straight from the entry; <b>inf</b> is inferred from more than one.</p>
+    </div>
+    <div class="panel">
+      <div class="lab">This book</div>
+      <div class="rec" style="margin-top:12px">
+        <div class="k">Place</div><div class="v">{v.place}</div><div class="w"></div>
+        <div class="k">Waypoint</div><div class="v"><a href={`https://www.familysearch.org/en/search/catalog/?waypoint=${wp}`} rel="nofollow">{wp}</a></div><div class="w"></div>
+        <div class="k">Read</div><div class="v">{v.read}</div><div class="w"></div>
+        <div class="k">Entries</div><div class="v">{confirmed.length}</div><div class="w"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk">
+  <div class="vfilter" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-family:var(--sans);font-size:14px">
+    <label>Event <select id="f-event"><option value="">all</option>{events.map(x => <option>{x}</option>)}</select></label>
+    <label>Spelling <select id="f-form"><option value="">all</option>{forms.map(x => <option>{x}</option>)}</select></label>
+    <label>Name <input id="f-name" type="search" placeholder="anyone in the entry" /></label>
+    <span id="f-count" style="font-family:var(--mono)"></span>
+  </div>
+  <ol class="entries" style="list-style:none;padding:0;margin:0">
+  {confirmed.map(e => (
+    <li class="entry" id={`e${num[e.id]}`} data-event={e.event} data-form={e.form}
+        data-names={(e.people || []).map(p => key(p.name)).join(" | ")}
+        style="border-top:1px solid var(--line,#ddd);padding:12px 0">
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:baseline">
+        <b style="font-family:var(--mono);color:var(--terra)">{e.date}</b>
+        <span>{e.event}</span>
+        <span>spelt <i>{e.form}</i></span>
+        <span style="font-family:var(--mono);font-size:12px">{e.grade} · page {e.page}{e.entry ? `, entry ${e.entry}` : ""}</span>
+        {link(e) && <a href={link(e)} rel="nofollow noopener" style="font-size:13px">image {e.image} on FamilySearch</a>}
+      </div>
+      <ul style="margin:8px 0 0 0;padding:0;list-style:none;font-family:var(--sans);font-size:14px">
+        {(e.people || []).map(p => (
+          <li>{p.role !== "named" && <span style="font-family:var(--mono);font-size:12px;color:var(--muted,#777)">{p.role} </span>}{p.pid ? <a href={`../../person/${p.pid}/`}>{p.name}</a> : p.name}</li>
+        ))}
+      </ul>
+      {e.note && <p style="margin:8px 0 0 0;font-size:13px">{e.note}</p>}
+      {related(e).length > 0 && <p style="margin:6px 0 0 0;font-size:13px">Same names in: {related(e).map(i => <a href={`#e${num[i]}`}>entry {num[i]} ({confirmed.find(x => x.id === i).date})</a>).reduce((a, b) => [a, ", ", b])}</p>}
+    </li>
+  ))}
+  </ol>
+  {confirmed.length === 0 && <p>No entry in this book has been checked on the page yet.</p>}
+</section>
+
+{leads.length > 0 && <section class="blk">
+  <div class="lab">Not yet checked on the page</div>
+  <p style="font-size:14px">{leads.length} places a first reading flagged, not yet settled on the original image. They are leads, not findings, and are not counted above.</p>
+</section>}
+
+<script is:inline>
+(function () {
+  var ev = document.getElementById("f-event"), fm = document.getElementById("f-form"), nm = document.getElementById("f-name"), ct = document.getElementById("f-count");
+  var rows = [].slice.call(document.querySelectorAll(".entry"));
+  function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function go() {
+    var n = norm(nm.value).trim(), c = 0;
+    rows.forEach(function (r) {
+      var ok = (!ev.value || r.dataset.event === ev.value) && (!fm.value || r.dataset.form === fm.value) && (!n || r.dataset.names.indexOf(n) > -1);
+      r.style.display = ok ? "" : "none"; if (ok) c++;
+    });
+    ct.textContent = c + " of " + rows.length;
+  }
+  [ev, fm].forEach(function (x) { x.addEventListener("change", go); }); nm.addEventListener("input", go); go();
+})();
+</script>
+</Base>
