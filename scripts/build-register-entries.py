@@ -5,7 +5,7 @@ Source: _scans/_reads/triage/*.md, written by the triage pass (every hit settled
 Lines look like:  HIT <WP>_<chunk> #n | image NNNN L/R | VERDICT | spelling | event | date | page, entry | names | notes
 Only CONFIRMED / CORRECTED hits become entries (status "confirmed"); UNREADABLE ones are counted as unsettled; LOOKALIKE and
 DUPLICATE are dropped. A reader lead that was never triaged is never published.
-Only forms of the name (Defranceschi, De Franceschi, da Franceschi, Defrancesco ...) are written: house bynames, Franceski and look-alikes are not.
+Only forms of the name (Defranceschi, De Franceschi, da Franceschi, Defrancesco, Kalanj, Kovačina ...) are written: plain Franceschi, house bynames, Franceski and look-alikes are not.
 Living rule: no entry dated at or after the living cutoff (this year - 80) is written.
 Run:  python3 -I scripts/build-register-entries.py [--scans DIR] [--check]
 """
@@ -69,6 +69,7 @@ def main():
         for line in txt.splitlines():
             if not line.startswith('HIT '): continue
             c = [s.strip() for s in line.split(' | ')]
+            if len(c) == 7: c.insert(6, '')  # a line with no page/entry field
             if len(c) < 8: print('short line', line[:80]); continue
             m = re.match(r'HIT (\S+?)_(\d+) #(\d+)', c[0]); im = re.match(r'image (\d+)\s*([LR])?', c[1])
             if not (m and im): print('bad head', c[0], c[1]); continue
@@ -77,7 +78,7 @@ def main():
             if verdict == 'UNREADABLE': unsettled[wp] = unsettled.get(wp, 0) + 1
             if verdict not in ('CONFIRMED', 'CORRECTED'): continue
             form = re.sub(r'^"|"$', '', c[3].split(' (')[0]).replace(' / ', '').strip('"')
-            if not re.search(r'franc[eao]s?c|defranc|de franc', form, re.I) or re.search(r'francesk|calan', form, re.I): continue
+            if not re.search(r"\b(de|da|di)[ -]?'?franc|d'franc|defranc|kalan|kovačin|kovacin", form, re.I) or re.search(r'francesk|calan|kalač', form, re.I): continue
             yr, d_iso = iso(c[5])
             if yr is None or yr >= CUTOFF: continue
             pg = re.search(r'page\s+([\w/ ]+?)(?:,|$)', c[6]); en = re.search(r'entry\s+(\w+)', c[6])

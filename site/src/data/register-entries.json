@@ -1,5 +1,23 @@
 {
  "volumes": {
+  "9R26-BZF": {
+   "title": "Births (Rođeni) 1791-1834",
+   "place": "Premantura",
+   "placeSlug": "premantura",
+   "from": 1791,
+   "to": 1834,
+   "note": "21 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "read": "entries that name the family, checked on the page"
+  },
+  "9R26-BZX": {
+   "title": "Marriages (Vjenčani) 1800-1892",
+   "place": "Premantura",
+   "placeSlug": "premantura",
+   "from": 1800,
+   "to": 1892,
+   "note": "13 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "read": "entries that name the family, checked on the page"
+  },
   "9R28-SPL": {
    "title": "Marriages (Vjenčani) 1815-1894",
    "place": "Galižana",
@@ -9,13 +27,40 @@
    "note": "4 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
    "read": "entries that name the family, checked on the page"
   },
+  "9R2F-FMH": {
+   "title": "Births (Rođeni) 1816-1834, 1842-1900",
+   "place": "Pomer",
+   "placeSlug": "pomer",
+   "from": 1816,
+   "to": 1900,
+   "note": "8 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "read": "entries that name the family, checked on the page"
+  },
+  "9R2F-6YM": {
+   "title": "Deaths (Umrli) 1842-1910",
+   "place": "Pomer",
+   "placeSlug": "pomer",
+   "from": 1842,
+   "to": 1910,
+   "note": "6 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "read": "entries that name the family, checked on the page"
+  },
+  "9R2F-ZNT": {
+   "title": "Marriages (Vjenčani) 1837-1865, 1885-1910",
+   "place": "Pomer",
+   "placeSlug": "pomer",
+   "from": 1837,
+   "to": 1910,
+   "note": "2 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "read": "entries that name the family, checked on the page"
+  },
   "9R2H-BZF": {
    "title": "Births (Rođeni) 1810-1851, 1816-1852",
    "place": "Fažana",
    "placeSlug": "fazana",
    "from": 1810,
    "to": 1852,
-   "note": "81 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
+   "note": "79 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
    "read": "entries that name the family, checked on the page"
   },
   "9R2H-HZ2": {
@@ -53,18 +98,1167 @@
    "to": 1859,
    "note": "11 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
    "read": "entries that name the family, checked on the page"
-  },
-  "9R2X-T36": {
-   "title": "Births (Rođeni), Marriages (Vjenčani) 1784-1827 Deaths (Umrli) 1784-1824 Marriages (Vjenčani) 1841-1881, 1820-1842 Deaths (Umrli) 1820-1881",
-   "place": "Peroj",
-   "placeSlug": "peroj",
-   "from": 1784,
-   "to": 1881,
-   "note": "1 entries in this book name the family, each read on the original image and checked against the scribe's own hand.",
-   "read": "entries that name the family, checked on the page"
   }
  },
  "entries": [
+  {
+   "id": "9R26-BZF-0001-1",
+   "wp": "9R26-BZF",
+   "image": 5,
+   "side": "L",
+   "event": "baptism",
+   "date": "Adi 24 8bre 1791",
+   "date_iso": "1791-10-24",
+   "year": 1791,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Maria"
+    },
+    {
+     "role": "father",
+     "name": "Mattio de Franceschi qm Nicolò"
+    },
+    {
+     "role": "mother",
+     "name": "Donna Giustina"
+    },
+    {
+     "role": "godparents",
+     "name": "Pietro Uzzetta qm Francesco and Maria wife of Franco Uzzetta di Pietro"
+    },
+    {
+     "role": "baptised by",
+     "name": "licence of Rev. D. And. Uzzetta"
+    },
+    {
+     "role": "named",
+     "name": "registered by D. Gregorio Vucovich Pievano"
+    }
+   ],
+   "note": "notes: father's father Nicolò (deceased).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q341"
+  },
+  {
+   "id": "9R26-BZF-0001-2",
+   "wp": "9R26-BZF",
+   "image": 6,
+   "side": "L",
+   "event": "baptism",
+   "date": "Adi 13 7bre 1792",
+   "date_iso": "1792-09-13",
+   "year": 1792,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Giorgio, born 10 Sep 1792"
+    },
+    {
+     "role": "father",
+     "name": "Gregorio de Franceschi di Franco (his father Franco)"
+    },
+    {
+     "role": "mother",
+     "name": "Donna Maria"
+    },
+    {
+     "role": "godparents",
+     "name": "Tomaso di Tomaso Micovilovich and Oliva dau of qm Zorzi Mezolich"
+    },
+    {
+     "role": "priest",
+     "name": "Gregorio Vucovich Pievano"
+    }
+   ],
+   "note": "notes: this Giorgio (b. 10 Sep 1792) is the groom of BZX 1820 and 1855 (age cell \"10 7b 1792\"): inference, not stated in either book.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-Q38W"
+  },
+  {
+   "id": "9R26-BZF-0009-1",
+   "wp": "9R26-BZF",
+   "image": 9,
+   "side": "L",
+   "event": "baptism",
+   "date": "Adi 13 Maggio 1794",
+   "date_iso": "1794-05-13",
+   "year": 1794,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Nicolo, born 12 May"
+    },
+    {
+     "role": "father",
+     "name": "Mattio de Franceschi qm Nicolò"
+    },
+    {
+     "role": "mother",
+     "name": "Donna Giustina"
+    },
+    {
+     "role": "godparents",
+     "name": "mistro Franco Zanelli qm Pietro and Josca wife of Filippo Sonan"
+    },
+    {
+     "role": "priest",
+     "name": "Vucovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q33F"
+  },
+  {
+   "id": "9R26-BZF-0009-2",
+   "wp": "9R26-BZF",
+   "image": 13,
+   "side": "R",
+   "event": "baptism",
+   "date": "Adi 14 Decembre 1796",
+   "date_iso": "1796-12-14",
+   "year": 1796,
+   "form": "di Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "notes: the godmother's first name (Mondo/Nonda) is not settled"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-Q3WK"
+  },
+  {
+   "id": "9R26-BZF-0009-3",
+   "wp": "9R26-BZF",
+   "image": 16,
+   "side": "R",
+   "event": "baptism",
+   "date": "Adi primo Genaro 1799",
+   "date_iso": "1799-01-01",
+   "year": 1799,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "notes: father is \"qm Franco\" here, living in 1792 (BZF 0006 gives \"di Franco\")"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q3CL"
+  },
+  {
+   "id": "9R26-BZF-0025-1",
+   "wp": "9R26-BZF",
+   "image": 29,
+   "side": "L",
+   "event": "baptism",
+   "date": "Adi [ordinal unsettled] marzo 1810",
+   "date_iso": "1810-03-01",
+   "year": 1810,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "notes: day of baptism illegible/unsettled: [illegible]"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-Q3DZ"
+  },
+  {
+   "id": "9R26-BZF-0025-2",
+   "wp": "9R26-BZF",
+   "image": 30,
+   "side": "R",
+   "event": "baptism",
+   "date": "Adi 17 Decembre 1812",
+   "date_iso": "1812-12-17",
+   "year": 1812,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Maddalena, born 14 Dec"
+    },
+    {
+     "role": "father",
+     "name": "Gregorio Defranceschi"
+    },
+    {
+     "role": "mother",
+     "name": "Donna Elena"
+    },
+    {
+     "role": "baptised by",
+     "name": "Don Alessandro Cattaro de licentia"
+    },
+    {
+     "role": "godparents",
+     "name": "Giovanni Fusterich/Pusterich detto Mienzo and Maria his wife"
+    },
+    {
+     "role": "named",
+     "name": "registered by Nicolo Miccovilovich cappellano"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q374"
+  },
+  {
+   "id": "9R26-BZF-0033-1",
+   "wp": "9R26-BZF",
+   "image": 33,
+   "side": "L",
+   "event": "baptism",
+   "date": "Adi 12 Gennaro 1815",
+   "date_iso": "1815-01-12",
+   "year": 1815,
+   "form": "Defranceschi\" with a looped initial",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "notes: mother's surname rests on the looped-D form only"
+    },
+    {
+     "role": "named",
+     "name": "\"natural son\" means illegitimate. No identity claimed beyond the entry"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QS17"
+  },
+  {
+   "id": "9R26-BZF-0041-1",
+   "wp": "9R26-BZF",
+   "image": 42,
+   "side": "R",
+   "event": "baptism",
+   "date": "Adi 29 Aprile 1821",
+   "date_iso": "1821-04-29",
+   "year": 1821,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Matteo, son of Matteo Rachich/Machich qm Luca and Maria dau of qm Martin Severghizza of Lissignano"
+    },
+    {
+     "role": "godparents",
+     "name": "Giorgio de Franceschi and Maria his wife, both of this parish"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Piccovilovich parroco"
+    }
+   ],
+   "note": "notes: a separate 18 Marzo 1821 entry on the page names \"Luca Giadresco di Giadreschi\", a near-name, not a target.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSTY"
+  },
+  {
+   "id": "9R26-BZF-0041-2",
+   "wp": "9R26-BZF",
+   "image": 44,
+   "side": "R",
+   "event": "baptism",
+   "date": "8 Luglio 1822",
+   "date_iso": "1822-07-08",
+   "year": 1822,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Giovanna, dau of Giovanni Rachich qm Gio. and Michelina dau of the late Bortolo Defranceschi da Pomer"
+    },
+    {
+     "role": "godparents",
+     "name": "Giovanni Cernobori di Francesco and Giovanna dau of Gio. Miccovilovich, wife of Antonio Ravich"
+    },
+    {
+     "role": "priest",
+     "name": "Gio. Scarpa cappellano"
+    }
+   ],
+   "note": "notes: Bortolo Defranceschi \"da Pomer\" = Bartolomeus Defranceschi of BZX 1806 (father of Michaela): inference.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-Q3W8"
+  },
+  {
+   "id": "9R26-BZF-0049-1",
+   "wp": "9R26-BZF",
+   "image": 51,
+   "side": "L",
+   "event": "baptism",
+   "date": "2 Oct 1825",
+   "date_iso": "1825-10-02",
+   "year": 1825,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Maria, dau of Matteo Rachich qm Luca and Maria dau of qm Martin Severgliza of Sisgnano"
+    },
+    {
+     "role": "godparents",
+     "name": "\"Giorgio e Maria jugali Defranceschi di Gregorio di questa Parrochia\""
+    },
+    {
+     "role": "baptiser",
+     "name": "Nicolo Piccovilovich parroco"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q3S9"
+  },
+  {
+   "id": "9R26-BZF-0049-2",
+   "wp": "9R26-BZF",
+   "image": 55,
+   "side": "L",
+   "event": "baptism",
+   "date": "\"Promontore li 10 Settembre 1827\"",
+   "date_iso": "1827-09-10",
+   "year": 1827,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "midwife",
+     "name": "Maria widow of qm Matteo Dolzich/Dolrich"
+    },
+    {
+     "role": "godparents",
+     "name": "Giovanni Piccovilovich qm Martin and Maria dau of Martin Piccovilovich qm Rocco"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Piccovilovich"
+    }
+   ],
+   "note": "notes: CORRECTED: the word is \"fu\" (the reader had \"gia\"). The relative clause (\"fu moglie del qm Matteo Defranceschi\") attaches either to the mother Maria or to her mother Giustina Caporalin; as written it is ambiguous, so do not name either as Matteo's wife without saying so. A Mathaeus Defranceschi is father of the bride in BZX 10 Jul 1827 (image 0018) and is not marked deceased there.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSGG"
+  },
+  {
+   "id": "9R26-BZF-0049-3",
+   "wp": "9R26-BZF",
+   "image": 56,
+   "side": "R",
+   "event": "baptism",
+   "date": "19 Marzo 1828",
+   "date_iso": "1828-03-19",
+   "year": 1828,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Orsola, dau of Antonio Nicolo qm Simon and Maria dau of qm Giovanni Piccovilovich"
+    },
+    {
+     "role": "godparents",
+     "name": "Pietro Pezzolich qm Giovanni and Maria dau of Gregorio Defranceschi, both of this Pieve"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Piccovilovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-Q39X"
+  },
+  {
+   "id": "9R26-BZF-0057-2",
+   "wp": "9R26-BZF",
+   "image": 59,
+   "side": "L",
+   "event": "baptism",
+   "date": "16 Feb 1829",
+   "date_iso": "1829-02-16",
+   "year": 1829,
+   "form": "de Franceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Mattia (girl), dau of Matteo son of Antonio Rachich detto Cavranca and Maria dau of Niccolo Sigliani qm Michiel"
+    },
+    {
+     "role": "named",
+     "name": "padrini Niccolo Premate di Antonio and \"Maria figlia di Gregorio de Franceschi, ambi di questa Pieve\""
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-QSBC"
+  },
+  {
+   "id": "9R26-BZF-0057-3",
+   "wp": "9R26-BZF",
+   "image": 60,
+   "side": "L",
+   "event": "baptism",
+   "date": "20 Apr 1829",
+   "date_iso": "1829-04-20",
+   "year": 1829,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Oliva, dau of Giuseppe Perissa qm Pietro and Maria dau of Biasio Miscovich qm Marco"
+    },
+    {
+     "role": "named",
+     "name": "padrini \"Giorgio e Maria giugali Defranceschi, tutti di questa Parrocchia\""
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-Q33N"
+  },
+  {
+   "id": "9R26-BZF-0057-4",
+   "wp": "9R26-BZF",
+   "image": 62,
+   "side": "L",
+   "event": "baptism",
+   "date": "24 Jan 1830",
+   "date_iso": "1830-01-24",
+   "year": 1830,
+   "form": "Defranceschi di Gregorio",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Agata, dau of Matteo Rachich detto Luchettina and Maria dau of qm Martin Sevarlizza da Lisignano"
+    },
+    {
+     "role": "named",
+     "name": "padrini \"Giorgio e Maria giugali Defranceschi di Gregorio, ambi di questa Parrocchia\" (a struck-out short word precedes)"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QS1B"
+  },
+  {
+   "id": "9R26-BZF-0065-2",
+   "wp": "9R26-BZF",
+   "image": 68,
+   "side": "L",
+   "event": "baptism",
+   "date": "26 Giugno 1831",
+   "date_iso": "1831-06-26",
+   "year": 1831,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Justina, dau of Antonio Piccolo and Maria dau of qm Zuanne Piccovilovich qm Rocco"
+    },
+    {
+     "role": "godparents",
+     "name": "\"Antonio, e Maria figli di Gregorio Defranceschi di questa Pieve\""
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSTV"
+  },
+  {
+   "id": "9R26-BZF-0065-3",
+   "wp": "9R26-BZF",
+   "image": 69,
+   "side": "L",
+   "event": "baptism",
+   "date": "2 8bre 1831",
+   "date_iso": "1831-10-02",
+   "year": 1831,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Michiel, son of Giuseppe Perissa qm Pietro and Maria dau of Biasio Piscovich qm Marco"
+    },
+    {
+     "role": "godparents",
+     "name": "\"Giorgio Defranceschi e Maria sua moglie tutti due di questa Parrochia\""
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Piccovilovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-QS1J"
+  },
+  {
+   "id": "9R26-BZF-0065-4",
+   "wp": "9R26-BZF",
+   "image": 71,
+   "side": "R",
+   "event": "baptism",
+   "date": "Adi 16 7bre 1832",
+   "date_iso": "1832-09-16",
+   "year": 1832,
+   "form": "Defrancaschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Michiele, legitimate son of Matteo Radich di Antonio and Maria dau of Nicolo"
+    },
+    {
+     "role": "godparents",
+     "name": "\"Antonio Defrancaschi di Gregorio e Nadalina Defrances-/chi di Gregorio\""
+    },
+    {
+     "role": "baptised by",
+     "name": "D. Alessandro Tonsa sussidiario"
+    }
+   ],
+   "note": "notes: \"Defrancaschi\" with an a is the scribe's spelling; counted as the Defranceschi name.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSY8"
+  },
+  {
+   "id": "9R26-BZF-0073-2",
+   "wp": "9R26-BZF",
+   "image": 74,
+   "side": "L",
+   "event": "baptism",
+   "date": "6 Giugno 1833",
+   "date_iso": "1833-06-06",
+   "year": 1833,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Giovanna, dau of Matteo Rachich qm Luca detto Luchettina and Maria dau of qm Martin Sevarlizza da Lisignano"
+    },
+    {
+     "role": "godparents",
+     "name": "\"Giorgio, e Maria giugali Defranceschi ambi due di questa Villa\""
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Micovilovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSPB"
+  },
+  {
+   "id": "9R26-BZF-0073-3",
+   "wp": "9R26-BZF",
+   "image": 74,
+   "side": "L",
+   "event": "baptism",
+   "date": "11 Giugno 1833",
+   "date_iso": "1833-06-11",
+   "year": 1833,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Antonio, son of Michiel Perissa qm Giorgio and Nadalina Premate qm Martin"
+    },
+    {
+     "role": "godparents",
+     "name": "Michiel Perissa di Silvestro and \"Lucia Defranceschi qm Matto\" (qm Matt.o), both of this Pieve"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolo Micovilovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSPB"
+  },
+  {
+   "id": "9R26-BZX-0001-1",
+   "wp": "9R26-BZX",
+   "image": 5,
+   "side": "L",
+   "event": "marriage",
+   "date": "21 Februarij 1802",
+   "date_iso": "1802-02-21",
+   "year": 1802,
+   "form": "bride \"Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Antonius Slipsevich, Agric, celebs (father Martinus Slipsevich dictus Premate)"
+    },
+    {
+     "role": "bride",
+     "name": "Margaritta Defranceschi of Pomarium"
+    },
+    {
+     "role": "named",
+     "name": "bride's father Valentinus Defranceski, Agric"
+    },
+    {
+     "role": "witnesses",
+     "name": "Franciscus Marchi Sartor and Franciscus Cernobori"
+    },
+    {
+     "role": "priest",
+     "name": "Martinus Micovilovich"
+    }
+   ],
+   "note": "notes: father's form ends -ki (Slavic style); first name Valentinus.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-QSB8"
+  },
+  {
+   "id": "9R26-BZX-0001-2",
+   "wp": "9R26-BZX",
+   "image": 7,
+   "side": "L",
+   "event": "marriage",
+   "date": "29 Aprilis 1806",
+   "date_iso": "1806-04-29",
+   "year": 1806,
+   "form": "bride \"Defranceschi\" and father \"Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Joannes Rakich q. Joan"
+    },
+    {
+     "role": "bride",
+     "name": "Michaela Defranceschi of Pomarium"
+    },
+    {
+     "role": "named",
+     "name": "bride's father Bartolomeus Defranceschi, Agric"
+    },
+    {
+     "role": "witnesses",
+     "name": "Jacobus Micalevich and Franciscus Cernobori"
+    },
+    {
+     "role": "named",
+     "name": "document column \"Disp. a Curia Epis. Pol. a trinis publicationibus\""
+    },
+    {
+     "role": "priest",
+     "name": "Matthaeus Loretta Parr. Pomerensis"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QSXZ"
+  },
+  {
+   "id": "9R26-BZX-0009-1",
+   "wp": "9R26-BZX",
+   "image": 13,
+   "side": "L",
+   "event": "marriage",
+   "date": "23 Januarii 1820",
+   "date_iso": "1820-01-23",
+   "year": 1820,
+   "form": "Giorgius Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Giorgius Defranceschi"
+    },
+    {
+     "role": "bride",
+     "name": "Maria Micovilovich"
+    },
+    {
+     "role": "named",
+     "name": "bride's father Thomas Micovilovich q. Thom"
+    },
+    {
+     "role": "witnesses",
+     "name": "Joannes Rakich and Lucas Perissa"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolaus Micovilovich"
+    }
+   ],
+   "note": "notes: age/house cells not recorded in this period.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QSB1"
+  },
+  {
+   "id": "9R26-BZX-0009-2",
+   "wp": "9R26-BZX",
+   "image": 13,
+   "side": "R",
+   "event": "same",
+   "date": "23 Januarii 1820",
+   "date_iso": "1820-01-23",
+   "year": 1820,
+   "form": "Gregorius Defrancesch(i)",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "father",
+     "name": "of the groom: Gregorius Defranceschi, Agric. (mother not named in the cell)"
+    }
+   ],
+   "note": "notes: same entry as #1 (not a second marriage).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QSB1"
+  },
+  {
+   "id": "9R26-BZX-0009-3",
+   "wp": "9R26-BZX",
+   "image": 14,
+   "side": "R",
+   "event": "marriage",
+   "date": "8 Luly 1821",
+   "date_iso": "1821",
+   "year": 1821,
+   "form": "Gregorius Defrances-chi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Antonius Sansa (father Georgius Sansa)"
+    },
+    {
+     "role": "bride",
+     "name": "Madalena Brugnak (father Josephus Brugnak)"
+    },
+    {
+     "role": "witnesses",
+     "name": "Gregorius Defranceschi and Antonius Mezzulich"
+    },
+    {
+     "role": "priest",
+     "name": "Nicolaus Micovilovich"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-QSP3"
+  },
+  {
+   "id": "9R26-BZX-0017-3",
+   "wp": "9R26-BZX",
+   "image": 23,
+   "side": "R",
+   "event": "marriage",
+   "date": "1 Februarij 1837",
+   "date_iso": "1837-02-01",
+   "year": 1837,
+   "form": "Defrances-/ki",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Josephus Premate (house 17, age 28), parents Antonius Premate and Maria Defranceski"
+    },
+    {
+     "role": "bride",
+     "name": "Agatha Rakich (house 82, age 27), parents Joannes Rakich Editus and Michaela Defranceski"
+    },
+    {
+     "role": "witnesses",
+     "name": "Antonius Perissa and Joannes Mezzulich"
+    },
+    {
+     "role": "priest",
+     "name": "Ghersovich"
+    }
+   ],
+   "note": "notes: Michaela is presumably the Michaela Defranceschi who m. Joannes Rakich in 1806 (inference); Maria Defranceski (mother of Josephus Premate) is a different bearer of the name.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSDX"
+  },
+  {
+   "id": "9R26-BZX-0033-2",
+   "wp": "9R26-BZX",
+   "image": 38,
+   "side": "L",
+   "event": "marriage",
+   "date": "20 Jun 1855",
+   "date_iso": "1855-06-20",
+   "year": 1855,
+   "form": "Defranceſchi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Georgius Defranceschi (house 78/95, widower, age cell reads \"10 7b. 1792\", i.e. 10 September 1792)"
+    },
+    {
+     "role": "bride",
+     "name": "Maria Micovilovich (house 53/63, widow, b. 7 Aug 1826)"
+    },
+    {
+     "role": "named",
+     "name": "groom's parents Dftus Gregorius Defranceschi and Dfta Maria nata ignoratur"
+    },
+    {
+     "role": "named",
+     "name": "bride's parents Dftus Matthaeus Micovilovich and Anastasia nata Rosanda"
+    },
+    {
+     "role": "witnesses",
+     "name": "Natalis Micovilovich and Martinus Scoco (Agr. illit.)"
+    },
+    {
+     "role": "named",
+     "name": "\"Vedi Protocollo 1855 No 36\""
+    },
+    {
+     "role": "priest",
+     "name": "F. D. Elia"
+    }
+   ],
+   "note": "notes: birth date matches the 10 Sep 1792 baptism (BZF 0006); his first wife was a Micovilovich too (1820), the bride of 1855 is a widow (Maria b. 1826, a different Maria Micovilovich from 1820).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QS2W"
+  },
+  {
+   "id": "9R26-BZX-0033-3",
+   "wp": "9R26-BZX",
+   "image": 38,
+   "side": "R",
+   "event": "same",
+   "date": "20 Jun 1855",
+   "date_iso": "1855-06-20",
+   "year": 1855,
+   "form": "Dftus Gregorius Defranceſchi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "notes: same entry as #2"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QS2W"
+  },
+  {
+   "id": "9R26-BZX-0033-4",
+   "wp": "9R26-BZX",
+   "image": 38,
+   "side": "R",
+   "event": "marriage",
+   "date": "9 May 1855",
+   "date_iso": "1855-05-09",
+   "year": 1855,
+   "form": "Defrancesch(i)",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Jacobus Rakich, Nauta (house 82/99, b. 4 Jul 1808), parents Joannes Rakich Aeditus and Michaela nata Defranceschi"
+    },
+    {
+     "role": "bride",
+     "name": "Anastasia Rosanda (house 46/54, b. 6 Nov 1818), parents Antonius Rosanda + Maria nata Lazzarich"
+    },
+    {
+     "role": "witnesses",
+     "name": "Dnus Joannes Rozzo(?) (agent, Sanit. Medulinensis) and Josephus Premate"
+    },
+    {
+     "role": "named",
+     "name": "\"Vedi Protocollo 1855 No 30\""
+    },
+    {
+     "role": "priest",
+     "name": "F. D. Elia"
+    }
+   ],
+   "note": "notes: Jacobus b. 1808 fits Michaela's 1806 marriage to Joannes Rakich (inference).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QS2W"
+  },
+  {
+   "id": "9R26-BZX-0057-1",
+   "wp": "9R26-BZX",
+   "image": 59,
+   "side": "R",
+   "event": "marriage",
+   "date": "22 Novem 1871",
+   "date_iso": "1871-11-22",
+   "year": 1871,
+   "form": "Dfta Maria Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Michaelis Cernobori (house 97/102, celebs)"
+    },
+    {
+     "role": "bride",
+     "name": "Lucia Premate (house 124/129)"
+    },
+    {
+     "role": "named",
+     "name": "groom's parents Nicolaus Cernobori and Dfta Maria Defranceschi"
+    },
+    {
+     "role": "named",
+     "name": "bride's parents Dftus Gregorius Premate and Lucia nata Brunjak"
+    },
+    {
+     "role": "witnesses",
+     "name": "Jakobus Brunjak and Antonius Rom (miles marinae)"
+    },
+    {
+     "role": "named",
+     "name": "\"Publicat. facta fuerunt 1, 8, 15 Octobris 1871\""
+    },
+    {
+     "role": "priest",
+     "name": "F. D'Elia"
+    }
+   ],
+   "note": "notes: Maria is dead by Nov 1871 (not in Feb 1865): her death falls in 1865-71 (inference, from the two cells).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QS6D"
+  },
+  {
+   "id": "9R26-BZX-0065-2",
+   "wp": "9R26-BZX",
+   "image": 71,
+   "side": "R",
+   "event": "marriage",
+   "date": "17 Sep 1878",
+   "date_iso": "1878-09-17",
+   "year": 1878,
+   "form": "Dfta Maria Defrancesc-/hi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Antonius Cernobori (house 97/103, b. 24 Jan 1853)"
+    },
+    {
+     "role": "bride",
+     "name": "Natalia Sirola (house 51/53, b. [Oct 1859], day uncertain)"
+    },
+    {
+     "role": "named",
+     "name": "groom's parents Nicolaus Cernobori and Dfta Maria Defranceschi"
+    },
+    {
+     "role": "named",
+     "name": "bride's parents Dftus Joannes Sirola and Dfta Maria Fiuman"
+    },
+    {
+     "role": "witnesses",
+     "name": "Michaelis Cernobori and Matthaeus Mikovilovic Sutor"
+    },
+    {
+     "role": "named",
+     "name": "\"Atti parochiali de anno 1878 sub No 176\""
+    },
+    {
+     "role": "priest",
+     "name": "Franciscus D'Elia"
+    }
+   ],
+   "note": "",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-QSTF"
+  },
+  {
+   "id": "9R26-BZX-0081-1",
+   "wp": "9R26-BZX",
+   "image": 82,
+   "side": "L",
+   "event": "marriage",
+   "date": "8 Marti 1886",
+   "date_iso": "1886-03-08",
+   "year": 1886,
+   "form": "Kalanj",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Thomas Kalanj, Artifex (trade), domicile \"Ledenicah in Croatia\" (the cell reads \"Ledenicah\"/\"Ledenicak in Croatia\"), house \"No. 8\", b. 2 Febr. 1858"
+    },
+    {
+     "role": "bride",
+     "name": "Maria Slipsevic \"Piccoli\", Agric (house 56/59, b. 10 Jan 1858)"
+    },
+    {
+     "role": "named",
+     "name": "groom's parents Josephus Kalanj (Agric) and Rosalia Perkovic (Agric)"
+    },
+    {
+     "role": "named",
+     "name": "bride's parents Antonius Slipsevic Piccoli (Agric) and Joanna nata Semelic"
+    },
+    {
+     "role": "witnesses",
+     "name": "Joannes Arbanasic and Matthaeus Klanfar (Artifices)"
+    },
+    {
+     "role": "named",
+     "name": "\"Atti parochiali de anno 1886 sub No 67\""
+    },
+    {
+     "role": "priest",
+     "name": "F. D'Elia"
+    }
+   ],
+   "note": "notes: this is the Thomas Kalanj who d. 1903 at Pomer (told already in the archive); the bride's father cell reads Slipsevic, \"Piccoli\" a by-name. Age columns (on L): groom \"2 Febr. 1858\", bride \"10 Januar 1858\".",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-QSTV"
+  },
+  {
+   "id": "9R26-BZX-0081-2",
+   "wp": "9R26-BZX",
+   "image": 84,
+   "side": "L",
+   "event": "marriage",
+   "date": "2 Maji 1888",
+   "date_iso": "1888",
+   "year": 1888,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "groom",
+     "name": "Stephanus Bujić, Agr, of Pomer (Pomerium) house 33, b. 29 Jul 1859"
+    },
+    {
+     "role": "bride",
+     "name": "Pia Košara, domestica (house 17/18, b. 9 Nov 1867)"
+    },
+    {
+     "role": "named",
+     "name": "groom's parents: father cell \"Magdalena Bujić vidua Defranceschi\" crossed out with a diagonal X, mother cell \"Magdalena Bujić vidua Defranceschi, Agr.\""
+    },
+    {
+     "role": "named",
+     "name": "bride's parents Silvester Košara and Lucia nata Šebelja (Sebella), Agric"
+    },
+    {
+     "role": "witnesses",
+     "name": "Franciscus Bujić q. Francisci and Joannes Bujić q. Andreae"
+    },
+    {
+     "role": "named",
+     "name": "document column blank (a mark)"
+    },
+    {
+     "role": "priest",
+     "name": "Franciscus Kruşnik Administrator parochialis localis"
+    }
+   ],
+   "note": "notes: as written, the groom's surname is Bujić and his mother is \"Magdalena Bujić, widow of ... Defranceschi\" (the same text, struck through in the father's cell). The husband's name is not given. No father named.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-QSX9"
+  },
   {
    "id": "9R28-SPL-0017-2",
    "wp": "9R28-SPL",
@@ -196,6 +1390,602 @@
    "grade": "doc",
    "status": "confirmed",
    "ark": "3QS7-899X-55DM"
+  },
+  {
+   "id": "9R2F-FMH-0001-1",
+   "wp": "9R2F-FMH",
+   "image": 7,
+   "side": "L",
+   "event": "baptism",
+   "date": "22 Luglio 1827",
+   "date_iso": "1827-07-22",
+   "year": 1827,
+   "form": "Gregº Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Madalena"
+    },
+    {
+     "role": "father",
+     "name": "Martin Sumber[...] (agricola)"
+    },
+    {
+     "role": "mother",
+     "name": "Agata nata Seco (Sicco?)"
+    },
+    {
+     "role": "patrini",
+     "name": "Antº Vojak (Vojali?) e sua [first letters illegible, \"?anita\"] **figlia di Gregº Defranceschi** (the line sits under the Patrini cell in the same hand and ink)"
+    },
+    {
+     "role": "named",
+     "name": "condition agricola"
+    },
+    {
+     "role": "baptiser",
+     "name": "Matteo Quasich"
+    }
+   ],
+   "note": "Defranceschi is the godmother's father (Gregorio/Gregor). Possibly new to the archive (grep found no \"Gregº Defranc\").",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-KXP7"
+  },
+  {
+   "id": "9R2F-FMH-0009-1",
+   "wp": "9R2F-FMH",
+   "image": 12,
+   "side": "L",
+   "event": "baptism",
+   "date": "29 Settembre 1844",
+   "date_iso": "1844-09-29",
+   "year": 1844,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "child",
+     "name": "Lucia Defranceschi, femmina, legitima"
+    },
+    {
+     "role": "father",
+     "name": "**Tommaso Defranceschi gm Michele**, agricoltore"
+    },
+    {
+     "role": "mother",
+     "name": "**Maddalena Buich gm Paolo**"
+    },
+    {
+     "role": "godparents",
+     "name": "Nicolò Bosaz e Anna sua moglie, agricoltori"
+    },
+    {
+     "role": "baptiser",
+     "name": "\"idem\" (Dn Domenico Bujanich, amministratore parrocchiale)"
+    }
+   ],
+   "note": "Same couple in #2, #3 and ZNT_0010 (marriage 1843).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-KXHQ"
+  },
+  {
+   "id": "9R2F-FMH-0033-4",
+   "wp": "9R2F-FMH",
+   "image": 36,
+   "side": "R",
+   "event": "baptism",
+   "date": "14 Augusti 1870",
+   "date_iso": "1870-08-14",
+   "year": 1870,
+   "form": "Defrance-/schi",
+   "page": "",
+   "entry": "9",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Antonius Matthaeus"
+    },
+    {
+     "role": "father",
+     "name": "Matthaeus Lazaro agricola"
+    },
+    {
+     "role": "mother",
+     "name": "**Lucia Defranceschi** agricola"
+    },
+    {
+     "role": "patrini",
+     "name": "Petrus Lorenzin q. Antonii e Medulino and Justina Grgovinić (Gregorinić), neptis of the administrator"
+    },
+    {
+     "role": "named",
+     "name": "obstetrix Maria Fabac non approbata"
+    }
+   ],
+   "note": "The same child died 1 Mar 1873 (6YM_0030 below).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-KXFJ"
+  },
+  {
+   "id": "9R2F-FMH-0033-5",
+   "wp": "9R2F-FMH",
+   "image": 40,
+   "side": "L",
+   "event": "baptism",
+   "date": "5 Januarii 1873",
+   "date_iso": "1873-01-05",
+   "year": 1873,
+   "form": "Defrance-/schi",
+   "page": "",
+   "entry": "1",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Matheus"
+    },
+    {
+     "role": "father",
+     "name": "Matheus Lazaro agricola"
+    },
+    {
+     "role": "mother",
+     "name": "**Lucia Defranceschi** agricola"
+    },
+    {
+     "role": "patrini",
+     "name": "Petrus Lorenzin e Meduling and Maria Sikić filia Josephi"
+    },
+    {
+     "role": "named",
+     "name": "obstetrix Maria Vva Fabac"
+    }
+   ],
+   "note": "The page has margin crosses and later notes (e.g. \"12/9 75\"), not read.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-KX4L"
+  },
+  {
+   "id": "9R2F-FMH-0049-1",
+   "wp": "9R2F-FMH",
+   "image": 49,
+   "side": "R",
+   "event": "baptism",
+   "date": "baptised Aug 1882",
+   "date_iso": "1882-08-27",
+   "year": 1882,
+   "form": "Defrances-/chi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Josephus"
+    },
+    {
+     "role": "father",
+     "name": "Matthaeus Lazaro qm Matthaei, agricola"
+    },
+    {
+     "role": "mother",
+     "name": "**Lucia n. Defranceschi**"
+    },
+    {
+     "role": "named",
+     "name": "patrina Maria filia Nicolai Vojak"
+    },
+    {
+     "role": "named",
+     "name": "obstetrix **Magdalena va Defranceschi**"
+    },
+    {
+     "role": "baptiser",
+     "name": "B. Košara adm. par. excurrens"
+    }
+   ],
+   "note": "Two Defranceschi in one entry (mother and midwife).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-KXQ8"
+  },
+  {
+   "id": "9R2F-FMH-0049-2",
+   "wp": "9R2F-FMH",
+   "image": 50,
+   "side": "R",
+   "event": "baptism",
+   "date": "30 Novembris 1884",
+   "date_iso": "1884-11-30",
+   "year": 1884,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Catharina"
+    },
+    {
+     "role": "father",
+     "name": "Lazar Matthaus qm Matthaei, agricola"
+    },
+    {
+     "role": "mother",
+     "name": "**Defranceschi Lucia qm Thoma** (the name continues \"Tho-/ma\")"
+    },
+    {
+     "role": "patrini",
+     "name": "Matthaeus Zuccon Joannis et Euphemia filia Matthaei Radolović"
+    },
+    {
+     "role": "baptiser",
+     "name": "B. Košara"
+    }
+   ],
+   "note": "Gives Lucia's father: Thoma (deceased). A pasted printed notice from the R. Prefettura (1923) covers the upper rows; later Pula slips (1954) stand beside the row above. Repeats on 0051-0053 as further exposures.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-KX87"
+  },
+  {
+   "id": "9R2F-FMH-0049-3",
+   "wp": "9R2F-FMH",
+   "image": 55,
+   "side": "L",
+   "event": "baptism",
+   "date": "24 Februarii 1886",
+   "date_iso": "1886-02-24",
+   "year": 1886,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "3",
+   "people": [
+    {
+     "role": "named",
+     "name": "infant Mathias"
+    },
+    {
+     "role": "father",
+     "name": "**Defranceschi Antonius filius Antonii, e Lici-/niana** [Ližnjan/Lisignano as written], operarius(?) (word under the line, as written \"opearius\")"
+    },
+    {
+     "role": "mother",
+     "name": "Radešić Euphemia q.m Antonii, e Porgnana, parochia Barbana"
+    },
+    {
+     "role": "named",
+     "name": "patrina Buić Maria filia Caroli, agricola"
+    },
+    {
+     "role": "named",
+     "name": "obstetrix Agatha Rakić"
+    },
+    {
+     "role": "baptiser",
+     "name": "Blasius Košara"
+    }
+   ],
+   "note": "A second Defranceschi line in Pomer, from Ližnjan. The 1885 marriage (ZNT_0025 below) gives his father Antonius, his mother Škifić Maria. Repeats on 0056 L (second exposure).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-KXDP"
+  },
+  {
+   "id": "9R2F-FMH-0057-1",
+   "wp": "9R2F-FMH",
+   "image": 62,
+   "side": "R",
+   "event": "baptism",
+   "date": "12 Martii 1890",
+   "date_iso": "1890-03-12",
+   "year": 1890,
+   "form": "[word] De Franc-/sec",
+   "page": "",
+   "entry": "7",
+   "people": [
+    {
+     "role": "child",
+     "name": "Maria"
+    },
+    {
+     "role": "father",
+     "name": "**Stephanus Buić, filius [Megnakna?] De Franc/sec** (note)"
+    },
+    {
+     "role": "mother",
+     "name": "Emilia nata Kosara"
+    },
+    {
+     "role": "named",
+     "name": "patrina Euphemia nata Zuccon"
+    },
+    {
+     "role": "midwife",
+     "name": "Justina Vojak non examinata"
+    },
+    {
+     "role": "baptiser",
+     "name": "Don Andreas Bylica Administrator"
+    }
+   ],
+   "note": "Not a baptism of a Defranceschi child; a note on the father. First word cannot be read (it could be a form of Magdalenae, which would fit the house number 33 and Stephanus b. 1859 of FMH_0017 #1, inf only). The ending (-sec/-aec) is not settled, so De Francesco, Defranceschi and Defrancisci stay open. Left as uncertain.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-KX85"
+  },
+  {
+   "id": "9R2F-6YM-0001-2",
+   "wp": "9R2F-6YM",
+   "image": 8,
+   "side": "R",
+   "event": "death",
+   "date": "5 Aprile 1858",
+   "date_iso": "1858-04-05",
+   "year": 1858,
+   "form": "Tomaso Defranc?chi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Tomaso Defranc?chi**, male, Catholic, age 57, cause Tifo"
+    },
+    {
+     "role": "named",
+     "name": "no parents or spouse written"
+    },
+    {
+     "role": "named",
+     "name": "parish priest Bartholomaeus Piz signs the page"
+    }
+   ],
+   "note": "House 33 and the Christian name match Thomas Defranceski, whose widow Magdalena appears in 1859 (FMH_0017 #1); born about 1801 by the age (inf).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-V9ZV"
+  },
+  {
+   "id": "9R2F-6YM-0009-1",
+   "wp": "9R2F-6YM",
+   "image": 9,
+   "side": "L",
+   "event": "death",
+   "date": "12",
+   "date_iso": "1861-09-12",
+   "year": 1861,
+   "form": "Defranc?eski/-ceschi",
+   "page": "",
+   "entry": "",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Michael Defranc?eski**, \"filius Defuncti Thomae\", male, 14 years, cause \"e febre maligna\""
+    },
+    {
+     "role": "named",
+     "name": "no village or priest"
+    }
+   ],
+   "note": "A son of Thomas (dead by 1861), house 33 (inf). Not seen in the baptism book as yet.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QSQ-G99F-V9F5"
+  },
+  {
+   "id": "9R2F-6YM-0025-1",
+   "wp": "9R2F-6YM",
+   "image": 30,
+   "side": "L",
+   "event": "death",
+   "date": "1ma Martii 1873",
+   "date_iso": "1873-03",
+   "year": 1873,
+   "form": "Defrances-/schi",
+   "page": "",
+   "entry": "4",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Antonius Matheus**, \"filius legit. Mathei Lazaro et Luciae Defranceschi\", Agricolae, aged 2 y 6 m 24 d, cause \"Sgorgo pali ogni[o]\""
+    },
+    {
+     "role": "priest",
+     "name": "Anto. Can. Grgurinić"
+    }
+   ],
+   "note": "This is the child baptised 14 Aug 1870 (FMH_0033 #4).",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-V9QZ"
+  },
+  {
+   "id": "9R2F-6YM-0041-1",
+   "wp": "9R2F-6YM",
+   "image": 43,
+   "side": "L",
+   "event": "death",
+   "date": "died 27 Septembris 1899",
+   "date_iso": "1899-09-27",
+   "year": 1899,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "8",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Matthaeus Lezer** [Lazar], q. Matthaei, **maritus Luciae Defranceschi**, agricola, age 62 y 11 m 20 d, cause Consumptio"
+    },
+    {
+     "role": "priest",
+     "name": "Joannes Jerco admin. par"
+    }
+   ],
+   "note": "Gives the husband's death; Lucia is alive in 1899. No parents of Lucia.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-V9QM"
+  },
+  {
+   "id": "9R2F-6YM-0041-2",
+   "wp": "9R2F-6YM",
+   "image": 48,
+   "side": "L",
+   "event": "death",
+   "date": "20 Aprilis 1903",
+   "date_iso": "1903-04-20",
+   "year": 1903,
+   "form": "Kalan",
+   "page": "",
+   "entry": "of",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Thomas Kalan, Josephi, e Ledenice in Croatia, murator, viduus**"
+    },
+    {
+     "role": "named",
+     "name": "his wife Maria Slipčević Promontorensis d. 7/2 1899 [7 Feb], nulla prole relicta"
+    },
+    {
+     "role": "named",
+     "name": "born 12/2 1858"
+    },
+    {
+     "role": "named",
+     "name": "age 45"
+    },
+    {
+     "role": "named",
+     "name": "cause remota alcoholismus, proxima casus in mare ad insulam Bogetić(?)"
+    },
+    {
+     "role": "priest",
+     "name": "Joannes Barbalić par"
+    }
+   ],
+   "note": "DUPLICATE in effect of the archive's commit 1d56ae9f (Pomer death book image 47, p. 44): verification, not discovery. Kalan is a \"decide per record\" form.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-VBX"
+  },
+  {
+   "id": "9R2F-6YM-0049-1",
+   "wp": "9R2F-6YM",
+   "image": 53,
+   "side": "R",
+   "event": "death",
+   "date": "10 Februarii 1908",
+   "date_iso": "1908-02-10",
+   "year": 1908,
+   "form": "(Defranc?esthi)\" in brackets, struck or smudged and with \"Buich\" written ABOVE it; first letters De-fran- clear, ending -esthi/-eschi not settled",
+   "page": "",
+   "entry": "of",
+   "people": [
+    {
+     "role": "named",
+     "name": "**Martinus** (bracketed Defranc?esthi, corrected to Buich), aged 10 days, son of **Stephanus et Aemiliae Kosara** [the reader had Rožara"
+    },
+    {
+     "role": "named",
+     "name": "I read Kosara, which agrees with FMH_0057 \"Emilia nata Kosara\"], cause debilitas (mater aegrotabat)"
+    },
+    {
+     "role": "priest",
+     "name": "Joannes Barbalić par"
+    }
+   ],
+   "note": "The scribe first wrote Defranceschi, then replaced it with Buić: the child is a Buić in the final form (so no Defranceschi child). It ties to FMH_0057 #1: Stephanus Buić m. Emilia Kosara, with a \"De Franc-\" note on his name.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-V9FP"
+  },
+  {
+   "id": "9R2F-ZNT-0009-1",
+   "wp": "9R2F-ZNT",
+   "image": 10,
+   "side": "L",
+   "event": "marriage",
+   "date": "16 Agosto 1843",
+   "date_iso": "1843-08-16",
+   "year": 1843,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "2",
+   "people": [
+    {
+     "role": "named",
+     "name": "sponsus **Tommaso Defranceschi**, rustico, gm Michele, nubile, of Pomer, age 43, house (Casa) 5"
+    },
+    {
+     "role": "named",
+     "name": "sponsa Maddalena Buich gm Paolo, rustica, house 28, age 27, celibe"
+    },
+    {
+     "role": "witnesses",
+     "name": "Matteo Zuccon agente comunale and Antonio Giacopilla nonzolo of Pomer"
+    },
+    {
+     "role": "named",
+     "name": "documents \"permesso politico\" and certificate of Christian doctrine"
+    },
+    {
+     "role": "priest",
+     "name": "Domenico Bujanich (margin)"
+    }
+   ],
+   "note": "Same couple as the baptisms of 1844, 1847, 1852.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-L99F-V9F5"
+  },
+  {
+   "id": "9R2F-ZNT-0033-1",
+   "wp": "9R2F-ZNT",
+   "image": 37,
+   "side": "R",
+   "event": "marriage",
+   "date": "2 Julii 1905",
+   "date_iso": "1905-07-02",
+   "year": 1905,
+   "form": "Defranceschi",
+   "page": "",
+   "entry": "of",
+   "people": [
+    {
+     "role": "named",
+     "name": "sponsus Joannes Zuccon, operarius, of Pomer, age 25, b. 8 Apr 1880"
+    },
+    {
+     "role": "named",
+     "name": "sponsa Catharina Lazar, agricola, of Pomer, age 20, b. 29 Nov 1884"
+    },
+    {
+     "role": "named",
+     "name": "parents of the sponsa **Mathaeus Lazar, agricola, and Lucia Defranceschi**, catholica"
+    },
+    {
+     "role": "named",
+     "name": "parents of the sponsus Antonius Zuccon, piscator, and Euphemia Kirac"
+    },
+    {
+     "role": "witnesses",
+     "name": "Antonius Hrvatin (aeditus, fil. Antonii) and Petrus Mihovilović (operarius, Antonii)"
+    },
+    {
+     "role": "priest",
+     "name": "Joannes Barbalić par"
+    }
+   ],
+   "note": "Defranceschi stands for the bride's mother (her maiden name). Catharina is the baby of 30 Nov 1884 (FMH_0049 #2), age 20 by the 29 Nov 1884 birth.",
+   "grade": "doc",
+   "status": "confirmed",
+   "ark": "3QS7-899F-V952"
   },
   {
    "id": "9R2H-BZF-0001-1",
@@ -1398,41 +3188,6 @@
    "ark": "3QS7-899X-K47J"
   },
   {
-   "id": "9R2H-BZF-0033-13",
-   "wp": "9R2H-BZF",
-   "image": 40,
-   "side": "R",
-   "event": "baptism,",
-   "date": "Addi 27 Gennaro 1839",
-   "date_iso": "1839-01-27",
-   "year": 1839,
-   "form": "De-/franceschi",
-   "page": "67",
-   "entry": "",
-   "people": [
-    {
-     "role": "named",
-     "name": "Filomena, daughter of Pietro Benussi fu Francesco and Giacoma Delton di Giacomo fu Andrea, from Dignano, born 24 Gen"
-    },
-    {
-     "role": "baptised by",
-     "name": "me Arciprete"
-    },
-    {
-     "role": "godparents",
-     "name": "Francesco Consolich fu Natale and Maria Defranceschi fu Giuseppe da Dignano, now wife of Giovanni Moscarda fu Antonio"
-    },
-    {
-     "role": "named",
-     "name": "Tesser"
-    }
-   ],
-   "note": "",
-   "grade": "doc",
-   "status": "confirmed",
-   "ark": "3QS7-899X-K47J"
-  },
-  {
    "id": "9R2H-BZF-0041-1",
    "wp": "9R2H-BZF",
    "image": 44,
@@ -1591,45 +3346,6 @@
    "grade": "doc",
    "status": "confirmed",
    "ark": "3QS7-L99X-KWPJ"
-  },
-  {
-   "id": "9R2H-BZF-0049-1",
-   "wp": "9R2H-BZF",
-   "image": 53,
-   "side": "R",
-   "event": "baptism,",
-   "date": "Fasana 3 Marzo 1844",
-   "date_iso": "1844-03-03",
-   "year": 1844,
-   "form": "D?franceschi",
-   "page": "93",
-   "entry": "13",
-   "people": [
-    {
-     "role": "named",
-     "name": "Stefano, legitimate son of Giovanni Moscarda, marinaio, and Maria D[?]franceschi of Dignano"
-    },
-    {
-     "role": "baptised by",
-     "name": "the undersigned"
-    },
-    {
-     "role": "godparents",
-     "name": "Giovanni Beltrame and Francesca Trolis his wife, possidenti"
-    },
-    {
-     "role": "named",
-     "name": "levatrice Maria Gobbi"
-    },
-    {
-     "role": "named",
-     "name": "Calegari Matteo arciprete-parroco"
-    }
-   ],
-   "note": "CONFIRMED on the surname: the same Maria Defranceschi, wife of Giovanni Moscarda, as in 1834-1841 and 1849 (house no. 44 as in 0061 R #2); the e is not visible",
-   "grade": "doc",
-   "status": "confirmed",
-   "ark": "3QSQ-G99X-K466"
   },
   {
    "id": "9R2H-BZF-0057-1",
@@ -4032,41 +5748,6 @@
    "grade": "doc",
    "status": "confirmed",
    "ark": "3QS7-L99X-KW45"
-  },
-  {
-   "id": "9R2X-T36-0017-1",
-   "wp": "9R2X-T36",
-   "image": 19,
-   "side": "R",
-   "event": "baptism",
-   "date": "4 Jan 1815",
-   "date_iso": "1815-01-04",
-   "year": 1815,
-   "form": "Franceschi",
-   "page": "17",
-   "entry": "199",
-   "people": [
-    {
-     "role": "godfather",
-     "name": "(\"compadre alla sacra fonte\") Vitorio Franceschi of Fasana"
-    },
-    {
-     "role": "child",
-     "name": "Basilio (boy), born 4 Jan 1815"
-    },
-    {
-     "role": "father",
-     "name": "Giuseppe Dracovich, mother Teodora, \"abitanti di Peroi\""
-    },
-    {
-     "role": "named",
-     "name": "baptised and chrismed by D. Giovanni Vuinovich, chaplain of the church of S. Spiridione"
-    }
-   ],
-   "note": "a Vittorio de Franceschi, campanaro of Fažana, died 1825 (HIT Y47_0009 #1): the same man is possible (inf, same given name and parish, not shown).",
-   "grade": "doc",
-   "status": "confirmed",
-   "ark": "3QS7-899F-D7RF"
   }
  ]
 }
