@@ -8,6 +8,7 @@ import Plates from "../../components/Plates.astro";
 import Lightbox from "../../components/Lightbox.astro";
 import allplates from "../../data/plates.json";
 import names from "../../data/names.json";
+import regdata from "../../data/register-entries.json";
 export function getStaticPaths(){
   return places.map(p=>({params:{slug:p.slug},props:{p}}));
 }
@@ -16,6 +17,7 @@ const mine = allplates.filter(x => x.id === `place-${p.slug}` || x.id.startsWith
 const r = p.registers;
 const census = names.census1945.rows.filter(x=>x[1]===p.name);
 const alt=Object.entries(p.alt||{});
+const vols=Object.entries(regdata.volumes).filter(([wp,v])=>v.placeSlug===p.slug).map(([wp,v])=>({wp,...v,n:regdata.entries.filter(e=>e.wp===wp&&e.status==="confirmed").length}));
 const langName={it:"Italian",de:"German",fur:"Friulian",other:"also written"};
 ---
 <Base title={p.name} eyebrow={alt.map(([k,v])=>v).join(" · ") || "Place"} dek={p.lead}>
@@ -56,6 +58,14 @@ const langName={it:"Italian",de:"German",fur:"Friulian",other:"also written"};
 
 {mine.length > 0 && <><Plates ids={mine.map(x => x.id)} cols={1} /><Lightbox /></>}
 
+
+{vols.length>0 && <section class="blk">
+  <h2>Entries read in the books</h2>
+  <p class="dek">Every entry that names the family, checked on the page, book by book.</p>
+  <ul style="list-style:none;padding:0;margin-top:14px;font-family:var(--sans);font-size:15px">
+    {vols.map(v=>(<li style="padding:6px 0"><a href={`/volumes/${v.wp}/`}>{v.title}</a> <span style="font-family:var(--mono);font-size:12px">· {v.n} {v.n===1?"entry":"entries"}</span></li>))}
+  </ul>
+</section>}
 
 {r && <section class="blk">
   <h2>The registers</h2>

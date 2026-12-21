@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "site", "src", "data")
 sys.path.insert(0, os.path.join(ROOT, "site", "node_modules", "@daviddef", "archive-kit", "kit", "tools"))
 from searchkit import fold   # noqa: E402  the same folding the search box applies to what is typed
-OWNED = {"Person", "Register reading"}
+OWNED = {"Person", "Register reading", "Register entry"}
 
 def p(name): return os.path.join(DATA, name)
 def load(name):
@@ -80,8 +80,25 @@ for fn, keys, href in SECTIONS:
                 "q": fold(plain(row["lab"]) + " " + body)[:1400],
             })
 
-out = kept + people + readings
+# ---- every entry of the register volumes (/volumes/<waypoint>/#eN), same order and numbering as the page ----
+entries_out = []
+if os.path.exists(p("register-entries.json")):
+    reg = load("register-entries.json")
+    for wp, v in reg["volumes"].items():
+        ev = sorted([e for e in reg["entries"] if e["wp"] == wp and e.get("status") == "confirmed"],
+                    key=lambda e: (e.get("date_iso") or "", e["image"]))
+        for i, e in enumerate(ev, 1):
+            who = " ".join(pp["name"] for pp in e.get("people", []))
+            entries_out.append({
+                "k": "Register entry",
+                "t": "%s, %s %s" % (e["form"], e["event"], e["date"]),
+                "s": "%s · %s" % (v["place"], plain(v["title"])[:60]),
+                "h": "/volumes/%s/#e%d" % (wp, i),
+                "q": fold(plain(" ".join([e["form"], e["event"], e["date"], v["place"], who, e.get("note") or ""])))[:1400],
+            })
+
+out = kept + people + readings + entries_out
 with open(p("searchindex.json"), "w") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 
-print(f"kept {len(kept)} · people {len(people)} · readings {len(readings)} · total {len(out)}")
+print(f"kept {len(kept)} · people {len(people)} · readings {len(readings)} · register entries {len(entries_out)} · total {len(out)}")
