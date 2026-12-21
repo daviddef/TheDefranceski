@@ -80,6 +80,8 @@ HAND_EDITED = {
 # check-evidence.py ...) is the guard; scanning them here would only meet the homonyms of a family that
 # reuses its names, and a fix would be undone by the next run of the generator.
 GENERATED = {
+    # 22 December 2026: the register volumes (/volumes/), written by scripts/build-register-entries.py from the triage files, never typed.
+    "register-entries.json",
     # 12 November 2026 (the Atlas-overlap trim): archive parish name -> Record Atlas place id, written by scripts/build-atlas-place-ids.py
     # from the Atlas's places.json, never typed. Names of parishes only; no person is in it.
     "atlas-places.json",
