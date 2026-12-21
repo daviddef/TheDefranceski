@@ -61,6 +61,14 @@ def main():
         for st in (p.get('route') or []):
             if st[0] not in places: errs.append('%s: route stop %r is not in atlas-data' % (p['id'], st[0]))
         if not p.get('bp'): errs.append('%s has no birth place' % p['id'])
+        # a place of death is stated only where the data has one (the viewer never puts the birth place in its stead)
+        if p.get('dpu') and (p.get('dp') or p.get('my')): errs.append('%s: marked as having no death place drawn (dpu) but carries dp or a move year' % p['id'])
+        if p.get('dy') is not None and not p.get('dp') and not p.get('dpu'): errs.append('%s: dead, with neither a death place nor the dpu mark' % p['id'])
+        if p.get('dpt') and not p.get('dpu'): errs.append('%s: carries the words of an unplaced death place (dpt) without dpu' % p['id'])
+        if p.get('my') and not p.get('dp'): errs.append('%s: has a move year and no place moved to' % p['id'])
+        rt = p.get('route')
+        if rt and p.get('dp') and (len(rt) < 3 or rt[-1][0] != p['dp']): errs.append('%s: a route with a death place needs three or more stops ending there' % p['id'])
+        if rt and len(rt) < 2: errs.append('%s: a route of fewer than two stops' % p['id'])
         if p.get('by') is None: errs.append('%s has no birth year' % p['id'])
         if p.get('dy') is not None and p['by'] is not None and not (p['by'] <= p['dy'] <= p['by'] + 125): errs.append('%s: impossible life %s-%s' % (p['id'], p['by'], p['dy']))
         if p['by'] and p['by'] > NOW: errs.append('%s born in the future' % p['id'])
@@ -71,7 +79,7 @@ def main():
             if c not in P: errs.append('%s: child %s missing' % (p['id'], c))
         if p.get('dy') is None:   # living
             if pol == 'omit': errs.append('%s is living but the policy is omit' % p['id'])
-            if p.get('given') or p.get('occ') or p.get('srcs') or p.get('dp'): errs.append('%s is living and carries personal details' % p['id'])
+            if p.get('given') or p.get('occ') or p.get('srcs') or p.get('dp') or p.get('dpt') or p.get('dya'): errs.append('%s is living and carries personal details' % p['id'])
         elif p['by'] and p['by'] > NOW - 100 and p['dy'] is None: errs.append('%s recent birth without death' % p['id'])
     for u in t.get('undrawn', []):
         if u['id'] in L: errs.append('%s is in the not-drawn list and is a living row' % u['id'])
