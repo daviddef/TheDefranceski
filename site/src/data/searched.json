@@ -40365,7 +40365,7 @@
   },
   {
    "when": "22 Dec 2026",
-   "outcome": "nothing",
+   "outcome": "partial",
    "walked": false,
    "logOnly": true,
    "tags": [
@@ -40388,7 +40388,7 @@
   },
   {
    "when": "22 Dec 2026",
-   "outcome": "nothing",
+   "outcome": "partial",
    "walked": false,
    "logOnly": true,
    "tags": [
@@ -40408,6 +40408,42 @@
    "dest": "Sv. Petar u Šumi",
    "what": "Reader pass over all 125 images (16 chunks of 8): no entry of the name in any column of what the readers could read",
    "got": "**Read at reader level, not a walk, so not a nil.** Terms tried (the readers' list from the Record Atlas catalogue, cover exit 0 for Defranceschi, Kalanj and Kovačina): the Defranceschi forms including Defanceschi, Defrancesco, d'Franceschi, Defranesjki and Defranisjki; the Kalanj, Kalan and Kallan forms; the Kovačina forms; and the look-alike leads Franceski, Franceskić, Franeskii, plain Franceschi and the byname Calan. One reader hit opened on the original image and ruled out: 12 October 1893, page 224, entry 54, godfather Josephus Pamić's wife «Aña Mi. Kulan» reads **Kulan** (the second letter is u), so it is a near-name, not Kalan. Near-names read and not counted: Kalčić, Banovac, Pamić, Zgrablić, Udovičić, Turčinović."
+  },
+  {
+   "when": "22 Dec 2026",
+   "outcome": "found",
+   "walked": false,
+   "tags": [
+    "defranceschi",
+    "familysearch",
+    "reader pass",
+    "Žminj",
+    "Gimino",
+    "births",
+    "margin notes",
+    "marriage notes",
+    "original images"
+   ],
+   "next": "Worklist 373: the Žminj marriage books of 1890 and 1921 for a Defranc… groom, the Kliman (house 613) and Moschen (house 48) families, and the Žminj deaths and births for a Defranceschi household.",
+   "key": "src/zminj-births-9r2x-166-two-defranceschi-marriage-notes-22-dec-2026",
+   "src": "Births 1853–1884 of Žminj (Gimino; FamilySearch 9R2X-166, film 392413002): two later marriage notes in the margins of baptism entries, opened on the original images",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99F-67H6?wc=9R2X-166",
+   "waypoint": "9R2X-166",
+   "pages": "images 66 and 132",
+   "dest": "Žminj",
+   "what": "The reader pass's hits on a surname beginning Defranc…, zoomed on the original image at the level of the whole cell; a triage of two entries, not a walk",
+   "got": "**Two marriage notes in a baptism book; no baptism of a Defranceschi, and neither groom is named.** (1) **Image 66 left, page 117, entry 46** (house 613; Lucia, daughter of Matthaeus Kliman and Maria, baptised on the 28th of March 1863, the month from the page): a pencil note «20/10 1890 copulata cum [first word not settled] Defranc(e)sch…» (the ending probably -eschi, its last letters not settled), so Lucia Kliman married a man named Defranc… on 20 October 1890 (`inf`); the ink «Entr. 27/9 90» in the left margin is not read. (2) **Image 132 right, page 252, entry 54** (house 48; Maria Antonia, daughter of Paschalis Moschen(i)?, mason, and Philomena Mohorović, baptised 15 April 1873 by Franciscus Orlić): a black-ink note of a later hand «16/4 1921 cu Defranc(…)» and a word beneath it (Vorver… or Verena, a place or a given name, not settled), so Maria Antonia Moschen married a man named Defranc… on 16 April 1921 (`inf`). Both are notes, not marriage entries: no groom's given name, age, place or parents, and the ending of the surname is open (Defranceschi, Defranceski or the Defranca of the Čepić family are all possible). **No man is joined to anyone in the roster or to any line**, and the two brides are told at page level only (no roster entry). Not a nil for anything: the book was not walked. The Žminj marriage books are not in the FamilySearch catalogue this archive holds (births 1853–1884 and deaths 1716–1774 only) and the Pazin archive list has no Žminj row: to look for, not proved absent.",
+   "ev": [
+    [
+     "/places/zminj/",
+     "Žminj: the two marriage notes of 1890 and 1921"
+    ],
+    [
+     "/places/svetvincenat/",
+     "Svetvinčenat: the smith of Gimino, and the Žminj notes beside him"
+    ]
+   ],
+   "nobody": true
   }
  ]
 }
