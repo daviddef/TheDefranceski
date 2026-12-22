@@ -7,6 +7,10 @@ Only CONFIRMED / CORRECTED hits become entries (status "confirmed"); UNREADABLE 
 DUPLICATE are dropped. A reader lead that was never triaged is never published.
 Only forms of the name (Defranceschi, De Franceschi, da Franceschi, Defrancesco, Kalanj, Kovačina ...) are written: plain Franceschi, house bynames, Franceski and look-alikes are not.
 Living rule: no entry dated at or after the living cutoff (this year - 80) is written.
+Forms are judged after the scribe's line-break hyphens are taken out («De-/franceschi», «Defran-/ceschi»), and a -ski ending counts when it
+follows de/di/da («Defranceski» is the Atlas's own same-family form; a bare «Franceski» is not). A hit that says «same entry as #n» is not a second
+event: its people are added to entry n. Readings the triage got wrong on the image are corrected in data/register-entry-overrides.json (each with
+its reason), never by hand in the output.
 Run:  python3 -I scripts/build-register-entries.py [--scans DIR] [--check]
 """
 import sys, os, re, json, glob, datetime
@@ -14,6 +18,7 @@ import sys, os, re, json, glob, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'site/src/data/register-entries.json')
+OVERRIDES = os.path.join(ROOT, 'data/register-entry-overrides.json')
 SCANS = os.path.expanduser('/Volumes/DJ - Crucial - 4TB-SSD/Claude Projects/Family Projects/_scans')
 if '--scans' in sys.argv: SCANS = sys.argv[sys.argv.index('--scans') + 1]
 CUTOFF = datetime.date.today().year - 80
@@ -69,6 +74,8 @@ def main():
         for line in txt.splitlines():
             if not line.startswith('HIT '): continue
             c = [s.strip() for s in line.split(' | ')]
+            if len(c) == 7 and re.search(r'spelling "', c[2]):  # the spelling written into the verdict cell, no column of its own
+                c = c[:2] + [c[2].split()[0], re.search(r'spelling "([^"]+)"', c[2]).group(1)] + c[3:5] + [''] + c[5:]
             if len(c) == 7: c.insert(6, '')  # a line with no page/entry field
             if len(c) < 8: print('short line', line[:80]); continue
             m = re.match(r'HIT (\S+?)_(\d+) #(\d+)', c[0]); im = re.match(r'image (\d+)\s*([LR])?', c[1])
@@ -78,7 +85,18 @@ def main():
             if verdict == 'UNREADABLE': unsettled[wp] = unsettled.get(wp, 0) + 1
             if verdict not in ('CONFIRMED', 'CORRECTED'): continue
             form = re.sub(r'^"|"$', '', c[3].split(' (')[0]).replace(' / ', '').strip('"')
-            if not re.search(r"\b(de|da|di)[ -]?'?franc|d'franc|defranc|kalan|kovačin|kovacin", form, re.I) or re.search(r'francesk|calan|kalač', form, re.I): continue
+            form = re.sub(r'-/\s*', '', form)  # the scribe's line break: «De-/franceschi» is «Defranceschi»
+            flat = re.sub(r"[-/\s]+", '', form).lower()
+            if not re.search(r"(de|da|di)'?franc|d'franc|defanc|kalan|kovačin|kovacin", flat) or re.search(r'calan|kalač', flat): continue
+            if re.search(r'francesk', flat) and not re.search(r'(de|da|di)francesk', flat): continue  # a bare Franceski is not the name
+            ref = re.match(r'same entry as #(\d+)', c[4])
+            if ref:  # one entry read through several cells: its people join the first hit, no second event
+                tgt = next((e for e in entries if e['id'] == f'{wp}-{chunk}-{ref.group(1)}'), None)
+                if tgt:
+                    t7 = c[3].strip('"') if c[7].startswith('notes:') else re.sub(r'^father of the groom: ', 'father ', c[7])
+                    for pp in people(t7):
+                        if pp['name'] and all(pp['name'] != q['name'] for q in tgt['people']): tgt['people'].append(pp)
+                    continue
             yr, d_iso = iso(c[5])
             if yr is None or yr >= CUTOFF: continue
             pg = re.search(r'page\s+([\w/ ]+?)(?:,|$)', c[6]); en = re.search(r'entry\s+(\w+)', c[6])
@@ -97,6 +115,21 @@ def main():
             })
             volout.setdefault(wp, {'title': v.get('title', wp), 'place': places.get(parish, parish.title()), 'placeSlug': parish,
                                    'from': v.get('from'), 'to': v.get('to'), 'note': '', 'read': 'entries that name the family, checked on the page'})
+    # readings the triage got wrong on the image, corrected with their reasons (data/register-entry-overrides.json)
+    ov = json.load(open(OVERRIDES)) if os.path.exists(OVERRIDES) else {}
+    byid = {e['id']: e for e in entries}
+    for eid, o in ov.items():
+        if eid.startswith('_'): continue
+        e = byid.get(eid)
+        if not e: print('override for an entry not built:', eid); continue
+        for k, v in (o.get('set') or {}).items(): e[k] = v
+        for a, b in o.get('replace') or []:
+            hit = False
+            for pp in e['people']:
+                if a in pp['name']: pp['name'] = pp['name'].replace(a, b); hit = True
+            if a in (e.get('note') or ''): e['note'] = e['note'].replace(a, b); hit = True
+            if not hit: print('override text not found:', eid, a)
+        if o.get('note'): e['note'] = (e['note'] + ' | ' if e.get('note') else '') + o['note']
     for wp, n in unsettled.items():
         if wp in volout: volout[wp]['unsettled'] = n
     for wp, v in volout.items():

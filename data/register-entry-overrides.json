@@ -1,0 +1,32 @@
+{
+ "_about": "Readings the triage (scans/_reads/triage/*.md, outside this repository, read-only) got wrong, corrected after a second look at the ORIGINAL image on 22 December 2026. scripts/build-register-entries.py applies these to site/src/data/register-entries.json; the output is never hand-edited. Each row names the image, what the triage read, what the page says, and the reason.",
+ "9R26-BZF-0001-1": {
+  "why": "Image 5 left: the entries of the page run «Adi 8 9bre 1791», «Adi 18 9bre», «Adi 24 9bre» (this one, Mattio de Franceschi), «Adi 26 Xbre 1791», «Adi 5 Genaro 1792». November, then December, then January: the month of this entry is 9bre (November), not 8bre. The 16 November 2026 reading (24 November, born the 22nd) stands.",
+  "set": {"date": "Adi 24 9bre 1791", "date_iso": "1791-11-24"},
+  "note": "Re-read 22 December 2026 on the original: the month is 9bre (November), between «Adi 18 9bre» and «Adi 26 Xbre»; the triage's 8bre (October) was a misreading."
+ },
+ "9R26-BZF-0009-1": {
+  "why": "Image 9 left: «Adi 3 Maggio 1794», the child «nato li 2 del corrente» (the day before). The preceding entries are 27 Febro, 9 Marzo, 19 Marzo; the next is 27 Maggio. A single figure 3, not 13; born the 2nd, not the 12th. The 16 November 2026 reading (baptised 3 May, born the 2nd) stands.",
+  "set": {"date": "Adi 3 Maggio 1794", "date_iso": "1794-05-03"},
+  "replace": [["born 12 May", "born 2 May"]],
+  "note": "Re-read 22 December 2026 on the original: «Adi 3 Maggio», born «li 2 del corrente»; the triage's 13 May and 12 May were misreadings."
+ },
+ "9R26-BZF-0025-2": {
+  "why": "Image 30 right, 17 December 1812: the child's first word is the same word, in the same hand, as the first word of the entry above it (8 Nov 1812, Nadalina, daughter of Zuanne Rachich); it ends -lina, not -lena. The 16 November 2026 reading (Nadalina) stands; the first letter (N or M) is not settled, and the triage read Maddalena.",
+  "replace": [["Maddalena, born 14 Dec", "Nadalina, born 14 Dec"]],
+  "note": "Re-read 22 December 2026: the triage read «Maddalena»; the word ends -lina and matches the entry above it on the page, so it is kept as Nadalina (N/M of the first letter unsettled; the Nadalina «di Gregorio» of 1832 fits)."
+ },
+ "9R26-BZF-0049-2": {
+  "why": "Image 55 left: the entry is headed «Promontore li 10 Settembre 1827»; the text says the child was born «li 4 detto», baptised at home «il giorno 5 corrente» because she was in danger of death, and that the ceremonies were supplied «oggi» (the 10th). So 5 September is the home baptism and 10 September the day of the entry; both dates stand.",
+  "note": "Re-read 22 December 2026: born 4 Sep, baptised at home 5 Sep, ceremonies supplied and the entry dated 10 Sep 1827."
+ },
+ "9R26-BZX-0017-3": {
+  "why": "Image 23 right: the bride's first name is written with a flourished O and an l: «Olgatha Rakich», not «Agatha». Her parents Joannes Rakich Editus and Michaela Defranceski; the groom Josephus Premate's parents Antonius Premate and Maria Defranceski (the groom's mother is named in the cell).",
+  "replace": [["Agatha Rakich", "Olgatha Rakich"]],
+  "note": "Re-read 22 December 2026: the bride is «Olgatha» (flourished O, then l), not Agatha."
+ },
+ "9R26-BZX-0081-1": {
+  "why": "Image 82 left: the groom's age cell, written up the column, ends «… Febr. 1858»; the figure before the 2 is a short stroke that may be a 1 (12) or a stray mark: it is not settled from the cell alone. The Ledenice baptism says born 12 February 1858.",
+  "replace": [["b. 2 Febr. 1858", "b. [1]2 Febr. 1858, the figure before the 2 unsettled"], ["groom \"2 Febr. 1858\"", "groom \"[1]2 Febr. 1858\" (first figure unsettled)"]]
+ }
+}
