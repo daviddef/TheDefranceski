@@ -86,8 +86,8 @@ def main():
             if verdict not in ('CONFIRMED', 'CORRECTED'): continue
             form = re.sub(r'^"|"$', '', c[3].split(' (')[0]).replace(' / ', '').strip('"')
             form = re.sub(r'-/\s*', '', form)  # the scribe's line break: «De-/franceschi» is «Defranceschi»
-            flat = re.sub(r"[-/\s]+", '', form).lower()
-            if not re.search(r"(de|da|di)'?franc|d'franc|defanc|kalan|kovačin|kovacin", flat) or re.search(r'calan|kalač', flat): continue
+            flat = re.sub(r"[-/\s\[\]()?]+", '', form).lower()   # also bracketed or doubtful letters: De[fr]anceschi, Defran?sjki
+            if not re.search(r"(de|da|di)'?franc|d'franc|defanc|defran\w{0,3}sjki|kalan|kovačin|kovacin", flat) or re.search(r'calan|kalač', flat): continue
             if re.search(r'francesk', flat) and not re.search(r'(de|da|di)francesk', flat): continue  # a bare Franceski is not the name
             ref = re.match(r'same entry as #(\d+)', c[4])
             if ref:  # one entry read through several cells: its people join the first hit, no second event
@@ -99,7 +99,7 @@ def main():
                     continue
             yr, d_iso = iso(c[5])
             if yr is None or yr >= CUTOFF: continue
-            pg = re.search(r'page\s+([\w/ ]+?)(?:,|$)', c[6]); en = re.search(r'entry\s+(\w+)', c[6])
+            pg = re.search(r'(?:page|p\.)\s+([\w/ ]+?)(?:,|$)', c[6]); en = re.search(r'entry\s+(\w+)', c[6])
             v = vols.get(wp, {}); parish = v.get('parish', ''); arks = None
             try: arks = json.load(open(os.path.join(SCANS, wp, 'arks.json')))
             except Exception: pass
@@ -122,6 +122,7 @@ def main():
         if eid.startswith('_'): continue
         e = byid.get(eid)
         if not e: print('override for an entry not built:', eid); continue
+        if o.get('drop'): entries.remove(e); continue   # a triage verdict the page does not bear out: the entry is not published
         for k, v in (o.get('set') or {}).items(): e[k] = v
         for a, b in o.get('replace') or []:
             hit = False

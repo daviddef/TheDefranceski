@@ -81,5 +81,41 @@
  "9R2F-FMH-0057-1": {
   "why": "Image 62 right, entry 7 (12 March 1890): the small line under the father's name has a first word that was read «Magdalenae» at one size and is nearer «Meg?nakne» at a larger one; the end of the surname reads -esci/-sec. And the 17 March 1889 baptism of the same father (image 61, house 33) reads only «Stefan Buić agri.», with no such line.",
   "note": "Re-read 22 December 2026: the first word of the small line is unsettled; the 1889 entry (image 61) has no filiation line."
+ },
+ "9R2H-HZ2-0017-3": {
+  "why": "Image 23 left, entry 4 of 1836 (Catarina Voinich, house 7): the mother cell reads «Maria De / fornasch(i)» on a fresh crop (an o after the f, no r-a-n-c) and read «De fornasi[?]» in the 12 November 2026 reading; the triage read De franceschi. Not counted as Defranceschi (the 1828 and 1832 baptisms of the same father are clear and stay).",
+  "drop": true
+ },
+ "9R2H-HZ7-0009-1": {
+  "why": "Image 11 left: the month column of 1833 runs januarii, Februarii, Marti, Maji, Augusti, 9bris, ditto, Xbris (entry 8, 13th), ditto (entry 9, 19th), ditto (entry 10, 25th). A date after November is December: 19 December 1833, as settled on 16 November 2026. The triage's Abril is withdrawn.",
+  "set": {
+   "date": "19 Dec 1833",
+   "date_iso": "1833-12-19"
+  },
+  "note": "Re-read 22 December 2026: the month is Xbris (December), not Abril; see the month column."
+ },
+ "9R2H-HZ7-0017-1": {
+  "why": "Image 21 right: the triage's date cell was cut at a comma; the entry is of November 1873 (month 9bris), the day overwritten (16 or 18; the 15 November 2026 reading has 18).",
+  "set": {
+   "date": "Nov 1873 (day overwritten)",
+   "date_iso": "1873-11",
+   "form": "Maria (Defranceschi)"
+  }
+ },
+ "9R28-SPL-0009-1": {
+  "why": "Image 11 right: the surname cell reads De[fr]anceschi with two letters cramped; the signature reads the same.",
+  "set": {
+   "form": "Pietro De[fr]anceschi",
+   "date": "11 Feb 1834",
+   "date_iso": "1834-02-11"
+  }
+ },
+ "9R2Z-MJW-0025-1": {
+  "why": "Image 28 left: the triage's quoted date cell and form cell are run together; the baptism is of 16 January 1842 and the godmother's surname is written Defran?sjki (fifth and sixth letters e or i).",
+  "set": {
+   "form": "Paulina Defran?sjki",
+   "date": "16 Jan 1842",
+   "date_iso": "1842-01-16"
+  }
  }
 }
