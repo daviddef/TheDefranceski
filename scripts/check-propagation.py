@@ -213,6 +213,13 @@ RULES = [
      # corrected 30 November 2026; the corrections row tells it without these words
      r"household h137|name a father Zuanne and a mother Elena at Omi|different couple of the same forenames",
      {"corrections.json", "worklist.json", "searched.json"}),
+    # --- 22 December 2026. The Fažana death-book entries of Maria Abbà and Stella Appolonia were given as «p. 46, entry 11» (11 is the HOUSE; they
+    # are entries 8 and 9), Giuseppe fu Natale as «p. 4, number 42» and Maria as «p. 5, number 46» (houses), and Antonio Tamborin was given
+    # «house 27, then 35» (27 was the house of a cancelled row and of the next row's family). The correction, the logs, the worklist and the
+    # Fažana page quote the old figures on purpose, as the sentence that corrects them; generated files mirror them.
+    ("Fažana death-book entry numbers that were house numbers, and Antonio Tamborin's house 27 (22 Dec 2026)",
+     r"Y47, p\. 46, entry 11|Y47, p\. 4, number 42|death book p\. 5, number 46|house 27, then 35",
+     {"corrections.json", "worklist.json", "searched.json", "places.json", "dossiers.json", "searchindex.json"}),
 ]
 
 def main():
