@@ -1,0 +1,28 @@
+---
+/* Documents: the papers this archive shows whole, oldest first. These are the plates the Plate Room (/gallery/) already draws from the
+   groups "documents" and "dp" (certificates, lists, camp cards and the family's own papers), read here as a list, each with its source
+   and the full-size image one click away. Register pages are not here: they are the Plate Room's "registers", and Snapshots shows the
+   page behind each reading. Nothing is typed in this file; the rows come from src/data/plates.json. */
+import Base from "../layouts/Base.astro";
+import { u } from "../lib/url.js";
+import { md } from "../lib/md.js";
+import Documents from "@daviddef/archive-kit/components/Documents.astro";
+import all from "../data/plates.json";
+const yearOf = (p) => { const m = `${p.title || ""} ${p.caption || ""}`.match(/\b(1[0-9]{3}|20[0-9]{2})\b/); return m ? +m[1] : null; };
+/* the first sentence of the caption: the page's list is an index, and the plate itself carries the whole of it */
+const first = (c) => { const s = String(c || "").replace(/\s+/g, " ").trim(); const m = s.match(/^(.{40,260}?[.!?»”])(\s|$)/); return m ? m[1] : s.slice(0, 260); };
+const picked = all.filter((p) => ["documents", "dp"].includes(p.group) && p.thumb);
+const rows = picked
+  .map((p) => ({ p, y: yearOf(p) }))
+  .sort((a, b) => (a.y || 9999) - (b.y || 9999))
+  .map(({ p, y }) => ({
+    year: y || "", title: p.title, what: md(first(p.caption)), href: u(p.src), source: p.holder,
+  }));
+---
+<Base title="Documents"
+      eyebrow={`${rows.length} papers reproduced whole`}
+      dek="An archive that only summarises its documents is asking to be trusted. These are shown whole, so you can disagree with what has been made of them.">
+  <p>Each title opens the full-size image. <a href={u("/gallery/")}>The Plate Room</a> shows the same pictures as a contact sheet with the photographs,
+  graves and register pages beside them; <a href={u("/snapshots/")}>Snapshots</a> shows the page behind each reading.</p>
+  <Documents rows={rows} u={(h) => h} />
+</Base>
