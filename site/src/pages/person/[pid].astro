@@ -270,6 +270,8 @@ const WORLD = LIVE ? [] : eventsAround(r, atlasSlice, atlasEvents);
 const TREE_BY = Object.fromEntries(treeData.people.filter((x) => x.living !== true && x.placeholder !== true).map((x) => [x.id, { ...x, href: x.page && String(x.page).startsWith("/person/") ? x.page : "" }]));
 const evidenceOf = (row) => _evidenceOf(row, { docSrc: ["read", "register", "burial", "grave", "oesta", "paper", "gazette", "press"], treeSrc: ["myheritage"] });
 const FAM = !LIVE && !dupOf && inRoots && TREE_BY[r.pid] ? familyOf(TREE_BY, r.pid, RULE) : null;
+/* nobody joined to them: the family views would draw one lone card (24 Dec 2026) */
+const ALONE = !!FAM && !FAM.parents.some((n) => !n.unknown) && !FAM.spouses.length && !FAM.children.length && !FAM.siblings.length;
 /* Roots & Routes omits the living, so a child or a brother or sister who may be living is missing from its data. The archive's own family record
    (dossiers.json) names them against this person; where the tree has none, those names fill in, by name only (no dates for anyone who may be living). */
 if (FAM && _t) {
@@ -397,7 +399,13 @@ const SHAPE = LIVE || JOURNEY.length < 2 ? "" : lifeSentence(JOURNEY, r);
 const bornStop = JOURNEY.find((x) => x.kind === "Born"), diedStop = JOURNEY.find((x) => x.kind === "Died");
 const PLACES_SPAN = bornStop && diedStop && r.b && r.d ? `${bornStop.name} ${r.b} — ${diedStop.name} ${r.d}` : "";
 const AGE = r.b && r.d ? r.d - r.b : null;
-const kinFact = (rel, n) => (n && !n.unknown ? { k: rel, v: n.name, sub: [n.dates, n.place].filter(Boolean).join(" · "), href: n.href ? (n.external ? n.href : u(n.href)) : "", external: n.external, site: n.site, ev: n.ev } : { k: rel, v: "not yet found" });
+/* A PARENT THE REGISTER NAMES BUT THE TREE DOES NOT JOIN (24 Dec 2026). A baptism note that opens "Daughter of ..." or "Son of ..." names the parents,
+   yet the facts box said "not yet found" because nobody has matched the name to a person here (there can be a dozen Marias of one village).
+   Saying "not yet found" beside a note that names her mother is wrong both ways; say what is true. Only the opening of the note is tested, not parsed. */
+const NAMES_PARENTS = /^\s*(?:Son|Daughter|Child|Twin (?:son|daughter)|Infant (?:son|daughter))\b[^.]{0,30}?\bof\b/i.test(String(r.note || ""));
+const kinFact = (rel, n) => (n && !n.unknown ? { k: rel, v: n.name, sub: [n.dates, n.place].filter(Boolean).join(" · "), href: n.href ? (n.external ? n.href : u(n.href)) : "", external: n.external, site: n.site, ev: n.ev }
+  : NAMES_PARENTS ? { k: rel, v: "named in the record below", sub: "not yet matched to a person in this archive" }
+  : { k: rel, v: "not yet found" });
 const LEG = Object.fromEntries(roster.legend || []);
 /* the same test the band above the facts uses, so the two never disagree (a spouse who is also our ancestor counts) */
 const OURS_ENTRY = oursOf(directLine, r.pid);
@@ -494,7 +502,7 @@ const FOLD_TITLE = "From the research page on this name";
   {LORE.length > 0 && <Fragment slot="lore"><PersonLore claims={LORE} u={u} md={_md} dek={NOTES.loreDek || undefined} href="/1948/" hrefLabel="the page for 1948" /></Fragment>}
   {LEDGER.length > 0 && <Fragment slot="sources"><PersonEvidence name={r.name} rows={LEDGER} summary={LEDGER_SUMMARY} treeSources={TREE_SRCS} /></Fragment>}
   {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={r.name.split(" ")[0]} /></Fragment>}
-  {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} /></Fragment>}
+  {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} {...(ALONE ? { views: [], none: "No parent, partner, child or sibling is joined to them in the tree yet, so there is no family to draw. The places they lived are below; where to look to join them is in the list above." } : {})} /></Fragment>}
   <Fragment slot="namesakes"><Namesakes kin={kin} u={u} nameIndex={whoHref ? u(whoHref) : ""} name={r.name} /></Fragment>
   {FOLD && (
   <PersonSection kind="more" title={FOLD_TITLE}>
