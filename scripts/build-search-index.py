@@ -49,7 +49,9 @@ for r in roster["rows"]:
         "k": "Person",
         "t": r["name"],
         "s": sub,
-        "h": ("/person/%s/" % r["pid"]) if (r.get("who") or r.get("href")) == "/cheryl-lerena/" else (r.get("who") or r.get("href") or "/people/"),   # the memoir is kept out of every search
+        # A Person result opens THAT person's page (24 Dec 2026). It used to open the name page (/who/...) or a section page, so 3 of 3,341
+        # results reached a /person/ page; the name page is for telling people of one name apart, and is one click away from the person's page.
+        "h": ("/person/%s/" % r["pid"]) if r.get("pid") else (r.get("who") or r.get("href") or "/people/"),
         "q": fold(plain(q)),
     })
 
