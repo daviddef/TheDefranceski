@@ -13,6 +13,7 @@ import Lightbox from "../../components/Lightbox.astro";
 import PersonSection from "@daviddef/archive-kit/components/PersonSection.astro";
 import { corrIdMap } from "@daviddef/archive-kit/lib/corrections.js";
 import regFam from "../../data/register-family.json";
+import households from "../../data/households.json";
 import roster from "../../data/roster.json";
 import fam from "../../data/famphotos.json";
 import allplates from "../../data/plates.json";
@@ -291,6 +292,24 @@ const CONFLICTS = LIVE || dupOf ? [] : regFam.conflicts.filter((c) => c.pid === 
   const rel = { mother: "Mother", spouse: "Wife", birth: "Born" }[c.field];
   return { rel, tree, ...c };
 }).filter(Boolean);
+/* THE SAME HOUSEHOLD (24 Dec 2026). Where the tree gives a person no parent or brother or sister, the households list (data/households.json, on /households/) often does: the two
+   parents named together on the entries, and the other children named with them. The page shows that household as it is, says what it rests on (index entries only, a register read,
+   or the tree), and links each name that has a page of its own here. A person who may be living is named and nothing more: no link, no years. Nothing is written to the tree. */
+const _ROW = Object.fromEntries(roster.rows.filter((x) => x.pid).map((x) => [x.pid, x]));
+const _liveRow = (x) => !x || !!x.living || !!x.presumedLiving || !!x.alive || !!x.isLiving || String(x.conf || "").toLowerCase() === "living"
+  || isLivingKit({ id: x.pid, born: x.b || (x.bEst ? `c. ${x.bEst}` : null), died: x.d || null, deathRecorded: !!(x.deathRecorded || x.deathSource || x.deceased === true), deceased: x.deceased === true }, RULE);
+const _hhRow = (pid, name) => { const x = pid ? _ROW[pid] : null; if (!x) return { name }; if (_liveRow(x)) return { name: x.name || name, living: true }; return { name: x.name || name, href: u(`/person/${x.pid}/`), years: [x.b, x.d].filter(Boolean).join(" – ") }; };
+const HH_SRC = { index: "Built from index entries only: this archive has not seen the page, no register has been read, and the children may still be duplicates of one another.", read: "Built from registers this archive has read.", tree: "Built from the archive's own tree." };
+const _HH = LIVE || dupOf ? null : households.find((h) => (h.children || []).some((c) => c.pid === r.pid) || h.motherPid === r.pid || h.fatherPid === r.pid) || null;
+const _treeKin = !!FAM && (FAM.siblings.length > 0 || FAM.parents.some((n) => !n.unknown) || FAM.children.length > 0);
+const HH = _HH && !_treeKin ? {
+  parents: [_HH.father && { rel: "Father", ..._hhRow(_HH.fatherPid, _HH.father) }, _HH.mother && { rel: "Mother", ..._hhRow(_HH.motherPid, _HH.mother) }].filter((x) => x && x.name && (!x.href || !x.href.endsWith(`/person/${r.pid}/`))),
+  kids: (_HH.children || []).filter((c) => c.pid !== r.pid).map((c) => _hhRow(c.pid, c.name)),
+  src: HH_SRC[_HH.src] || "", place: _HH.place && _HH.place !== "—" ? _HH.place : "", yrs: [_HH.from, _HH.to].filter(Boolean).join("–"),
+  isParent: _HH.motherPid === r.pid || _HH.fatherPid === r.pid,
+} : null;
+const HHBLOCK = HH && (HH.parents.length + HH.kids.length > 0) ? HH : null;
+
 /* Roots & Routes omits the living, so a child or a brother or sister who may be living is missing from its data. The archive's own family record
    (dossiers.json) names them against this person; where the tree has none, those names fill in, by name only (no dates for anyone who may be living). */
 if (FAM && _t) {
@@ -505,8 +524,9 @@ const FOLD_TITLE = "From the research page on this name";
             peopleHref={u("/who/")} nameHref={r.who ? u(r.who) : null}
             directLine={directLine} slug={r.pid} storyHref={u("/story/")} now={RULE.now} sources={PS} edgeLevel={true}>
   {(FACTS.length > 0 || JOURNEY.length > 1) && <Fragment slot="glance"><PersonGlance facts={FACTS} journey={JOURNEY} gradeSay={GRADE_SAY} /></Fragment>}
-  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} {...(NAMES_PARENTS ? { noParentSaid: "The record below names their parents, but no parent is yet matched to a person in this archive." } : {})} />{CONFLICTS.length > 0 && <aside class="reg-conflict"><h3>The tree and the register disagree</h3>{CONFLICTS.map((c) => <p><b>{c.rel}.</b> The tree says <b>{c.tree}</b>. The register says <b>{c.registerHref ? <a href={u(c.registerHref)}>{c.register}</a> : c.register}</b>. {c.says} <span class="sub">Source: {c.sourceHref ? <a href={c.sourceHref}>{c.source}</a> : c.source}. This archive keeps the tree as it is and shows both.</span></p>)}</aside>}</Fragment>}
+  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} {...(NAMES_PARENTS ? { noParentSaid: "The record below names their parents, but no parent is yet matched to a person in this archive." } : {})} />{CONFLICTS.length > 0 && <aside class="reg-conflict"><h3>The tree and the register disagree</h3>{CONFLICTS.map((c) => <p><b>{c.rel}.</b> The tree says <b>{c.tree}</b>. The register says <b>{c.registerHref ? <a href={u(c.registerHref)}>{c.register}</a> : c.register}</b>. {c.says} <span class="sub">Source: {c.sourceHref ? <a href={c.sourceHref}>{c.source}</a> : c.source}. This archive keeps the tree as it is and shows both.</span></p>)}</aside>}{HHBLOCK && <aside class="reg-conflict hh-same"><h3>{HHBLOCK.isParent ? "Their children, as the households list has them" : "The same household, as the households list has it"}</h3>{HHBLOCK.parents.length > 0 && !HHBLOCK.isParent && <p>{HHBLOCK.parents.map((x, i) => <>{i > 0 && " and "}<b>{x.rel}:</b> {x.href ? <a href={x.href}>{x.name}</a> : x.name}</>)}</p>}{HHBLOCK.kids.length > 0 && <p><b>{HHBLOCK.isParent ? "Children" : "Brothers and sisters"}:</b> {HHBLOCK.kids.map((x, i) => <>{i > 0 && ", "}{x.href ? <a href={x.href}>{x.name}</a> : x.name}{x.years ? ` (${x.years})` : ""}</>)}</p>}<span class="sub">{HHBLOCK.src} Parents and children are the household's own, not the tree's.</span></aside>}</Fragment>}
   {!STORYMODE && CONFLICTS.length > 0 && <aside class="reg-conflict"><h3>The tree and the register disagree</h3>{CONFLICTS.map((c) => <p><b>{c.rel}.</b> The tree says <b>{c.tree}</b>. The register says <b>{c.registerHref ? <a href={u(c.registerHref)}>{c.register}</a> : c.register}</b>. {c.says} <span class="sub">Source: {c.sourceHref ? <a href={c.sourceHref}>{c.source}</a> : c.source}. This archive keeps the tree as it is and shows both.</span></p>)}</aside>}
+  {!STORYMODE && HHBLOCK && <aside class="reg-conflict hh-same"><h3>{HHBLOCK.isParent ? "Their children, as the households list has them" : "The same household, as the households list has it"}</h3>{HHBLOCK.parents.length > 0 && !HHBLOCK.isParent && <p>{HHBLOCK.parents.map((x, i) => <>{i > 0 && " and "}<b>{x.rel}:</b> {x.href ? <a href={x.href}>{x.name}</a> : x.name}</>)}</p>}{HHBLOCK.kids.length > 0 && <p><b>{HHBLOCK.isParent ? "Children" : "Brothers and sisters"}:</b> {HHBLOCK.kids.map((x, i) => <>{i > 0 && ", "}{x.href ? <a href={x.href}>{x.name}</a> : x.name}{x.years ? ` (${x.years})` : ""}</>)}</p>}<span class="sub">{HHBLOCK.src} Parents and children are the household's own, not the tree's.</span></aside>}
   {r.note && !STORYMODE && CHAPTERS.length === 0 && FACTS.length === 0 && <Fragment slot="record"><div class="prose" set:html={_md(r.note)}></div></Fragment>}
   {fdata.length > 0 && (
   <Fragment slot="media">
