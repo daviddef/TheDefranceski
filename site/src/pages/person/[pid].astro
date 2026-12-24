@@ -12,6 +12,7 @@ import { u } from "../../lib/url.js";
 import Lightbox from "../../components/Lightbox.astro";
 import PersonSection from "@daviddef/archive-kit/components/PersonSection.astro";
 import { corrIdMap } from "@daviddef/archive-kit/lib/corrections.js";
+import regFam from "../../data/register-family.json";
 import roster from "../../data/roster.json";
 import fam from "../../data/famphotos.json";
 import allplates from "../../data/plates.json";
@@ -270,9 +271,26 @@ const WORLD = LIVE ? [] : eventsAround(r, atlasSlice, atlasEvents);
 /* the kit reads a tree row's `href`; this archive's tree rows carry `page` (and only under /person/ is it a page of this archive) */
 const TREE_BY = Object.fromEntries(treeData.people.filter((x) => x.living !== true && x.placeholder !== true).map((x) => [x.id, { ...x, href: x.page && String(x.page).startsWith("/person/") ? x.page : "" }]));
 const evidenceOf = (row) => _evidenceOf(row, { docSrc: ["read", "register", "burial", "grave", "oesta", "paper", "gazette", "press"], treeSrc: ["myheritage"] });
+/* FAMILY LINKS READ FROM A REGISTER ENTRY AND NOT IN THE TREE (24 Dec 2026; data/register-family.json). The tree is never edited: where it has no mother for a child, the mother the child's own
+   entry names is joined here, so the page shows her and the brothers and sisters. The tree views (hourglass, fan...) are built from the tree and still draw nothing for them. */
+const _treeAlone = (id) => { const t = TREE_BY[id]; return !!t && !t.father && !t.mother && !(t.spouse || []).length && !Object.values(TREE_BY).some((x) => x.father === id || x.mother === id); };
+const REGJOIN = regFam.links.some((l) => l.child === r.pid || l.mother === r.pid);
+const ALONE_TREE = REGJOIN && !!TREE_BY[r.pid] && _treeAlone(r.pid);
+for (const l of regFam.links) { const c = TREE_BY[l.child]; if (c && !c.mother && TREE_BY[l.mother]) c.mother = l.mother; }
 const FAM = !LIVE && !dupOf && inRoots && TREE_BY[r.pid] ? familyOf(TREE_BY, r.pid, RULE) : null;
 /* nobody joined to them: the family views would draw one lone card (24 Dec 2026) */
-const ALONE = !!FAM && !FAM.parents.some((n) => !n.unknown) && !FAM.spouses.length && !FAM.children.length && !FAM.siblings.length;
+const ALONE = !!FAM && (REGJOIN ? ALONE_TREE : !FAM.parents.some((n) => !n.unknown) && !FAM.spouses.length && !FAM.children.length && !FAM.siblings.length);
+/* WHERE THE TREE AND A REGISTER DISAGREE: both are shown, the tree is left as it is (David, 24 Dec 2026). A line is drawn only while the tree still says what it said when it was written. */
+const _tn = (id) => { const t = TREE_BY[id]; return t ? [`${t.given || ""} ${t.sur || ""}`.trim(), [t.by && (t.bye ? "c. " : "") + t.by, t.dy && `– ${t.dy}`].filter(Boolean).join(" "), t.bp].filter(Boolean).join(", ") : ""; };
+const CONFLICTS = LIVE || dupOf ? [] : regFam.conflicts.filter((c) => c.pid === r.pid).map((c) => {
+  const t = TREE_BY[r.pid]; if (!t) return null;
+  if (c.field === "mother" && t.mother !== c.treeWas) return null;
+  if (c.field === "spouse" && !(t.spouse || []).includes(c.treeWas)) return null;
+  if (c.field === "birth" && t.by !== c.treeWas) return null;
+  const tree = c.field === "birth" ? String(c.treeWas) : _tn(c.treeWas);
+  const rel = { mother: "Mother", spouse: "Wife", birth: "Born" }[c.field];
+  return { rel, tree, ...c };
+}).filter(Boolean);
 /* Roots & Routes omits the living, so a child or a brother or sister who may be living is missing from its data. The archive's own family record
    (dossiers.json) names them against this person; where the tree has none, those names fill in, by name only (no dates for anyone who may be living). */
 if (FAM && _t) {
@@ -487,7 +505,8 @@ const FOLD_TITLE = "From the research page on this name";
             peopleHref={u("/who/")} nameHref={r.who ? u(r.who) : null}
             directLine={directLine} slug={r.pid} storyHref={u("/story/")} now={RULE.now} sources={PS} edgeLevel={true}>
   {(FACTS.length > 0 || JOURNEY.length > 1) && <Fragment slot="glance"><PersonGlance facts={FACTS} journey={JOURNEY} gradeSay={GRADE_SAY} /></Fragment>}
-  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} {...(NAMES_PARENTS ? { noParentSaid: "The record below names their parents, but no parent is yet matched to a person in this archive." } : {})} /></Fragment>}
+  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} {...(NAMES_PARENTS ? { noParentSaid: "The record below names their parents, but no parent is yet matched to a person in this archive." } : {})} />{CONFLICTS.length > 0 && <aside class="reg-conflict"><h3>The tree and the register disagree</h3>{CONFLICTS.map((c) => <p><b>{c.rel}.</b> The tree says <b>{c.tree}</b>. The register says <b>{c.registerHref ? <a href={u(c.registerHref)}>{c.register}</a> : c.register}</b>. {c.says} <span class="sub">Source: {c.sourceHref ? <a href={c.sourceHref}>{c.source}</a> : c.source}. This archive keeps the tree as it is and shows both.</span></p>)}</aside>}</Fragment>}
+  {!STORYMODE && CONFLICTS.length > 0 && <aside class="reg-conflict"><h3>The tree and the register disagree</h3>{CONFLICTS.map((c) => <p><b>{c.rel}.</b> The tree says <b>{c.tree}</b>. The register says <b>{c.registerHref ? <a href={u(c.registerHref)}>{c.register}</a> : c.register}</b>. {c.says} <span class="sub">Source: {c.sourceHref ? <a href={c.sourceHref}>{c.source}</a> : c.source}. This archive keeps the tree as it is and shows both.</span></p>)}</aside>}
   {r.note && !STORYMODE && CHAPTERS.length === 0 && FACTS.length === 0 && <Fragment slot="record"><div class="prose" set:html={_md(r.note)}></div></Fragment>}
   {fdata.length > 0 && (
   <Fragment slot="media">
@@ -508,7 +527,7 @@ const FOLD_TITLE = "From the research page on this name";
   {LORE.length > 0 && <Fragment slot="lore"><PersonLore claims={LORE} u={u} md={_md} dek={NOTES.loreDek || undefined} href="/1948/" hrefLabel="the page for 1948" /></Fragment>}
   {LEDGER.length > 0 && <Fragment slot="sources"><PersonEvidence name={r.name} rows={LEDGER} summary={LEDGER_SUMMARY} treeSources={TREE_SRCS} /></Fragment>}
   {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={r.name.split(" ")[0]} /></Fragment>}
-  {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} {...(ALONE ? { views: [], none: "No parent, partner, child or sibling is joined to them in the tree yet, so there is no family to draw. The places they lived are below; where to look to join them is in the list above." } : {})} /></Fragment>}
+  {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} {...(ALONE ? { views: [], none: REGJOIN ? "The tree joins no one to them. The family shown above is read from the register entries, so the tree views have nothing to draw yet." : "No parent, partner, child or sibling is joined to them in the tree yet, so there is no family to draw. The places they lived are below; where to look to join them is in the list above." } : {})} /></Fragment>}
   <Fragment slot="namesakes"><Namesakes kin={kin} u={u} nameIndex={whoHref ? u(whoHref) : ""} name={r.name} /></Fragment>
   {FOLD && (
   <PersonSection kind="more" title={FOLD_TITLE}>
@@ -538,6 +557,11 @@ const FOLD_TITLE = "From the research page on this name";
 </Base>
 
 <style>
+  .reg-conflict { margin: 1rem 0; padding: .7rem 1rem; border-left: 4px solid currentColor; background: color-mix(in srgb, currentColor 6%, transparent); font-size: .95rem; line-height: 1.5; }
+  .reg-conflict h3 { margin: 0 0 .4rem; font-size: 1rem; }
+  .reg-conflict p { margin: .4rem 0; min-width: 0; overflow-wrap: anywhere; }
+  .reg-conflict .sub { display: block; opacity: .75; font-size: .85rem; }
+
   .plates .pgal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
   .plates .pgal .plate { display: block; width: 100%; line-height: 0; }
   .plates .pgal .plate:first-child { grid-column: 1 / -1; }

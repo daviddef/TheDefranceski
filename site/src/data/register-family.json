@@ -1,0 +1,82 @@
+{
+ "about": "Family links read from a register entry and not yet in the tree (tree.json). A link is made only when the child's own entry names the parent as «name of place», exactly one roster row has that name and place, that row's own note names the same husband or lists the child, and the dates allow it. The tree is never edited here. Pilot of 24 Dec 2026: Agnes Kirac's brothers and sisters and their mother.",
+ "links": [
+  {
+   "child": "agnes-kirac-1885",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "lucas-kirac-1874",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "stephanus-kirac-1876",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "catharina-kirac-1879",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "maria-kirac-1882",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "thomas-kirac-1884",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  },
+  {
+   "child": "fusca-kirac-d1896",
+   "mother": "maria-defranceschi-pomer-1852",
+   "why": "Named in the child's own entry as Maria Defranceschi of Pomer; her marriage entry (Medulin, 30 July 1874) names Petrus Kirac and her page lists Lucas to Fusca as her children."
+  }
+ ],
+ "conflicts": [
+  {
+   "pid": "maria-defranceschi-pomer-1852",
+   "field": "mother",
+   "treeWas": "agata-schiffich-wife-of-gregorio-defranceschi-liznjan-house-17-1822",
+   "register": "Magdalena Buich",
+   "registerHref": "/person/magdalena-davic-pomer/",
+   "says": "Her baptism at Pomer on 1 June 1852 (house 5) names her mother as «Magdalena nata Buich». Agata Schiffich married Gregorio Defranceschi at Ližnjan in 1845.",
+   "source": "Pomer baptisms (FamilySearch 9R2F-FMH), frame 637",
+   "sourceHref": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99F-KX2D?cc=2040054&wc=9R2F-FMH"
+  },
+  {
+   "pid": "tommaso-defranceschi-pomer",
+   "field": "spouse",
+   "treeWas": "agata-schiffich-wife-of-gregorio-defranceschi-liznjan-house-17-1822",
+   "register": "Magdalena Buich",
+   "registerHref": "/person/magdalena-davic-pomer/",
+   "says": "His marriage at Pomer on 16 August 1843 names his wife as «Maddalena Buich gm Paolo», and the Pomer baptisms of Lucia, Michele and Maria name her as their mother. Agata Schiffich married Gregorio Defranceschi at Ližnjan in 1845.",
+   "source": "his marriage of 16 August 1843, Pomer",
+   "sourceHref": ""
+  },
+  {
+   "pid": "tommaso-defranceschi-pomer",
+   "field": "birth",
+   "treeWas": 1816,
+   "register": "about 1800",
+   "registerHref": "",
+   "says": "At his marriage on 16 August 1843 he is «aged 43», which puts his birth about 1800.",
+   "source": "his marriage of 16 August 1843, Pomer",
+   "sourceHref": ""
+  },
+  {
+   "pid": "fusca-kirac-d1896",
+   "field": "birth",
+   "treeWas": 1836,
+   "register": "about 1895",
+   "registerHref": "",
+   "says": "The only Fusca Kirac who died in 1896 was ten months old (died 30 September 1896); she cannot be a Fusca of 1836.",
+   "source": "Medulin deaths (FamilySearch 9R2H-HZ7), image 34, page 61, entry 43",
+   "sourceHref": ""
+  }
+ ]
+}
