@@ -487,7 +487,7 @@ const FOLD_TITLE = "From the research page on this name";
             peopleHref={u("/who/")} nameHref={r.who ? u(r.who) : null}
             directLine={directLine} slug={r.pid} storyHref={u("/story/")} now={RULE.now} sources={PS} edgeLevel={true}>
   {(FACTS.length > 0 || JOURNEY.length > 1) && <Fragment slot="glance"><PersonGlance facts={FACTS} journey={JOURNEY} gradeSay={GRADE_SAY} /></Fragment>}
-  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} /></Fragment>}
+  {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${_mdp(x)}</p>`} gradeSay={GRADE_SAY} u={u} {...(NAMES_PARENTS ? { noParentSaid: "The record below names their parents, but no parent is yet matched to a person in this archive." } : {})} /></Fragment>}
   {r.note && !STORYMODE && CHAPTERS.length === 0 && FACTS.length === 0 && <Fragment slot="record"><div class="prose" set:html={_md(r.note)}></div></Fragment>}
   {fdata.length > 0 && (
   <Fragment slot="media">
