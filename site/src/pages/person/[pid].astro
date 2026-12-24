@@ -11,6 +11,7 @@ import { md as _md, mdp as _mdp } from "../../lib/md.js";
 import { u } from "../../lib/url.js";
 import Lightbox from "../../components/Lightbox.astro";
 import PersonSection from "@daviddef/archive-kit/components/PersonSection.astro";
+import { corrIdMap } from "@daviddef/archive-kit/lib/corrections.js";
 import roster from "../../data/roster.json";
 import fam from "../../data/famphotos.json";
 import allplates from "../../data/plates.json";
@@ -366,7 +367,12 @@ const STORY = LIVE ? [] : storyOf(CHAPTERS, FAM, JOURNEY, r, THREADS, { metaRx: 
    anything written for this person (data/person-notes.json) */
 const NOTES = personNotes[r.pid] || {};
 /* how many rows of corrections.json name this person (the Roots tree's `cx` counts the same rows, scripts/build-tree-page.py) */
-const CX = LIVE ? 0 : correctionsData.rows.filter((x) => (x.pids || []).includes(r.pid)).length;
+/* A row names a person only by an explicit `pids` list (written by hand where the person is plain; scripts/build-tree-page.py counts the same way). Each row is linked to ITS entry on
+   /corrections/ (the anchor corrections.astro puts on it, from the same rows in file order), not to the top of a 335-entry page. */
+const _cid = corrIdMap(correctionsData.rows);
+const CXROWS = LIVE ? [] : correctionsData.rows.filter((x) => (x.pids || []).includes(r.pid));
+const CX = CXROWS.length;
+const cxHead = (x) => String(x.what || "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "");
 /* where a reader can write; unset until the archive has an address to give (no link is drawn without one) */
 const CONTACT = "";
 const HELP = `**Can you help?** A name for someone in a photograph, or a certificate, a register entry or a letter for any of this, is the most useful thing that could reach this page.${CONTACT ? ` [Write to the archive](${CONTACT}).` : ""}`;
@@ -510,7 +516,7 @@ const FOLD_TITLE = "From the research page on this name";
   </PersonSection>
   )}
   <PersonSection kind="more" title="The record, line by line">
-    {!LIVE && CX > 0 && <p class="prose cx-line">Corrections that name this person: <a href={u("/corrections/")}>{CX}</a>. This archive has had to take back {CX === 1 ? "one claim" : `${CX} claims`} that concerned them; the list gives the old wording and what is true.</p>}
+    {!LIVE && CX > 0 && <div class="prose cx-line"><p>This archive has had to take back {CX === 1 ? "one claim" : `${CX} claims`} that concerned them. The entry gives the old wording and what is true:</p><ul>{CXROWS.map((x) => <li><a href={u("/corrections/") + "#" + _cid.get(x)}>{cxHead(x)}</a> <span class="sub">({x.when})</span></li>)}</ul></div>}
     <details class="fold fold-rec">
       <summary>Open the record</summary>
       <div class="rec">
