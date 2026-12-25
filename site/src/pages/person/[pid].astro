@@ -29,6 +29,8 @@ import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonLore from "@daviddef/archive-kit/components/PersonLore.astro";
 import PersonEvidence from "@daviddef/archive-kit/components/PersonEvidence.astro";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
+import snapshots from "../../data/snapshots.json";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
 import PS from "@daviddef/archive-kit/data/public-sources.json";
 import "@daviddef/archive-kit/styles/personpage.css";
@@ -268,6 +270,9 @@ const inRoots = !LIVE && (rootsLinks.people || []).includes(r.pid);
 const LEDE = LIVE ? "" : ledeOf(r);
 const JOURNEY = LIVE ? [] : journeyOf(r, atlasData.places, GRADE_SAY).map((s) => { const flag = eraFlag(atlasSlice, flagEras, s.name, s.year); return { ...s, flag: flag && { ...flag, href: flagUrl(flag.id) }, place: placeHref(s.name, archivePlaces, atlasSlice, u) }; });
 const WORLD = LIVE ? [] : eventsAround(r, atlasSlice, atlasEvents);
+/* THE REGISTER PAGES THEMSELVES (the person-page standard, 25 Dec 2026): the cropped, already-published plates /snapshots/ shows, for the people each
+   reading supports (snapshots.json bySlug is keyed by pid here). Never for a living person: the kit does not draw slots for them and this is not asked for. */
+const SNAPS = LIVE ? [] : ((snapshots.bySlug || {})[r.pid] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean);
 /* a `living: true` row of tree.json is a name and links for the Record Atlas canvas (17 Nov 2026) and is not a tree person here: filtered out, so nothing on a page changes */
 /* the kit reads a tree row's `href`; this archive's tree rows carry `page` (and only under /person/ is it a page of this archive) */
 const TREE_BY = Object.fromEntries(treeData.people.filter((x) => x.living !== true && x.placeholder !== true).map((x) => [x.id, { ...x, href: x.page && String(x.page).startsWith("/person/") ? x.page : "" }]));
@@ -558,6 +563,12 @@ const FOLD_TITLE = "From the research page on this name";
   {FOLD && (
   <PersonSection kind="more" title={FOLD_TITLE}>
     <DossierFold fold={FOLD} who={whoSlugOf(r)} pid={r.pid} name={r.name} n={_wd.n} pages={_wd.pages.length} />
+  </PersonSection>
+  )}
+  {SNAPS.length > 0 && (
+  <PersonSection kind="more" title="The register pages themselves">
+    <p class="dek">{`${SNAPS.length} ${SNAPS.length === 1 ? "page" : "pages"} kept`}: the page as it was read, with the film, the image number and a link to the viewer. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
+    {SNAPS.map((s) => <Snapshot s={s} compact u={u} />)}
   </PersonSection>
   )}
   <PersonSection kind="more" title="The record, line by line">
