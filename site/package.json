@@ -56,7 +56,7 @@
     "check:kin": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkkin.py --data src/data/roster.json --born b --died d --max 0"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#4388e3f9bb6018643a4e5d5db2c44621e7fb38b1",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#79e0f7f0cfca7558cb7664206c1888f5fb762596",
     "astro": "^5.18.2"
   },
   "devDependencies": {
