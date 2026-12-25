@@ -445,7 +445,11 @@ const AGE = r.b && r.d ? r.d - r.b : null;
 /* A PARENT THE REGISTER NAMES BUT THE TREE DOES NOT JOIN (24 Dec 2026). A baptism note that opens "Daughter of ..." or "Son of ..." names the parents,
    yet the facts box said "not yet found" because nobody has matched the name to a person here (there can be a dozen Marias of one village).
    Saying "not yet found" beside a note that names her mother is wrong both ways; say what is true. Only the opening of the note is tested, not parsed. */
-const NAMES_PARENTS = /^\s*(?:Son|Daughter|Child|Twin (?:son|daughter)|Infant (?:son|daughter))\b[^.]{0,30}?\bof\b/i.test(String(r.note || ""));
+/* A note NAMES PARENTS when its first sentence says "Son/Daughter/Child of A and B", whether it opens with it or leads in with the birth or baptism ("Born at Senj on 23 July 1885, a twin, daughter of Lovro Cvitković and Kata"). The bold marks the notes are written with are not part of the sentence. A lead-in that makes someone else the subject (a godparent, a brother, a husband, "he married a daughter of") does not count, and two names joined by "and" must follow, so "A son of Carlo who became a magistrate" does not (25 Dec 2026; 39 pages that said no parent is named did name them). */
+const _NOTE1 = String(r.note || "").replace(/\*/g, "");
+const NAMES_PARENTS = /^\s*(?:Son|Daughter|Child|Twin (?:son|daughter)|Infant (?:son|daughter))\b[^.]{0,30}?\bof\b/i.test(_NOTE1)
+  || (() => { const m = /^([^.;]{0,70}?)\b(?:[Ss]on|[Dd]aughter|[Cc]hild|[Tt]win)\b[^.;]{0,30}?\bof\b\s+(?:[a-z]+\s+){0,5}?[A-ZČŠŽĆĐÀ-ÖØ-Þ][^.;]{1,50}?\s(?:and|&)\s+[A-ZČŠŽĆĐÀ-ÖØ-Þ]/.exec(_NOTE1);
+       return !!m && !/godparent|godfather|godmother|sponsor|witness|brother|sister|wife|husband|widow|grand|married|\b[Hh]e\b|\b[Ss]he\b|\bhis\b|\bher\b/.test(m[1]); })();
 const kinFact = (rel, n) => (n && !n.unknown ? { k: rel, v: n.name, sub: [n.dates, n.place].filter(Boolean).join(" · "), href: n.href ? (n.external ? n.href : u(n.href)) : "", external: n.external, site: n.site, ev: n.ev }
   : NAMES_PARENTS ? { k: rel, v: "named in the record below", sub: "not yet matched to a person in this archive" }
   : { k: rel, v: "not yet found" });
