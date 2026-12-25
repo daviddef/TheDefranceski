@@ -498,7 +498,6 @@ const STORYMODE = !LIVE && !dupOf && hasStory(STORY);
    built by scripts/looked_adapter.py through the kit's tools/build_looked.py (it needs the Record Atlas checkout and the private living-names list, so it is
    a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet). The surname is the last word of the name,
    the same rule the adapter uses. */
-const LOOKED_OUTCOMES = { ...LOOKED_OUTCOMES_DEFAULT, read: { label: "Reader pass", cls: "partial" } };
 const LOOKED = STORYMODE ? makeLookedFor(looked, {
   surnames: (x) => [String(x.name || "").replace(/’/g, "'").split(/\s+/).pop()],
   places: (x) => [x.place, x.parish],
@@ -572,7 +571,7 @@ const FOLD_TITLE = "From the research page on this name";
   {LORE.length > 0 && <Fragment slot="lore"><PersonLore claims={LORE} u={u} md={_md} dek={NOTES.loreDek || undefined} href="/1948/" hrefLabel="the page for 1948" /></Fragment>}
   {LEDGER.length > 0 && <Fragment slot="sources"><PersonEvidence name={r.name} rows={LEDGER} summary={LEDGER_SUMMARY} treeSources={TREE_SRCS} /></Fragment>}
   {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={r.name.split(" ")[0]} /></Fragment>}
-  {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
+  {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES_DEFAULT} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
   {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} {...(ALONE ? { views: [], none: REGJOIN ? "The tree joins no one to them. The family shown above is read from the register entries, so the tree views have nothing to draw yet." : "No parent, partner, child or sibling is joined to them in the tree yet, so there is no family to draw. The places they lived are below; where to look to join them is in the list above." } : {})} /></Fragment>}
   <Fragment slot="namesakes"><Namesakes kin={kin} u={u} nameIndex={whoHref ? u(whoHref) : ""} name={r.name} /></Fragment>
   {FOLD && (

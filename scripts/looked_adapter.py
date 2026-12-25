@@ -11,8 +11,8 @@ It only says how this archive's files map onto the shape the kit builder wants (
   living   private/autolink/living.json, names only, never published; read here ONLY to refuse a register row whose text names one of them. The file is
            untracked, so it is NOT among INPUTS (CI could not hash it); without it the builder says so and builds no row it cannot check.
 
-Outcome words: a `done` row is a reader pass over a whole volume, recorded as read, not as a find or a nil, so it gets its own word «read»
-(drawn «Reader pass»); a `correction` row is a correction to the archive's own story, not a search, and is left out.
+Outcome words: the search register's own (found, nil, nothing, partial, blocked, pending); a `correction` row is a correction to the archive's own
+story, not a search, and is left out. (A reader pass over a whole volume used to be `done`; since 26 Dec 2026 the vocabulary gate files it as `nil`.)
 """
 import io, json, os
 
@@ -20,7 +20,7 @@ OUT = "site/src/data/looked.json"
 INPUTS = ["site/src/data/searched.json", "site/src/data/roster.json", "data/tree-page/atlas-data.json", "data/tree-page/place_map.json"]
 PLACE_ALIAS = {}
 NOT_WANTED = ()
-OUTCOME = {"found": "yield", "nil": "nothing", "nothing": "nothing", "partial": "partial", "blocked": "blocked", "pending": "pending", "done": "read"}
+OUTCOME = {"found": "yield", "nil": "nothing", "nothing": "nothing", "partial": "partial", "blocked": "blocked", "pending": "pending"}
 
 
 def _jl(root, rel):
