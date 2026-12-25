@@ -76,6 +76,8 @@ const kids = named.reduce((s,h)=>s+h.n,0);
    promoted into the shared component, so it is computed here the same way and
    handed over rather than re-derived from a printed string. */
 const shape = (h) => ({
+  /* the household's own number, as the person pages quote it («household h074»): the Kit card prints it and uses it as its anchor */
+  id: h.id || undefined,
   head: h.father, spouse: h.mother, where: h.place,
   /* A link is a STATED claim in households.json (fatherPid, motherPid, a child's pid),
      written by scripts/link-household-people.py on evidence or by
