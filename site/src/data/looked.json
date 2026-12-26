@@ -3,10 +3,13 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "3ab71ef06a0840c8",
-"site/src/data/roster.json": "ffa56e85279823c7",
+"site/src/data/searched.json": "cf3315e6775880fd",
+"site/src/data/roster.json": "5990225f8b572c87",
 "data/tree-page/atlas-data.json": "de54e83f22278aa3",
 "data/tree-page/place_map.json": "94b58b83568667c1"
+},
+"living": {
+"names": 1154
 },
 "surnameKey": {
 "angelus": "angelus",
@@ -148,6 +151,33 @@
 "href": "https://www.familysearch.org/search/film/9R26-16N",
 "volumes": [
 "9R26-16N"
+]
+},
+{
+"id": 1412,
+"src": "FamilySearch",
+"volume": "Ližnjan births 1816–1883, deaths 1815–1900 and marriages 1815–1902 (9R2Z-44D, 9R2Z-4WG, 9R2Z-44C): a third, independent reader-level reading, 25 chunks",
+"years": "1815–1902",
+"span": [
+1815,
+1902
+],
+"what": "A third reading of the three Ližnjan books by reader chunks (150 entries bearing the name), then plate reads of the unmatched ones",
+"when": "26 Dec 2026",
+"ord": 20261226,
+"outcome": "yield",
+"surnames": [
+"defranceschi",
+"liznjan"
+],
+"places": [
+"liznjan"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-GC6W?cc=2040054",
+"volumes": [
+"9R2Z-44C",
+"9R2Z-44D",
+"9R2Z-4WG"
 ]
 },
 {
@@ -7148,7 +7178,7 @@
 },
 {
 "id": 985,
-"src": "Vizinada (Visinada; placenames.py gives no separate name for 1810, so the Italian Visinada was searched) baptism…",
+"src": "Vizinada (Visinada; place_names.py gives no separate name for 1810, so the Italian Visinada was searched) baptism…",
 "volume": "",
 "years": "1792–1828",
 "span": [
@@ -7615,7 +7645,7 @@
 "volume": "",
 "years": "",
 "span": null,
-"what": "The page behind the burial index record of Mattio De Franceschi (the index says 'Pola, Italia'). Terms: surnamevariants terms Defranceschi run 17 Nov 2026; 'da Francaschi' is a form on the page (see got).",
+"what": "The page behind the burial index record of Mattio De Franceschi (the index says 'Pola, Italia'). Terms: surname_variants terms Defranceschi run 17 Nov 2026; 'da Francaschi' is a form on the page (see got).",
 "when": "17 Nov 2026",
 "ord": 20261117,
 "outcome": "yield",
@@ -7638,7 +7668,7 @@
 1852,
 1874
 ],
-"what": "Josip Bepo de Franceschi b. 1844: any Defranceschi / De Franceschi / Franceschi form in child, parent, godparent, priest or margin cells. Terms: surnamevariants.py terms Defranceschi run 17 Nov 2026 (Defranceschi, Defranceski, Defrančeski…",
+"what": "Josip Bepo de Franceschi b. 1844: any Defranceschi / De Franceschi / Franceschi form in child, parent, godparent, priest or margin cells. Terms: surname_variants.py terms Defranceschi run 17 Nov 2026 (Defranceschi, Defranceski…",
 "when": "17 Nov 2026",
 "ord": 20261117,
 "outcome": "nothing",
@@ -8193,7 +8223,7 @@
 },
 {
 "id": 1059,
-"src": "Vižinada (Visinada) Liber copulatorum 1815-1832, FamilySearch 9R2Z-VZZ (film 005497892 item 4, 16 images; arksVMZ)",
+"src": "Vižinada (Visinada) Liber copulatorum 1815-1832, FamilySearch 9R2Z-VZZ (film 005497892 item 4, 16 images; arks_VMZ)",
 "volume": "",
 "years": "1815–1832",
 "span": [
@@ -17796,13 +17826,13 @@
 }
 },
 "stats": {
-"shown on person pages (by tag)": 452,
+"shown on person pages (by tag)": 453,
 "no surname tag": 532,
 "refused: the text names a living person": 136,
 "a surname but no place the people records name": 292
 },
 "totals": {
-"register": 1412,
-"shown": 452
+"register": 1413,
+"shown": 453
 }
 }
