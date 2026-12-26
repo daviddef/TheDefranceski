@@ -29,6 +29,9 @@ import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonLore from "@daviddef/archive-kit/components/PersonLore.astro";
 import PersonEvidence from "@daviddef/archive-kit/components/PersonEvidence.astro";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
+import looked from "../../data/looked.json";
+import { makeLookedFor, firstYear as lookedYear, DEFAULT_OUTCOMES as LOOKED_OUTCOMES_DEFAULT } from "@daviddef/archive-kit/lib/lookedfor.js";
 import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import snapshots from "../../data/snapshots.json";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
@@ -490,6 +493,16 @@ const KPERSON = { id: r.pid, slug: r.pid, name: r.name, born: r.living ? null : 
 if (LIVE) KPERSON.saidLiving = true;
 /* STORY MODE (kit PERSON-PAGE-SPEC.md 2a): a page that tells the life. Used when there is more to tell than «no parent is named». */
 const STORYMODE = !LIVE && !dupOf && hasStory(STORY);
+/* WHERE WE HAVE LOOKED (kit #looked, Kit PR #58): the searches in the search register made for this person's surname at their places, by tag and never by
+   person, and the volumes the Record Atlas lists there that nobody has opened for the name. Story mode only, so never a living person's page. looked.json is
+   built by scripts/looked_adapter.py through the kit's tools/build_looked.py (it needs the Record Atlas checkout and the private living-names list, so it is
+   a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet). The surname is the last word of the name,
+   the same rule the adapter uses. */
+const LOOKED = STORYMODE ? makeLookedFor(looked, {
+  surnames: (x) => [String(x.name || "").replace(/’/g, "'").split(/\s+/).pop()],
+  places: (x) => [x.place, x.parish],
+  years: (x) => { const by = lookedYear(x.b != null ? x.b : x.bEst), dy = lookedYear(x.d); return by != null ? [by, dy != null ? dy : by + 80] : null; },
+}).lookedFor(r) : null;
 /* A duplicate's name can carry a parenthesised qualifier («Angela Defranceschi (m. Ricardus Bearcco, Pola 1914)»): the heading is the
    name and the qualifier goes in the line under it (ruling 4, 16 Oct 2026), as PersonPage does for every other page. */
 const _nq = splitQualifier(r.name);
@@ -558,6 +571,7 @@ const FOLD_TITLE = "From the research page on this name";
   {LORE.length > 0 && <Fragment slot="lore"><PersonLore claims={LORE} u={u} md={_md} dek={NOTES.loreDek || undefined} href="/1948/" hrefLabel="the page for 1948" /></Fragment>}
   {LEDGER.length > 0 && <Fragment slot="sources"><PersonEvidence name={r.name} rows={LEDGER} summary={LEDGER_SUMMARY} treeSources={TREE_SRCS} /></Fragment>}
   {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={r.name.split(" ")[0]} /></Fragment>}
+  {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES_DEFAULT} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
   {inRoots && <Fragment slot="where"><PersonRootsViews pid={r.pid} u={u} {...(ALONE ? { views: [], none: REGJOIN ? "The tree joins no one to them. The family shown above is read from the register entries, so the tree views have nothing to draw yet." : "No parent, partner, child or sibling is joined to them in the tree yet, so there is no family to draw. The places they lived are below; where to look to join them is in the list above." } : {})} /></Fragment>}
   <Fragment slot="namesakes"><Namesakes kin={kin} u={u} nameIndex={whoHref ? u(whoHref) : ""} name={r.name} /></Fragment>
   {FOLD && (

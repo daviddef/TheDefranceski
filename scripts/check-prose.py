@@ -113,6 +113,9 @@ GENERATED = {
     # era, its pills and paragraphs), atlas-events.json by scripts/build-atlas-events.py from the Atlas's events; never typed, and neither
     # holds a person (an era or an event, by place and year). Neither script has a --check yet: a hand edit is undone by the next run.
     "flag-eras.json", "atlas-events.json",
+    # looked.json: the kit's tools/build_looked.py through scripts/looked_adapter.py, from the search register, the roster and the Atlas: register source lines, surname keys and places, no
+    # living person (a row whose text names one is refused); the register's own gates guard the text.
+    "looked.json",
     # 29 November 2026, /snapshots/: snapshots.json is written by the kit's tools/snapshots.py from sources/snapshot-rows.json
     # (scripts/build-snapshot-rows.py, from the plates) and sources/snapshots.psv (typed by hand, and read by this gate); never
     # typed, and both scripts' --check fail on a hand edit.
