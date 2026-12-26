@@ -220,6 +220,12 @@ RULES = [
     ("Fažana death-book entry numbers that were house numbers, and Antonio Tamborin's house 27 (22 Dec 2026)",
      r"Y47, p\. 46, entry 11|Y47, p\. 4, number 42|death book p\. 5, number 46|house 27, then 35",
      {"corrections.json", "worklist.json", "searched.json", "places.json", "dossiers.json", "searchindex.json"}),
+    # --- 27 December 2026. Household h062 told Nicolo Provai and Johannes Batta Weber as the children of Antonio and Elena Defranceschi;
+    # the Poreč marriages of 1866 and 1871 show Antonio as Elena's father and the two men as her husbands. The correction, the log and the
+    # worklist quote the old claim on purpose; generated files mirror them.
+    ("Nicolo Provai / Johannes Batta Weber told as children of Antonio and Elena Defranceschi (27 Dec 2026: Elena's husbands; Antonio is her father)",
+     r"Child of \*\*Antonio Defranceschi\*\* and \*\*Elena Defranceschi\*\*",
+     {"corrections.json", "searched.json", "worklist.json", "dossiers.json", "searchindex.json"}),
 ]
 
 def main():
