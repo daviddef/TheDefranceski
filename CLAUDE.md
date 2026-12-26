@@ -72,6 +72,24 @@ Grep `sources.json`, `searched.json`, `roster.json` for the source and the name
 **first**. Twice in one day a "find" was a re-run of a search already recorded.
 Say so when it is. Verification is worth publishing; it is not discovery.
 
+## Every person a record names gets a person page, in the same commit (David, 26 December 2026)
+
+David had to remind a session to create and update people pages: that is the failure this rule exists to end.
+A finding about a place or a book is not a finding about the family until every PERSON in it is on the roster.
+
+1. **Before you write the row**, list every person the record names that belongs to the study: the one you were looking for,
+   parents, spouses, children, **witnesses and godparents of the name**, and a daughter's husband and children when the
+   mother was a Defranceschi (children who died small count: they are people). Search the roster for each (name, year, place).
+2. **Not on the roster: add a row** (pid minted once, frozen; `src: register` with `imageArk` + `waypoint` when you read it on the plate),
+   then `build-dossiers.py`, `build-search-index.py`, `build-read-names.py --write`. **On the roster by tree or index only: upgrade the row**
+   (the page, entry and date of the register, `src: register`, the old grade kept as «Earlier grade»). A person's page is where a reader looks.
+3. **The row names them**: `"for": [["/person/<pid>/","Name"], …]`. `"nobody": true` now needs `"nobodyWhy"`, a sentence saying what
+   was read and why no person came out. `scripts/check-found-people.py` (in `gate-isolated.sh`) fails a found row dated from 26 Dec 2026 that does neither.
+4. **Reader and index leads are not people until read on the plate** (a reader's «spouses» was wrong on 26 Dec 2026). Read, then create; say `doc` / `inf` / `lead`.
+5. **Say it in your reply**: list the people you created or changed, each as a link. A reply that tells a finding and names no person page has not finished the work.
+6. Other sessions: this file is read at the start of every session of this archive; a running session picks it up only when restarted.
+   The audit of what is missing is the linking standard's **L2** (people read from records with no entry); it may only go down.
+
 ## Evidence
 
 - Every claim states **`doc` / `inf` / `lore` / `dna`**.

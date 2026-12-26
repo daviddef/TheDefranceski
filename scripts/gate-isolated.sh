@@ -184,6 +184,8 @@ if ! ../scripts/check-absence.py --dist "site/$OUT"; then fail=1; fi
 # left the search log. Forty-four existed when it was written, so failing the
 # gate on them would only teach people to stop running the gate. The number is
 # printed on every build and should only ever go down. --strict to enforce.
+# And who it found: since 26 Dec 2026 a found row names its people (`for`) or says why nobody (`nobodyWhy`).
+if ! ../scripts/check-found-people.py; then fail=1; fi
 ../scripts/check-story.py | head -2
 # The tree data (data/tree-page/: the views the person pages frame, drawn by /roots/view.html; the /roots/ page itself was removed on 23 Nov 2026) is built from the roster, dossiers, households, direct line and atlas by
 # scripts/build-tree-page.py and committed. It SPEAKS when it is older than that data, and does not block: a finding that changes
