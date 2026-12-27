@@ -39,6 +39,13 @@ def _bni():
     return m
 
 
+# A first word that is also the name of a country the narratives write bare («Argentina hangs off Carnia on the word of an album»,
+# the pen labelled «Argentina?»). Left in the vocabulary it makes every such mention a bare given name (L5): on 28 December 2026 the
+# Vodnjan baptism of Argentina Pasolo (1853) put the country on the list and raised /lines/ L5 from 285 to 287 with no sentence changed.
+# The girl keeps her row and her page; only the vocabulary skips the word. Add a word here only when the page reads it as a place.
+NOT_A_GIVEN_NAME_HERE = {"Argentina"}
+
+
 def given_names():
     bni = _bni()
     with open(os.path.join(DATA, "roster.json"), encoding="utf-8") as f:
@@ -46,7 +53,7 @@ def given_names():
     out = set()
     for r in rows:
         w = bni.base_name(r.get("name")).split()
-        if len(w) >= 2:
+        if len(w) >= 2 and w[0] not in NOT_A_GIVEN_NAME_HERE:
             out.add(w[0])
     return sorted(out)
 
