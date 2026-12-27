@@ -11,7 +11,7 @@
   "record_links.prefixes": "/sources/, /searched/, /antenati/ and /parish-books/ are lists of records the archive holds or has searched; /gallery/ and /register/ are not (a plate room, a list of leads) and are not accepted as a record link.",
   "not in include: /cheryl-lerena/": "A memoir with poems and writings by a member of the family: creative writing, so the names in it are not claims about records and no sentence cites one (0 citing passages). The page still gets the build-time name links; the standard simply does not count its names.",
   "not_names: Roman Catholic, Roman Ritual, Rituali Romano, Venezia Giulia": "Not people: 'Roman' is a given name in the index, so these four phrases read as names and were counted in L5 on /gologorica-line/ (one each). Added 25 October 2026, when the new roster entry Joanna Barbara Longhin made 'Barbara' a given name and two existing non-person mentions of it on that page (a baptism-name list under the surname Salamon; the chronicle called the Barbara) began to count: they cannot be linked to a person or exempted without raising EX, so the false positives were taken out instead.",
-  "not_names: Argentina": "The country, not a person: the Vodnjan baptism of Argentina Pasolo (1853) put 'Argentina' on the given-name list, and /lines/ writes the country bare in two sections (the pen labelled 'Argentina?' and the caption 'Argentina hangs off Carnia on the word of a reunion album'), so L5 rose from 285 to 287 with no sentence changed (CI run 6d8a41fe). Added 28 December 2026, as 'Barbara' was on 25 October: a false positive cured here, the floor not raised. The girl keeps her row and her page."
+  "stop_words: Argentina": "The country, not a person: the Vodnjan baptism of Argentina Pasolo (1853) made 'Argentina' a given name, and /lines/ writes the country bare in two sections (the pen labelled 'Argentina?' and the caption 'Argentina hangs off Carnia on the word of a reunion album'), so L5 rose from 285 to 287 with no sentence changed (CI run 6d8a41fe). Measured on the built site: the only two L5 pairs that differ from the roster before the Vodnjan work are bare:argentina in those two sections; names.not_names and the given-name script do not reach a bare given name, stop_words does (L5 back to 285, the gate ok). Added 28 December 2026, as 'Barbara' was handled on 25 October: a false positive cured in the config, the floor not raised. The girl keeps her row and her page."
  },
  "include": [
   "/gologorica-line/",
@@ -115,12 +115,13 @@
    "Eodem",
    "David",
    "Capellanus",
-   "Gio"
+   "Gio",
+   "Argentina"
   ],
   "not_names": [
    "^(Santa|San|Santo|Sant|Sveti|Sv\\.?) ",
    "^(Mount|Monte|Cape|Port|Fort|Lake|New|North|South|East|West|Great|Little|Saint|Holy|Our|Via|Piazza|Casa|Chiesa|Palazzo|Contrada|Castle|Street|St|Villa|Ulica|Trg)\\b",
-   "\\b(Island|Street|Road|Church|Archive|Archives|Register|Registers|Parish|Books|Book|Census|Index|Commune|Comune|Reel|Film|Liber|Cathedral|Chapel|Square|Palace|Monastery|Hospital|County|Istria|Dalmatia|Croatia|Carniola|Venice|Pazin|Pula|Fiume|Rijeka|Gologorica|Carnia|Udine|Friuli|Trieste|Zagreb|Vienna|Argentina)\\b",
+   "\\b(Island|Street|Road|Church|Archive|Archives|Register|Registers|Parish|Books|Book|Census|Index|Commune|Comune|Reel|Film|Liber|Cathedral|Chapel|Square|Palace|Monastery|Hospital|County|Istria|Dalmatia|Croatia|Carniola|Venice|Pazin|Pula|Fiume|Rijeka|Gologorica|Carnia|Udine|Friuli|Trieste|Zagreb|Vienna)\\b",
    "\\b(Pascoli|Storia|Zbornik|Geschichtsbl\\w+|Jenny)\\b",
    "\\b(Roman Catholic|Roman Ritual|Rituali Romano|Venezia Giulia)\\b"
   ],
