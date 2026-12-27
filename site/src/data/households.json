@@ -1417,7 +1417,9 @@
     "key": "pietro",
     "ours": true,
     "by": 1817,
-    "dy": null
+    "dy": null,
+    "pid": "pietro-de-franceschi-1817",
+    "pidBasis": "baptism entry, 28 Dec 2026"
    },
    {
     "name": "Pietro De Franceschi",
@@ -1430,7 +1432,9 @@
     "key": "pietro",
     "ours": true,
     "by": 1819,
-    "dy": null
+    "dy": null,
+    "pid": "pietro-de-franceschi-1819",
+    "pidBasis": "baptism entry, 28 Dec 2026"
    },
    {
     "name": "Domenica De Franceschi",
@@ -1443,7 +1447,9 @@
     "key": "domenica",
     "ours": true,
     "by": 1822,
-    "dy": null
+    "dy": null,
+    "pid": "domenica-de-franceschi-1822",
+    "pidBasis": "baptism entry, 28 Dec 2026"
    },
    {
     "name": "Pasqua De Franceschi",
@@ -1489,8 +1495,8 @@
   "confirmed": "A burial found, and a grandfather named: 23 July 1829, house 48.",
   "read": "«**Pietro, figlio di Dom.co De Franceschi *q.m Pietro* e di Zacchera Cerlon di Franc.o**» — the death of a son names **Domenico's own dead father, a Pietro**. The baptism index gave this household as a bare pair of names; it now has a generation above it.",
   "src": "read",
-  "fatherPid": "domenico-de-franceschi-1786",
-  "pidBasis_father": "exact+place",
+  "fatherPid": "domenico-de-franceschi-dto-romen-1793",
+  "pidBasis_father": "register reading, 28 Dec 2026 (Vodnjan death and baptism books); the earlier link was to a different man: Domenico dto Romen, d. 6 Aug 1851 aged 58, house 48",
   "motherPid": "zacchera-cerlon-vodnjan",
   "pidBasis_mother": "minted for this household"
  },
@@ -1557,8 +1563,8 @@
   "confirmed": "Two burials found, and the husband written out three generations deep.",
   "read": "House **325**. Their daughter **Maria died 11 March 1829**; **Bonetta Vellico herself died 11 September 1830, aged 57**, of pulmonary consumption. Her entry names the husband as «**Stefano De Franceschi *di* Domenico *q.m* Pietro**» — father living, grandfather dead — which gives this household **three generations above it** where the baptism index gave none.",
   "src": "read",
-  "fatherPid": "stefano-defranceschi-vodnjan",
-  "pidBasis_father": "exact+place",
+  "fatherPid": "stefano-de-franceschi-1831-3",
+  "pidBasis_father": "register reading, 28 Dec 2026 (Vodnjan death and baptism books); the earlier link was to a different man: Stefano di Domenico q.m Pietro, house 325, d. 9 Oct 1857 aged 65, widower of Bonetta Vellico",
   "motherPid": "bonetta-vellico-de-franceschi-1773",
   "pidBasis_mother": "exact+place"
  },
@@ -1762,8 +1768,8 @@
   "confirmed": "Their marriage found: 9 June 1821, house 356, Vodnjan.",
   "read": "«**Gio: Maria De Franceschi figlio di Pietro De Franceschi q.m Gio: Maria e della fu Veniera Francin q.m Dom.co de Rondel**, giugali, Agricoltori», aged 22, marrying «**Lucia figlia di Giovanni Bonassin q.m Giuseppe e della fu Lucia Davanzo q.m Leonardo**», aged 27. The household gains a father, a grandfather and a great-grandfather in one line.",
   "src": "read",
-  "fatherPid": "gio-maria-de-franceschi-vodnjan",
-  "pidBasis_father": "exact+place",
+  "fatherPid": "giovanni-maria-defranceschi-1799",
+  "pidBasis_father": "register reading, 28 Dec 2026 (Vodnjan death and baptism books); the earlier link was to a different man: Gio. Maria q. Pietro, m. Lucia Bonassin 9 Jun 1821",
   "motherPid": "lucia-bonassin-defranceschi-vodnjan",
   "pidBasis_mother": "exact+place"
  },
@@ -1792,7 +1798,9 @@
     "ours": true,
     "by": 1819,
     "dy": 1830,
-    "note": "Died aged 11 of scarlatina, house 456, without spiritual assistance because the illness was sudden."
+    "note": "Died aged 11 of scarlatina, house 456, without spiritual assistance because the illness was sudden.",
+    "pid": "pietro-de-franceschi-d1830",
+    "pidBasis": "death entry 15 Dec 1830 and baptism 7 Nov 1819, 28 Dec 2026"
    },
    {
     "name": "Maria Martina De Franceschi",
@@ -1858,7 +1866,11 @@
   "id": "h022",
   "src": "read",
   "confirmed": "Their eldest son's death entry, 15 December 1830, names both parents with their patronymics.",
-  "read": "**15 December 1830, house 456.** «Pietro figlio di Pietro De Franceschi **q.m Pietro** e di Maddalena Francin **di Giovanni** giugali», aged **11** — born about **1819**, three years before the earliest baptism this archive had for the household, so **they were married by 1818**. Cause: **scarlatina**. In the sacraments column, «**senza assistenza spirituale per la malattia repentina**» — the same phrase the register used of Giuseppe De Franceschi q.m Pietro ten months earlier, and the second time this family loses somebody too fast for a priest.\n\nThe two patronymics are the point. The father is ***q.m* Pietro** — his own father was dead by 1830. The mother is ***di* Giovanni** — hers was alive. And the house is **456**, which is not 324 and not 325."
+  "read": "**15 December 1830, house 456.** «Pietro figlio di Pietro De Franceschi **q.m Pietro** e di Maddalena Francin **di Giovanni** giugali», aged **11** — born about **1819**, three years before the earliest baptism this archive had for the household, so **they were married by 1818**. Cause: **scarlatina**. In the sacraments column, «**senza assistenza spirituale per la malattia repentina**» — the same phrase the register used of Giuseppe De Franceschi q.m Pietro ten months earlier, and the second time this family loses somebody too fast for a priest.\n\nThe two patronymics are the point. The father is ***q.m* Pietro** — his own father was dead by 1830. The mother is ***di* Giovanni** — hers was alive. And the house is **456**, which is not 324 and not 325.",
+  "fatherPid": "pietro-de-franceschi-husband-of-maddalena-francin-vodnjan",
+  "pidBasis_father": "register reading, 28 Dec 2026 (Vodnjan death and baptism books); the earlier link was to a different man: Pietro q.m Pietro q.m altro Pietro, husband of Maddalena Francin",
+  "motherPid": "maddalena-francin-de-franceschi-vodnjan",
+  "pidBasis_mother": "register reading, 28 Dec 2026 (Vodnjan death and baptism books); the earlier link was to a different man"
  },
  {
   "key": "luigi + rosa pachmann",
