@@ -226,6 +226,12 @@ RULES = [
     ("Nicolo Provai / Johannes Batta Weber told as children of Antonio and Elena Defranceschi (27 Dec 2026: Elena's husbands; Antonio is her father)",
      r"Child of \*\*Antonio Defranceschi\*\* and \*\*Elena Defranceschi\*\*",
      {"corrections.json", "searched.json", "worklist.json", "dossiers.json", "searchindex.json"}),
+    # --- 28 December 2026. The roster row of Maria Giachin (b. 14 Jan 1817) read «Child of Sebastiano Giachin and Domenica De Franceschi
+    # (household h052)»; the baptism book names Domenico Giachin and Michiela Teresa De Franceschi (h060). The correction and the log
+    # quote the old claim on purpose; generated files mirror them.
+    ("Maria Giachin of 1817 told as a child of Sebastiano Giachin and Domenica De Franceschi (28 Dec 2026: Domenico's and Michiela's)",
+     r"Child of \*\*Sebastiano Giachin\*\* and \*\*Domenica De Franceschi\*\* \(household h052 on \[the households list\]\(/households/\)\)\. Dated \*\*1817\*\*",
+     {"corrections.json", "searched.json", "worklist.json", "dossiers.json", "searchindex.json"}),
 ]
 
 def main():
