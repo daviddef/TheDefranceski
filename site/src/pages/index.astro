@@ -19,6 +19,12 @@ import SovereigntyTimeline from "@daviddef/archive-kit/components/SovereigntyTim
 import sov from "../data/sovereignty.json";
 import BranchRivers from "@daviddef/archive-kit/components/BranchRivers.astro";
 import Descent from "@daviddef/archive-kit/components/Descent.astro";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import movements from "../data/movements.json";
+import questionsData from "../data/questions.json";
+/* The people file the /roots/ viewer is built from (scripts/build-tree-page.py). HomeViews draws one star for each person in it who is dead
+   and drawn, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
 import dline from "../data/directline.json";
 import rivers from "../data/rivers.json";
 import directLine from "../data/direct-line.json";
@@ -192,6 +198,13 @@ const spineRows = gens.map((g, i) => {
     offpage: g.offpage || [],
   };
 });
+
+/* The four pictures under the doors (Kit HomeViews, 27 December 2026). The moves are the descent's own spine (movements.json): the places it can
+   order from records. The first move, Mione to Gologorica, is drawn dashed: the archive says it cannot prove the two hundred kilometres. */
+const spineLegs = movements.spine.steps.map((s, i) => {
+  const [a, b] = String(s.n).split(" \u2192 ");
+  return { from: { name: a, lat: s.from[0], lon: s.from[1] }, to: { name: b, lat: s.to[0], lon: s.to[1] }, when: s.when, km: s.km, grade: i === 0 ? "inf" : "doc" };
+});
 ---
 <Base title="The Defranceschi Archive" eyebrow="Istria · Kvarner · Carnia · and the diaspora"
       dek="Not one family — a surname, and every line that carries it. Written down under eight sovereigns, in four languages, and spelled at least nine different ways. This is the evidence, and what is still missing."
@@ -209,20 +222,22 @@ const spineRows = gens.map((g, i) => {
 </section>
 
 <section class="opener">
+  <div class="op-grid">
   <a class="startbook" href={u("/story/")}>
     <span class="sb-k">Start here</span>
     <span class="sb-t">Start with the story: <em>Down from the Hill</em></span>
     <span class="sb-d">The line told once, as a short book: out of Carnia, a weaver's household on an Istrian hill, a farmer, a stonecutter, the move down to the sea, a grave at Senj, and on to Brisbane, with a small family tree and the documents under every chapter.</span>
     <span class="sb-c">Begin reading →</span>
   </a>
-  <p class="lede">
+  <div class="op-text">
+  <p class="lede dek">
     This archive was built by <b>David Defranceski</b>, born in Johannesburg, living in Brisbane —
     and it runs backwards from him: to <b>Senj</b>, where his grandfather Ivan is buried; to
     <b>Crikvenica</b>, where the household came ashore; to <b>Gračišće</b> in Istria, where in 1863 a
     stonecutter's son called Josephus was baptised; and to the mountains of <b>Carnia</b>, where the
     family says it began and where the documents run out.
   </p>
-  <p class="lede" style="margin-top:14px">
+  <p class="lede dek" style="margin-top:14px">
     It is a public archive with one rule: <b>a living person (80 or younger, with no death recorded)
     is named with their relationships and their town and country, and nothing more</b> — no dates,
     no records, no photographs. And a second rule, which is harder: <b>every claim says how well it is known</b>.
@@ -230,19 +245,30 @@ const spineRows = gens.map((g, i) => {
     <span class="chip inf" style="padding:2px 8px;font-size:10px">Inferred</span>
     <span class="chip lore" style="padding:2px 8px;font-size:10px">Family lore</span>
   </p>
+  </div>
+  </div>
 
+  <div class="op-doors">
   <WaysIn doors={[
     { href: u("/story/"), name: "Read the main story", blurb: "The line this archive descends from, told once as a short book, Carnia to Brisbane, with family trees, maps of the moves, and the document under every chapter.", cta: "Start reading →" },
     { href: u("/tree/"), name: "Look up a person", blurb: `The family tree, openable generation by generation — or search ${nSearch.toLocaleString()} people, places, records and plates at once.`, cta: "Open the tree →" },
     { href: u("/map/"), name: "See where it happened", blurb: "Every place the archive can put a document in, on one map — from the Gorto valley to the Wimmera.", cta: "Open the atlas →" },
   ]} />
+  </div>
+  <div class="op-hv">
+  <HomeViews archive="defranceski" legs={spineLegs} tree={treeFile} rows={spineRows} questions={questionsData.open}
+             planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
+  </div>
 </section>
 
 <section class="feat" style="margin-top:38px">
   <div class="kicker" style="color:var(--accent)">{riversCap(riversLanes)} families, one surname</div>
   <h2 style="margin-top:6px">Where each of them came from, and where each of them went</h2>
   <p class="dek" style="margin-top:10px">They are not one family and they never were. They arrive from different directions for different reasons — one for work, one as soldiers paid off in ruined land, one as refugees off a wrecked fleet, and two that the registers hold for generations without ever saying where they came from. And the last of them, drawn dashed at the foot, never came to Istria at all: a fully documented family of the same name that runs from a poor cape in Corsica to the Caribbean, put beside the others so it can be told apart from them.</p>
-  <div style="margin-top:24px"><BranchRivers rivers={rivers} caption={rivers.caption} title={rivers.title} personBase={riversPersonBase} names={riversNames} directLine={directLine} /></div>
+  <details class="hfold">
+    <summary>Draw the {riversLanes} families as rivers <span>{riversHouseholds} households still unplaced; every place and household is a link</span></summary>
+    <div style="margin-top:18px"><BranchRivers rivers={rivers} caption={rivers.caption} title={rivers.title} personBase={riversPersonBase} names={riversNames} directLine={directLine} /></div>
+  </details>
   <p class="cap" style="margin-top:14px"><a href={u("/lines/")}>The {riversLanes} families, the {riversHouseholds} households still unplaced, and which diaspora belongs to whom →</a></p>
 </section>
 <Rule name="arrows" />
@@ -257,6 +283,7 @@ const spineRows = gens.map((g, i) => {
 <Rule name="helm" />
 
 
+<div class="twocol">
 <section class="blk">
   <h2>Recently found</h2>
   <p class="dek">What the last stretch of work turned up. The research log has the rest.</p>
@@ -271,7 +298,6 @@ const spineRows = gens.map((g, i) => {
   </div>
   <p class="cap"><a href={u("/open-questions/")}>Open questions →</a></p>
 </section>
-<Rule name="pomegranate" />
 
 <section class="blk">
   <h2>There is no single Defranceschi family</h2>
@@ -281,6 +307,7 @@ const spineRows = gens.map((g, i) => {
     <p><a href={u("/lines/")}>The seven families, and everything that is not one →</a></p>
   </div>
 </section>
+</div>
 <Rule name="helm" />
 
 
@@ -293,8 +320,12 @@ const spineRows = gens.map((g, i) => {
     coast and the borders under them are real — Natural Earth, clipped to this frame — which for
     this archive matters more than most: the whole argument here is which empire held which town,
     and the borders are drawn.</p>
-    <PlaceSpark places={sparkPlaces} href={u("/map/")}
-                label={`${sparkPlaces.length} places across Istria, the Kvarner and Carnia`} />
+    <details class="hfold">
+      <summary>Show the {sparkPlaces.length} places on the map <span>the coast and the borders under them are real; each dot is a place</span></summary>
+      <div style="margin-top:14px"><PlaceSpark places={sparkPlaces} href={u("/map/")}
+                label={`${sparkPlaces.length} places across Istria, the Kvarner and Carnia`} /></div>
+    </details>
+    <p class="cap" style="margin-top:12px"><a href={u("/map/")}>Every place, on the atlas →</a></p>
   </section>
 </section>
 
@@ -305,7 +336,10 @@ const spineRows = gens.map((g, i) => {
     <p class="dek">The rivers above are seven families, six of them arriving in Istria and one that never did. This is the one this
     archive descends from — Gologorica to Gračišće and out — with the generation the family chart
     asserts and no register names marked where it falls.</p>
-    <Descent rows={spineRows} u={u} archiveKey="defranceski" />
+    <details class="hfold">
+      <summary>Open the line, generation by generation <span>{spineRows.length} generations, each with its spouse and siblings</span></summary>
+      <div style="margin-top:18px"><Descent rows={spineRows} u={u} archiveKey="defranceski" /></div>
+    </details>
     <p class="cap" style="margin-top:14px"><a href={u("/direct-line/")}>The full spine, with the
     register page under each generation →</a></p>
   </section>
@@ -313,7 +347,10 @@ const spineRows = gens.map((g, i) => {
   <h2>The families who married in</h2>
   <p class="dek">Seventy-four surnames married into this one, each routed to the empire that held its town.
   <a href={u("/marriages/")}>The marriages, in full →</a></p>
-  <MarriageChart groups={chartGroups} subject="Defranceschi" unit="indexed marriages" />
+  <details class="hfold">
+    <summary>Show the families who married in <span>the surnames, grouped by the empire that held each town</span></summary>
+    <div style="margin-top:14px"><MarriageChart groups={chartGroups} subject="Defranceschi" unit="indexed marriages" /></div>
+  </details>
 </section>
 
 <section class="blk">
@@ -364,6 +401,33 @@ const spineRows = gens.map((g, i) => {
 </Base>
 
 <style>
+  /* 27 Dec 2026: the home page was 12,260px tall at 1211 wide. Tighter rhythm, the opener in two columns, the two long drawings folded (their links stay on the page). */
+  .opener { padding: 26px 0 14px; }
+  .op-grid { display: grid; gap: 16px 34px; align-items: start; }
+  /* On a phone the two paragraphs about the archive come after the doors and the four pictures (they stay on the page), so the first picture is not three screens down. */
+  @media (max-width: 999px) {
+    .opener { display: flex; flex-direction: column; }
+    .op-grid { display: contents; }
+    .op-grid .startbook { order: 0; }
+    .op-doors { order: 1; } .op-hv { order: 2; } .op-text { order: 3; margin-top: 22px; }
+  }
+  .op-grid .startbook { margin: 0; }
+  .op-hv { margin-top: 26px; }
+  .op-text .lede { margin-top: 0; max-width: none; }
+  .op-text .lede + .lede { margin-top: 10px !important; }
+  @media (min-width: 1000px) { .op-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); } }
+  section.blk { padding: 28px 0; }
+  section.blk section.blk { padding: 0 0 8px; border-bottom: 0; }
+  .feat { margin-top: 26px !important; padding-top: 22px; padding-bottom: 22px; }
+  .twocol { display: grid; gap: 0 34px; }
+  @media (min-width: 1000px) { .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: start; } }
+  .hfold { margin-top: 14px; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); }
+  .hfold > summary { cursor: pointer; padding: 12px 16px; font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--accent); }
+  .hfold > summary span { display: block; font-weight: 400; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+  .hfold > summary:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+  .hfold[open] > summary { border-bottom: 1px solid var(--rule); }
+  .hfold > div { padding: 0 14px 14px; overflow-x: auto; }
+
   /* The one calm way in, above the doors (25 October 2026): David asked for an easy first place to go. */
   .startbook { display: block; margin: 0 0 26px; padding: 18px 22px 16px; text-decoration: none;
     background: var(--panel); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 2px; color: var(--ink); }
