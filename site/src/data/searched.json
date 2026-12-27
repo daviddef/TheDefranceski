@@ -45724,6 +45724,82 @@
    ],
    "nobody": true,
    "nobodyWhy": "Reader pass over eight images with no Defranceschi, Kalanj or Kovačina entry seen, so no person came out"
+  },
+  {
+   "when": "27 Dec 2026",
+   "walked": false,
+   "dest": "Kraljevica",
+   "url": "https://www.familysearch.org/search/catalog/",
+   "outcome": "nothing",
+   "tags": [
+    "defranceschi",
+    "kalanj",
+    "kovacina",
+    "familysearch",
+    "reader-level",
+    "kraljevica",
+    "births"
+   ],
+   "key": "src/kraljevica-births-9r2z-vz9-1815-1858-reader-27-dec-2026",
+   "src": "FamilySearch — Kraljevica (Porto Rè) births 1815–1858 (9R2Z-VZ9), images 1–299, second reader pass",
+   "waypoint": "9R2Z-VZ9",
+   "what": "Defranceschi, Kalanj and Kovačina in the whole baptism book of Kraljevica (Porto Rè), 1815–1858 (printed Latin table; roll 55), thirty-eight reader chunks of eight images",
+   "pages": "1-299 (reader level)",
+   "got": "**Nothing new.** The readers found again the two known godfather entries, «D. Franciscus Valentini Defranceschi» (12 July 1829, image 58 left, p. 106, entry 31) and «Dni Franciscus Valentini De Franceschi» (1 August 1831, image 71 left, p. 132, entry 26), already told on /kalanj/ and read on the plate on 8 November 2026: a control that the readers see the cell, not a discovery. No other Defranceschi, Kalanj or Kovačina cell. Not counted: «e Kalina / Kallino / Hallina» in four godparent cells of 1845–46 (images 177, 180, 182; one zoomed on the original: a place of origin like «e Antonicino» beside it). **Limit of this pass:** reader level (eight images to a reader), so no nil for the family and `walked` stays false.",
+   "ev": [
+    [
+     "/kalanj/",
+     "The Kalanj page: Kraljevica births and deaths, reader passes of 27 December 2026"
+    ]
+   ],
+   "nobody": true,
+   "nobodyWhy": "The only Defranceschi entries are the two godfather cells already held; no new person came out"
+  },
+  {
+   "when": "27 Dec 2026",
+   "walked": false,
+   "dest": "Kraljevica",
+   "url": "https://www.familysearch.org/search/catalog/",
+   "outcome": "found",
+   "tags": [
+    "defranceschi",
+    "kalanj",
+    "kovacina",
+    "familysearch",
+    "reader-level",
+    "kraljevica",
+    "deaths",
+    "ledenice",
+    "plate read"
+   ],
+   "key": "src/kraljevica-deaths-9r2h-2nl-1815-1858-images-1-176-reader-27-dec-2026",
+   "src": "FamilySearch — Kraljevica (Porto Rè) deaths 1815–1858 (9R2H-2NL), images 1–176, second reader pass",
+   "waypoint": "9R2H-2NL",
+   "what": "Defranceschi, Kalanj and Kovačina in the Kraljevica (Porto Rè) death book, 1815 to at least August 1838 (printed Latin table, Liber Defunctorum), twenty-two reader chunks of eight images",
+   "pages": "1-176 (reader level; one cell zoomed on the original)",
+   "got": "**One Kallaj: a widower of the parish of Ledenice, a lead for Kalanj.** Page 129 (image 77 right), 9 September 1831: «Viduus Georgius Michaelis Kallaj, Parochiae Ledenicze, Inclyti Imp. Regij Ogulinensis Regiminis N° 3», house 21, age 27, anasarca, in the new hospital of the fortress (`doc` for the words; the surname cell zoomed by me, last letter j or y, not n). A candidate for the Kalanj name because Ledenice is the Kalanj parish and its clerks write the family «Kalay», not an identification (`inf`). Not counted: «Mathias Francisci a Karina», a ferryman (image 113, 1824); a priest «Paulum Kallinan / Hallinan» at Suhovdol (image 147, 28 August 1838). No Defranceschi and no Kovačina in these 176 images. **Limit of this pass:** reader level, images 1–176 of 311 only, so no nil for the family and `walked` stays false.",
+   "ev": [
+    [
+     "/kalanj/",
+     "The Kalanj page: Kraljevica births and deaths, reader passes of 27 December 2026",
+     "A widower Georgius son of Michael Kallaj"
+    ],
+    [
+     "/parish-books/",
+     "Parish books: Kraljevica",
+     "one Kallaj, a lead, in the deaths of 1831"
+    ]
+   ],
+   "for": [
+    [
+     "/person/georgius-kallaj-ledenice-d1831/",
+     "Georgius Kallaj (d. 9 September 1831, of the parish of Ledenice)"
+    ],
+    [
+     "/person/michael-kallaj-ledenice-father-of-georgius/",
+     "Michael (father of Georgius Kallaj, of the parish of Ledenice)"
+    ]
+   ]
   }
  ]
 }
