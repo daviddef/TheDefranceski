@@ -11844,8 +11844,8 @@
   "region": "istria",
   "line": "unplaced",
   "from": 1766,
-  "to": 1785,
-  "n": 6,
+  "to": "1787",
+  "n": "7",
   "children": [
    {
     "name": "Maria",
@@ -11936,15 +11936,30 @@
     "dy": null,
     "pid": "maria-antonia-covaz-1785",
     "pidBasis": "minted 17 Nov 2026 from the baptism of 28 Feb 1785"
+   },
+   {
+    "name": "Theresia Maria Magdalena",
+    "sex": "Female",
+    "birth": "17 Jul 1787",
+    "death": "",
+    "place": "Pazin",
+    "y": 1787,
+    "id": "",
+    "key": "theresia maria magdalena",
+    "ours": false,
+    "by": 1787,
+    "dy": null,
+    "pid": "theresia-maria-magdalena-covaz-1787",
+    "pidBasis": "baptism read on the plate at Pazin, 17 Jul 1787 (9R2F-DPD image 453 right, p. 51)"
    }
   ],
   "id": "h138",
   "src": "read",
-  "confirmed": "Six baptisms at Pazin, 1766–1785, each naming «Antonij Covaz» (or Dni Antonii Covaz) and «Maria» as the parents (FamilySearch 9R2F-DPD; houses 70 in 1770 and 1777, house 40 in 1782 and 1785). `doc` for each entry; that the six are one couple's children is `inf` (same names, same town, houses that run on).",
-  "read": "**Antonius Covaz and his wife Maria, citizens of Pazin: six children baptised 1766–1785.** *The mother is «Maria» in every entry, with no maiden name. A marriage act of 14 October 1822 calls a Maria the widow of an Antonius Covaz and writes her as «De-franceschi»; a Maria Covaz is also seen as a godmother at Gologorica; the Gologorica priest Mathias Defranceschi stood godfather to the son of 1770. Together these make a Defranceschi birth for the mother likely (`inf`), but no baptism of hers, and no marriage of the couple, has been read, so nothing here ties this household to the Defranceschi family and the parents are left unlinked.* Theresia Maria Maghdalena (1787) is on the index and was not opened.",
-  "fatherPid": null,
-  "motherPid": null,
-  "noLinkParents": true
+  "confirmed": "Six baptisms at Pazin, 1766–1785, each naming «Antonij Covaz» (or Dni Antonii Covaz) and «Maria» as the parents (FamilySearch 9R2F-DPD; houses 70 in 1770 and 1777, house 40 in 1782 and 1785). `doc` for each entry; that the six are one couple's children is `inf` (same names, same town, houses that run on). **27 Dec 2026:** a seventh baptism, Theresia Maria Magdalena, 17 July 1787, house 40, «Domini Antonius Covaz» and «Maria» (9R2F-DPD image 453 right, p. 51; `doc`, read on the plate).",
+  "read": "**Antonius Covaz and his wife Maria, citizens of Pazin: six children baptised 1766–1785.** *The mother is «Maria» in every entry, with no maiden name. A marriage act of 14 October 1822 calls a Maria the widow of an Antonius Covaz and writes her as «De-franceschi»; a Maria Covaz is also seen as a godmother at Gologorica; the Gologorica priest Mathias Defranceschi stood godfather to the son of 1770. Together these make a Defranceschi birth for the mother likely (`inf`), but no baptism of hers, and no marriage of the couple, has been read, so nothing here ties this household to the Defranceschi family and the parents are left unlinked.* **Theresia Maria Maghdalena (17 July 1787, house 40) was opened on 27 December 2026 and is the seventh child; she is the bride of 14 October 1822 (`inf`: name, age 35 and both parents' names), so the mother Maria of these seven baptisms is the «def.a Dna Maria De-franceschi» of that act, and the household's parents are now linked.** *Josephus (b. 1780) marries in 1819 and Franciscus Xaverius is a witness in 1812 with the same Gologorica Defranceschi, Jacobus, at both weddings: [Maria De-franceschi](/person/maria-de-franceschi-covaz-pazin/).*",
+  "fatherPid": "antonius-covaz-covach",
+  "motherPid": "maria-de-franceschi-covaz-pazin",
+  "noLinkParents": false
  },
  {
   "key": null,
