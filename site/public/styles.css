@@ -1,3 +1,6 @@
+/* Metric-matched stand-ins for the web fonts (28 December 2026): while EB Garamond and Libre Franklin load, the page is set in Georgia and Arial scaled to the same width, so a wrapped paragraph does not re-wrap when the font arrives (layout shift). */
+@font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:86.6%}
+@font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%}
 :root{
   --ground:#EDEBE5; --panel:#F7F6F2; --panel-2:#E3E1D9;
   --ink:#16222A; --ink-2:#4C5D66; --ink-3:#5B656B;
@@ -7,8 +10,8 @@
   --r-feudal:#7C8A91; --r-venice:#B08322; --r-habsburg:#3E5A66; --r-napo:#9184A8;
   --r-italy:#4E7A55; --r-german:#4A4340; --r-yugo:#A8442B; --r-croatia:#1F5C6B;
   --band-label:#F5F3EE;
-  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --serif:"EB Garamond","EB Garamond Fallback",Georgia,"Times New Roman",serif;
+  --sans:"Libre Franklin","Libre Franklin Fallback","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
   --maxw:1080px;
   --maxw-wide:1560px;
