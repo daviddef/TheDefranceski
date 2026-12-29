@@ -1,5 +1,5 @@
 {
- "note": "Antenati (Portale Antenati, Archivio di Stato di Udine) — the Napoleonic and Austrian civil registers for the Carnia comuni this family came out of. Every volume here is an ark that opens the book at page one; the portal has no name index for any of them. **Every entry below was fetched one at a time from its own catalogue page.**",
+ "note": "Antenati (Portale Antenati, Archivio di Stato di Udine) — the Napoleonic and Austrian civil registers for the Carnia comuni this family came out of. Every volume listed here is an ark that opens the book at page one, and **every entry below was fetched one at a time from its own catalogue page.** **The portal's name index does reach some of these books** (it carries De Franceschi at Ovaro, Paluzza and Pasian di Prato; see the section after the volumes), and **the portal holds Italian civil registers from 1871 for most of these comuni that this catalogue has not listed yet** (the table after the volumes). Checked 30 December 2026.",
  "collection": "Archivio di Stato di Udine, Stato civile napoleonico e restaurazione",
  "base": "https://antenati.cultura.gov.it/ark:/12657/",
  "how": {
@@ -595,7 +595,7 @@
      "how": "walked"
     }
    ],
-   "note": "Only the marriages are digitised — but **they run 1806 to 1815 without a gap, and that includes 1807.** The allegati are missing 1806 and 1809, and the indices stop at 1811. **Ovaro having 1807 while Mione does not is the single most useful thing on this page**: it means the year survives in the comune system, and Mione's volume is lost rather than never kept."
+   "note": "The marriages listed here **run 1806 to 1815 without a gap, and that includes 1807.** The allegati listed are missing 1806 and 1809, and the indices stop at 1811. **Ovaro having 1807 while Mione does not is the single most useful thing on this page**: it means the year survives in the comune system, and Mione's volume is lost rather than never kept. **This catalogue is not the whole Ovaro holding:** the portal's own register search lists 271 registers for Ovaro (173 Napoleonic, 98 Italian-era), and its name index carries Ovaro births of 1808, 1810, 1814 and 1815, so the earlier reading that only the marriages are digitised does not hold (30 December 2026)."
   },
   {
    "name": "Mieli",
@@ -633,5 +633,114 @@
    ],
    "note": "Not a family place — it turned up because its arks sit immediately before Mione's in the portal's numbering, and finding it there is what proved the numbering is not one comune per block."
   }
- ]
+ ],
+ "holdings": {
+  "lead": "What the portal's own register search (https://antenati.cultura.gov.it/search-registry/) lists for each place, by fondo, read on 30 December 2026. A place search matches any place attached to a register, so each total is an upper bound for the comune itself. **Antenati's Udine holding is two fondi, not one:** the Napoleonic registers (1806–1815) and the Italian civil registers from 1871 (*Stato civile italiano*, for the Tolmezzo court district and, separately, the rest of the province). This page's volume list below covers only the first fondo for Mione and Ovaro.",
+  "rows": [
+   [
+    "Mione",
+    67,
+    59,
+    8
+   ],
+   [
+    "Ovaro",
+    271,
+    173,
+    98
+   ],
+   [
+    "Paluzza",
+    267,
+    114,
+    153
+   ],
+   [
+    "Comeglians",
+    221,
+    77,
+    144
+   ],
+   [
+    "Ampezzo",
+    218,
+    77,
+    141
+   ],
+   [
+    "Forni Avoltri",
+    259,
+    86,
+    173
+   ],
+   [
+    "Prato Carnico",
+    209,
+    130,
+    79
+   ],
+   [
+    "Tolmezzo",
+    452,
+    266,
+    186
+   ],
+   [
+    "Gemona del Friuli",
+    322,
+    80,
+    242
+   ],
+   [
+    "San Daniele del Friuli",
+    427,
+    98,
+    329
+   ],
+   [
+    "Cividale del Friuli",
+    452,
+    162,
+    290
+   ],
+   [
+    "Remanzacco",
+    380,
+    128,
+    252
+   ],
+   [
+    "Pasian di Prato",
+    368,
+    56,
+    312
+   ],
+   [
+    "Cludinico",
+    8,
+    8,
+    0
+   ],
+   [
+    "Sequals",
+    112,
+    112,
+    0
+   ],
+   [
+    "Lestans",
+    29,
+    29,
+    0
+   ],
+   [
+    "Solimbergo",
+    19,
+    19,
+    0
+   ]
+  ],
+  "note": "The last four are Napoleonic only, so for Lestans and Sequals (the Memphis builder's parish) Antenati stops in 1815; for the others it does not. Ampezzo's Napoleonic count is the remainder after its 141 Italian-era registers (the portal lists another 19 under Belluno). The Italian-era volumes of Mione (8), Ovaro (98) and Paluzza (153) are **not catalogued here yet, and are the next books to read**: births, marriages and deaths from 1871 carry the generation born about 1840 to 1890."
+ },
+ "nameIndex": "**The name index is not empty for these books.** Typed the way the portal files it, *De Franceschi* with the space returns 418 records, and its locality facet names **Ovaro (10), Paluzza (12), Udine (7), San Daniele del Friuli (5), Remanzacco (3) and Pasian di Prato (2)**; *Di Franceschi* adds two more at Ovaro. (*Defranceschi*, one word, returns 189 records and none is in Friuli: they are Mantua, Lombardy and Liguria.) What it holds: the Ovaro births of 1808, 1810, 1814 and 1815 and the Paluzza births and marriage of 1807–1811, all already told on [the Carnia page](/carnia/) and read from the index on 27 September 2026; and, read on 30 December 2026, civil certificates from 1871: the birth of [Luigi at Pasian di Prato on 13 September 1877](/person/luigi-defranceschi-1877/), son of [Gasparo](/person/gasparo-defranceschi/) and [Giovanna Toso](/person/giovanna-toso-defranceschi-pasian-di-prato/); the marriage of [Maria De Franceschi of Paluzza](/person/maria-de-franceschi-of-paluzza-1865/) to [Gio Batta Della Pietra](/person/gio-batta-della-pietra/) and the birth of their daughter [Verginia Costanza](/person/verginia-costanza-della-pietra-1894/) at Remanzacco in 1894; at San Daniele del Friuli the death of [Pietro, the mason](/person/de-franceschi-pietro-muratore-1851/) and of [Edoardo](/person/de-franceschi-edoardo-gia-ufficiale-1851/), son of [Giovanni](/person/giovanni-de-franceschi-father-of-edoardo-san-daniele/) and [Maria Zenardi](/person/zenardi-maria-defranceschi-zadar/), husband of [Regina Pappafava](/person/regina-pappafava/); the marriage of [Egidio Soravito de Franceschi](/person/egidio-soravito-de-franceschi-ovaro/) to [Luigia Florit](/person/luigia-florit-1854/); and De Franceschi mothers on certificates of their children: [Giovanna](/person/giovanna-de-franceschi-mother-of-the-villa-sons-san-daniele/) (two Villa sons), [Antonia](/person/antonia-de-franceschi-mother-of-maria-pellizzari/) (Maria Pellizzari), [Emma](/person/emma-de-franceschi/) (the De Conti brothers) and [Orsola](/person/orsola-de-franceschi-scarsini-paluzza/) (Giuseppe Scarsini). **Two earlier statements on this page were wrong and are corrected here:** that the portal has no name index for these books, and the 14 September reading that Ovaro appears nowhere in the facet (the same 418 records carry Ovaro 10 today). Grade: `doc` for what the index prints, which is its own extraction of each act; none of these certificates has been opened at the page, and the placing of a woman on a roster row is `inf`."
 }

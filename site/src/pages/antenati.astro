@@ -29,7 +29,7 @@ const url = (ark) => cat.base + ark;
 ---
 <Base
   title="Antenati — the Carnia registers"
-  eyebrow={`${cat.comuni.length} comuni · ${n} volumes · ${nread} of them read · no name index on any of them`}
+  eyebrow={`${cat.comuni.length} comuni · ${n} volumes · ${nread} of them read · the name index reaches some of them`}
   dek="The Napoleonic and Austrian civil registers for Mione and Ovaro, held by the Archivio di Stato di Udine and photographed by the Portale Antenati, with Mieli next door where the numbering put it. Every line below opens the book at its first image.">
 
   <AtlasNote only={[["Each volume's an_ua number, and how its identity was established", "#mione", "the state of every Carnia volume: read, ark confirmed, or unconfirmed"], ["What has been read out of these books", "/carnia/", "the finding, told once"]]} atlas={[["Antenati, on the Atlas", "https://recordatlas.org/archive/antenati/"], ["Archivio di Stato di Udine, on the Atlas", "https://recordatlas.org/archive/asd-udine/"], ["Mione on the Atlas", "https://recordatlas.org/place/mione/"]]} />
@@ -39,9 +39,9 @@ const url = (ark) => cat.base + ark;
   <div class="one" style="margin-top:26px">
     <div class="lab">Why this page exists at all</div>
     <div class="prose" style="margin-top:8px" set:html={mdp(
-      "Antenati publishes no index of names. There is no search box that will find a " +
-      "De Franceschi in these books; there is only the book, and the reader, and the " +
-      "hand. **A volume here is a thing to be turned page by page**, which is why the " +
+      "Antenati's name index reaches only some of these books (the section below says which), " +
+      "and it prints its own extraction of each act, never the page. For the volumes listed here there is the " +
+      "book, and the reader, and the hand. **A volume here is a thing to be turned page by page**, which is why the " +
       "archive counts a register as *read* only when someone has gone through it, and " +
       "why so few of them are.\n\n" +
       "**Every volume below was checked one by one.** An earlier version of this page " +
@@ -73,6 +73,21 @@ const url = (ark) => cat.base + ark;
       ))}
     </section>
   ))}
+
+  <h2 id="holdings" style="font-size:26px;margin-top:44px">What else Antenati holds in Udine</h2>
+  <p class="dek" style="margin-top:8px" set:html={md(cat.holdings.lead)}></p>
+  <div class="scroll" style="margin-top:18px">
+    <table>
+      <thead><tr><th>Place</th><th class="m">Registers listed</th><th class="m">Napoleonic 1806–15</th><th class="m">Italian civil, 1871 on</th></tr></thead>
+      <tbody>{cat.holdings.rows.map(r => (
+        <tr><td>{r[0]}</td><td class="m">{r[1]}</td><td class="m">{r[2]}</td><td class="m">{r[3] || "—"}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+  <p class="prose" style="margin-top:14px" set:html={md(cat.holdings.note)}></p>
+
+  <h2 id="name-index" style="font-size:26px;margin-top:44px">What the name index holds</h2>
+  <p class="prose" style="margin-top:12px" set:html={md(cat.nameIndex)}></p>
 
   <div class="one" style="margin-top:40px">
     <div class="lab">What each of those three words means</div>
