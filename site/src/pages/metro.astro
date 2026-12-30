@@ -1,0 +1,60 @@
+---
+import Base from "../layouts/Base.astro";
+import { u } from "../lib/url.js";
+import "../lib/metro.css";
+import { buildModel } from "../lib/metro-defranceschi.js";
+import { renderMetro } from "../lib/metro-render.js";
+import tree from "../../../data/tree-page/tree.json";
+import atlas from "../../../data/tree-page/atlas-data.json";
+import placeMap from "../../../data/tree-page/place_map.json";
+import roster from "../data/roster.json";
+import rivers from "../data/rivers.json";
+import familyLines from "../data/family-lines.json";
+import directLine from "../data/direct-line.json";
+import reconcile from "../data/reconcile.json";
+
+/* PROTOTYPE (30 December 2026). Family places as a metro map: a line is a family line (a surname line of descent), a row is where it lived,
+   a station is a place at the first year the line is documented there. Built here, at build time, from files the archive already holds,
+   which are only read: nothing under data/ or src/data/ is written, and no private file is fetched in the browser.
+   Not linked from any menu, the sitemap, the home page or What's new, and it carries noindex. The renderer (../lib/metro-render.js) is a
+   pure function of a small contract, kept apart from the part that knows this archive (../lib/metro-defranceschi.js) so it can move to the Kit. */
+const { model, counts } = buildModel({ tree, roster, atlas, placeMap, rivers, familyLines, directLine, reconcile, links: { person: (id) => u(`/person/${id}/`) } });
+const out = renderMetro(model);
+const EMPTY = "Choose a station on the map (or press Enter on one) to see the place, the dates, the evidence and the people.";
+---
+<Base title="Family places as a metro map" eyebrow="Prototype · not linked" dek="Each coloured line is a family line; each row is where it lived; time runs left to right. A prototype, for David to judge." noindex={true} noautolink={true}>
+<section class="blk mt-intro">
+  <p class="note">This is a <strong>prototype</strong>. It is not linked from the archive and search engines are asked to leave it alone. It is drawn from the family tree and the archive's roster, and it can be wrong where they are: a <em>dotted</em> line or station is a lead (the tree or an index), a <em>solid</em> one is read from a register or another record. Where the tree and a register differ, both are shown. The people behind a station are named only when they were born in 1900 or earlier; nobody living is named, counted or placed.</p>
+</section>
+<div class="mt" data-mt>
+  <div class="wrap">
+    <div class="mt-bar">
+      <div class="mt-toggle" role="group" aria-label="How to read it">
+        <button type="button" data-view-btn="map" aria-pressed="false">Map</button>
+        <button type="button" data-view-btn="list" aria-pressed="true">Line by line</button>
+      </div>
+      <p class="mt-hint">The map scrolls sideways inside its own box.</p>
+    </div>
+  </div>
+  <div class="mt-views" data-view="">
+    <div class="mt-mapwrap bleed">
+      <div class="mt-scroll" tabindex="0" role="region" aria-label="Map of family lines by place and year (scrolls sideways)">
+        <p id="mt-cap" class="mt-sr">{`${out.stats.lines} family lines drawn as coloured routes through ${out.stats.rows} regions, left to right from 1450 to today. Each station is a place at the first year a line is documented there. The same stations are listed, line by line, below.`}</p>
+        <Fragment set:html={out.svg} />
+      </div>
+      <div class="mt-panel" aria-live="polite"><p class="mt-empty">{EMPTY}</p></div>
+      <Fragment set:html={out.legend} />
+    </div>
+    <div class="wrap mt-listwrap">
+      <h2 id="line-by-line">Line by line</h2>
+      <Fragment set:html={out.list} />
+    </div>
+  </div>
+</div>
+<section class="blk mt-foot">
+  <p class="cap">{`${counts.lines} lines drawn of ${counts.lines + counts.notDrawnChains} lines of descent in the tree; ${counts.notDrawnChains} are too short or too thinly placed to draw (fewer than 8 placed and dated people, or under 25 years).`}</p>
+</section>
+</Base>
+<script>
+  import "../lib/metro-client.js";
+</script>

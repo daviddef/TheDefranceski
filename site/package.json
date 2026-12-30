@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev --port 4321",
-    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:directline && npm run publish:index && npm run placeflags && astro build && npm run check:row-pages && npm run autolink && npm run sourcelink && npm run check:names-index && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:living && npm run check:living-v2 && npm run check:prose && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:names && npm run check:places && npm run check:pages && npm run check:sources && npm run check:inline && npm run check:rows && npm run check:nav && npm run check:vocab && npm run check:looked && npm run check:lines && npm run check:familyribbon && npm run check:ribbonflags && npm run check:alsoin && npm run check:links && npm run check:namesakes && npm run check:headings && npm run check:dossierfold && npm run check:rec && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era:selftest && npm run typeset",
+    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:directline && npm run publish:index && npm run placeflags && astro build && npm run check:row-pages && npm run autolink && npm run sourcelink && npm run check:names-index && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:living && npm run check:metro && npm run check:living-v2 && npm run check:prose && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:names && npm run check:places && npm run check:pages && npm run check:sources && npm run check:inline && npm run check:rows && npm run check:nav && npm run check:vocab && npm run check:looked && npm run check:lines && npm run check:familyribbon && npm run check:ribbonflags && npm run check:alsoin && npm run check:links && npm run check:namesakes && npm run check:headings && npm run check:dossierfold && npm run check:rec && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era:selftest && npm run typeset",
     "preview": "astro preview --port 4321",
     "placeflags": "python3 ../scripts/build-place-flags.py",
     "sitemap": "python3 node_modules/@daviddef/archive-kit/kit/tools/sitemap.py",
@@ -54,7 +54,8 @@
     "check:alsoin": "python3 ../scripts/check_also_in.py && python3 ../scripts/check_also_in.py --self-test",
     "check:prose": "python3 ../scripts/check-prose.py",
     "check:prose-strict": "python3 ../scripts/check-prose.py --require-tree",
-    "check:kin": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkkin.py --data src/data/roster.json --born b --died d --max 0"
+    "check:kin": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkkin.py --data src/data/roster.json --born b --died d --max 0",
+    "check:metro": "node scripts/check-metro.mjs"
   },
   "dependencies": {
     "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#9be843c12b66906e7ed1cb1ff2d6f8bcc5ac8277",
