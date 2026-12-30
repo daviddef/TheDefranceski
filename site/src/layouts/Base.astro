@@ -7,6 +7,7 @@ const v = versioner();
 import { u } from "../lib/url.js";
 import { MENU } from "../lib/site-menu.js";
 import { md } from "../lib/md.js";
+import { onThisPage } from "../lib/onthispage.js";
 import SiblingArchives from "@daviddef/archive-kit/components/SiblingArchives.astro";
 import SkipLink from "@daviddef/archive-kit/components/SkipLink.astro";
 import SocialHead from "@daviddef/archive-kit/components/SocialHead.astro";
@@ -34,6 +35,9 @@ import ring from "@daviddef/archive-kit/data/archives.json";
    to their own page. It puts data-no-autolink on the page's wrapper, which the linker
    honours. 18 October 2026. */
 const { title, description = "", dek, eyebrow, bare, noindex, canonical, person, noautolink, ownHeader } = Astro.props;
+/* "On this page": the page body is rendered here so the jump list can be written into the page itself
+   (lib/onthispage.js). Built in the browser it arrived after the first paint and pushed the article down. */
+const { body: pageBody, toc: pageToc } = onThisPage(await Astro.slots.render("default"));
 const SITE = "The Defranceschi Archive";
 /* A dek is written in the archive's light markup (**bold**, *italic*, `code`). On the
    page it is rendered; in the meta description, the social card and the JSON-LD it is
@@ -160,8 +164,8 @@ const thisArchive =
         {dek && (dekHtml ? <p class="dek lead" set:html={dekHtml} /> : <p class="dek lead">{dek}</p>)}
       </div>
     )}
-    <div id="onthispage" hidden></div>
-    <slot />
+    <div id="onthispage" hidden={!pageToc} set:html={pageToc}></div>
+    <Fragment set:html={pageBody} />
   </div>
 </main>
 
@@ -226,11 +230,21 @@ const thisArchive =
 </script>
 
 <script>
-  /* On a long page, build a jump list from the section headings.
-     Done in the browser so no page has to declare its own contents. */
+  /* On a long page, a jump list from the section headings, so no page has to declare its own contents.
+     Written at build time (lib/onthispage.js); this is its click handling, and the fallback that builds it. */
   (function () {
     var host = document.getElementById("onthispage");
     if (!host) return;
+    var mq = window.matchMedia("(min-width: 901px)");
+    var listen = function (det) {
+      det.addEventListener("click", function (ev) {
+        if (!mq.matches && ev.target.closest("nav a")) det.open = false;
+      });
+    };
+    /* the list is normally already in the page (lib/onthispage.js, at build time); this builds it only
+       when the build could not, so the reader sees the same list either way */
+    var made = host.querySelector("details.toc");
+    if (made) { listen(made); return; }
     var hs = [].slice.call(document.querySelectorAll("main section > h2"));
     if (hs.length < 4) return;
     var slug = function (t) {
@@ -262,11 +276,8 @@ const thisArchive =
     det.appendChild(nav);
     host.appendChild(det);
     host.hidden = false;
-    var mq = window.matchMedia("(min-width: 901px)");
     det.open = false;
-    det.addEventListener("click", function (ev) {
-      if (!mq.matches && ev.target.closest("nav a")) det.open = false;
-    });
+    listen(det);
   })();
 </script>
 </body>

@@ -903,6 +903,7 @@ body.is-home #onthispage{display:none}
 #onthispage .toc > summary{font-family:var(--sans);font-size:12px;color:var(--ink-3);
   cursor:pointer;list-style:none;padding:6px 0}
 #onthispage .toc[open] > summary{color:var(--ink-2)}
+#onthispage .toc nav a::before{content:attr(data-t)}
 
 /* ---------- home: colour and pictures --------------------------------- */
 .hero{position:relative;margin:0 0 8px;border-radius:18px;overflow:hidden;
