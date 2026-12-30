@@ -1,0 +1,122 @@
+/* Family places as a metro map (prototype). Every class starts mt-; widths are in em; no ch units; the archive's own tokens. */
+.mt { font-size: 16px; line-height: 1.45; color: var(--ink); }
+.mt *, .mt *::before, .mt *::after { box-sizing: border-box; }
+.mt-bar { display: flex; flex-wrap: wrap; gap: .6em 1.2em; align-items: center; justify-content: space-between; margin: 0 0 .8em; }
+.mt-toggle { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: .5em; overflow: hidden; }
+.mt-toggle button { font: 600 .82em var(--sans); padding: .55em 1.1em; border: 0; background: var(--panel); color: var(--ink-2); cursor: pointer; min-height: 2.6em; }
+.mt-toggle button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.mt-hint { font: 400 .8em var(--sans); color: var(--ink-3); margin: 0; }
+
+/* the map: a fixed aspect (the svg's viewBox) inside a box that scrolls sideways on a narrow screen */
+.mt-scroll { overflow-x: auto; overflow-y: hidden; border: 1px solid var(--rule); border-radius: .6em; background: var(--ground); -webkit-overflow-scrolling: touch; }
+.mt-scroll:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.mt-g, .mt-sg, .mt-tag, .mt-era, .mt-li { --c: var(--l); }
+.mt-svg { display: block; width: 100%; min-width: 66em; height: auto; }
+.mt-band { fill: var(--panel); }
+.mt-band2 { fill: var(--panel-2); fill-opacity: .55; }
+.mt-grid { stroke: var(--rule-strong); stroke-width: 1; stroke-dasharray: 2 5; opacity: .65; }
+.mt-tick { fill: var(--ink-2); font: 600 11.5px var(--sans); }
+.mt-rlabel { fill: var(--ink); font: 700 12px var(--sans); }
+.mt-rsub { fill: var(--ink-3); font: 400 9.5px var(--sans); }
+.mt-era rect { fill: var(--c); opacity: .9; }
+.mt-era text { fill: #fff; font: 600 8.6px var(--sans); letter-spacing: .02em; pointer-events: none; }
+
+.mt-g .mt-seg, .mt-seg { fill: none; stroke: var(--c); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.mt-seg.mt-lead { stroke-width: 5; stroke-dasharray: .1 8.6; }
+.mt-seg.mt-gap { stroke-width: 4; stroke-dasharray: .1 8; opacity: .5; }
+.mt-seg.mt-today { opacity: .38; }
+.mt-seg.mt-cap { stroke: var(--ink); stroke-width: 2.4; }
+.mt-g, .mt-sg, .mt-tag, .mt-ic { transition: opacity .18s ease; }
+.mt-g .mt-seg { pointer-events: stroke; }
+
+.mt-ring { fill: var(--paper); stroke: var(--ink); stroke-width: 2.3; }
+.mt-st.mt-lead .mt-ring { stroke-dasharray: 2.6 2.2; stroke-width: 2; }
+.mt-dotc { fill: var(--ink); }
+.mt-st.mt-lead .mt-dotc { fill: var(--ink-2); }
+.mt-st.mt-origin .mt-ring { stroke-width: 2.9; }
+.mt-hit { fill: transparent; }
+.mt-st, .mt-ic { cursor: pointer; outline: none; }
+.mt-st:hover .mt-ring, .mt-st:focus-visible .mt-ring, .mt-st[aria-expanded="true"] .mt-ring { fill: var(--c); }
+.mt-st:focus-visible .mt-hit, .mt-ic:focus-visible .mt-hit { stroke: var(--accent-2); stroke-width: 2.4; fill: var(--accent-wash); }
+.mt-iccap { fill: var(--paper); stroke: var(--ink); stroke-width: 3; }
+.mt-ic:hover .mt-iccap { fill: var(--accent-wash); }
+.mt-lp { fill: var(--ink); font: 700 12px var(--sans); paint-order: stroke; stroke: var(--panel); stroke-width: 3px; stroke-linejoin: round; }
+.mt-ld { fill: var(--ink-2); font: italic 400 11.5px var(--serif); paint-order: stroke; stroke: var(--panel); stroke-width: 3px; stroke-linejoin: round; }
+.mt-tag rect { fill: var(--c); }
+.mt-tag text { fill: #fff; font: 700 10.5px var(--sans); letter-spacing: .01em; pointer-events: none; }
+.mt-lab { pointer-events: none; }
+.mt-leader { stroke: var(--ink-3); stroke-width: 1; }
+
+/* hover or focus a line: the others step back */
+.mt[data-hl] .mt-g, .mt[data-hl] .mt-sg, .mt[data-hl] .mt-tag, .mt[data-hl] .mt-ic { opacity: .13; }
+.mt[data-hl] .mt-on { opacity: 1; }
+.mt[data-hl] .mt-g.mt-on .mt-seg.mt-gap { opacity: .7; }
+
+/* the panel: a reserved height, so opening it moves nothing */
+.mt-panel { margin: .9em 0 0; padding: .9em 1.1em; border: 1px solid var(--rule-strong); border-left: .4em solid var(--accent); border-radius: .5em; background: var(--panel); min-height: 12.5em; max-height: 22em; overflow: auto; font: 400 .92em/1.5 var(--sans); }
+.mt-panel[data-open] { position: sticky; bottom: .6em; z-index: 3; max-height: min(22em, 46vh); box-shadow: 0 .3em 1.3em rgba(0, 0, 0, .22); }
+.mt-panel h3 { font: 600 1.15em var(--serif); margin: 0 0 .2em; }
+.mt-panel .mt-empty { color: var(--ink-3); margin: 0; }
+.mt-panel p { margin: .25em 0; }
+
+.mt-legend { list-style: none; margin: .9em 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17em, 1fr)); gap: .5em 1.4em; font: 400 .82em/1.4 var(--sans); color: var(--ink-2); }
+.mt-legend li { display: flex; gap: .6em; align-items: center; }
+.mt-legend strong { color: var(--ink); }
+.mt-lg { flex: none; width: 3.4em; height: 1.3em; overflow: visible; }
+.mt-lgp { stroke: var(--ink-2); }
+.mt-lgr { stroke-width: 2.2; }
+
+/* the list: the same stations, line by line */
+.mt-listwrap h2 { margin-top: 1.4em; }
+.mt-lines { display: grid; grid-template-columns: repeat(auto-fill, minmax(21em, 1fr)); gap: 1em; }
+.mt-li { border: 1px solid var(--rule); border-top: .35em solid var(--c); border-radius: .5em; padding: .7em .9em; background: var(--panel); min-width: 0; }
+.mt-li h3 { font: 600 1.02em var(--sans); margin: 0 0 .15em; overflow-wrap: anywhere; }
+.mt-li h3 small { font: 400 .8em var(--sans); color: var(--ink-3); white-space: normal; }
+.mt-sw { display: inline-block; width: .8em; height: .8em; border-radius: 50%; background: var(--c); margin-right: .45em; vertical-align: -.05em; }
+.mt-note { font: 400 .8em var(--sans); color: var(--ink-3); margin: 0 0 .4em; }
+.mt-stops { list-style: none; margin: 0; padding: 0; }
+.mt-stop { border-top: 1px solid var(--rule); padding: .45em 0; font: 400 .88em/1.4 var(--sans); }
+.mt-stop p { margin: 0; }
+.mt-sh em { font-family: var(--serif); color: var(--ink-2); font-size: 1.02em; }
+.mt-row { color: var(--ink-3); }
+.mt-sm { color: var(--ink-2); font-size: .92em; }
+.mt-k-lead .mt-sh strong::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .4em; border: 2px dotted var(--ink-2); border-radius: 50%; vertical-align: -.05em; }
+.mt-k-rec .mt-sh strong::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .4em; border: 2px solid var(--ink); border-radius: 50%; vertical-align: -.05em; }
+.mt-badge { font-size: .78em; background: var(--ink); color: var(--paper); border-radius: .3em; padding: .05em .45em; }
+.mt-conf { background: var(--accent-wash); border-radius: .3em; padding: .3em .5em; margin-top: .3em; }
+.mt-pp summary { cursor: pointer; color: var(--accent); font-size: .92em; }
+.mt-ppl { list-style: none; margin: .25em 0 0; padding: 0; columns: 1; }
+.mt-ppl li { padding: .1em 0; overflow-wrap: anywhere; }
+.mt-pd { color: var(--ink-3); font-size: .9em; }
+.mt-pk { font-size: .72em; text-transform: uppercase; letter-spacing: .04em; border: 1px solid var(--rule-strong); border-radius: .3em; padding: 0 .3em; color: var(--ink-3); }
+.mt-pk-rec { color: var(--ink); border-color: var(--ink-2); }
+.mt-ics { margin-top: 1.4em; }
+.mt-panel .mt-ppl { columns: 2 16em; }
+
+/* narrow screens: the list is the default, the map is one tap away */
+.mt-views .mt-listwrap { display: block; }
+@media (max-width: 44em) {
+  .mt-views:not([data-view="map"]) .mt-mapwrap { display: none; }
+  .mt-views[data-view="map"] .mt-listwrap { display: none; }
+  .mt-lines { grid-template-columns: 1fr; }
+  .mt-panel .mt-ppl { columns: 1; }
+  .mt-svg { min-width: 88em; }
+  .mt:has(.mt-views:not([data-view="map"])) .mt-hint { display: none; }
+}
+@media (min-width: 44.01em) {
+  .mt-views[data-view="list"] .mt-mapwrap { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .mt-g, .mt-sg, .mt-tag, .mt-ic { transition: none; } }
+
+/* dark: the archive's own tokens flip; the lines take their lighter shade and dark lettering on their tags */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .mt-g, :root:not([data-theme="light"]) .mt-sg, :root:not([data-theme="light"]) .mt-tag, :root:not([data-theme="light"]) .mt-era, :root:not([data-theme="light"]) .mt-li { --c: var(--d); }
+  :root:not([data-theme="light"]) .mt-tag text, :root:not([data-theme="light"]) .mt-era text { fill: #101820; }
+}
+:root[data-theme="dark"] .mt-g, :root[data-theme="dark"] .mt-sg, :root[data-theme="dark"] .mt-tag, :root[data-theme="dark"] .mt-era, :root[data-theme="dark"] .mt-li { --c: var(--d); }
+:root[data-theme="dark"] .mt-tag text, :root[data-theme="dark"] .mt-era text { fill: #101820; }
+
+.mt-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.mt-close { font: 600 .85em var(--sans); margin-top: .6em; padding: .45em 1.1em; border: 1px solid var(--rule-strong); border-radius: .4em; background: var(--panel-2); color: var(--ink); cursor: pointer; min-height: 2.4em; }
+.mt-close:hover { background: var(--accent-wash); }
